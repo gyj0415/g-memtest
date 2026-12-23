@@ -1,0 +1,992 @@
+{
+  "version": 1,
+  "id": "bank-data-warehouse-test-1",
+  "title": "数据仓库与存储技术-测试一",
+  "description": "数据仓库与存储技术-测试一，数据仓库与存储技术自测题库。",
+  "group": "数据仓库与存储技术",
+  "schema": {
+    "required": [
+      "title",
+      "answer"
+    ],
+    "optional": [
+      "id",
+      "chapter",
+      "category",
+      "prompt",
+      "keywords",
+      "minRequired",
+      "options",
+      "multiple",
+      "media",
+      "material",
+      "groupId"
+    ]
+  },
+  "chapters": [
+    "数据仓库与存储技术-测试一"
+  ],
+  "categories": [
+    "singleChoice",
+    "quick",
+    "multipleChoice",
+    "short"
+  ],
+  "questions": [
+    {
+      "id": "q-001",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "进入容器后执行 exit 退出、容器不会停止的方式是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "docker attach"
+        },
+        {
+          "label": "B",
+          "text": "docker exec -it"
+        },
+        {
+          "label": "C",
+          "text": "docker start"
+        },
+        {
+          "label": "D",
+          "text": "docker run"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-002",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "quick",
+      "title": "使用 docker attach 进入容器后执行 exit 退出，容器会随之停止运行。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-003",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "Hadoop 单机模式下执行 jps，不会出现的进程是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "ResourceManager"
+        },
+        {
+          "label": "B",
+          "text": "NodeManager"
+        },
+        {
+          "label": "C",
+          "text": "Jps"
+        },
+        {
+          "label": "D",
+          "text": "NameNode"
+        }
+      ],
+      "multiple": false,
+      "answer": "D"
+    },
+    {
+      "id": "q-004",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "Docker 容器与虚拟机相比，最本质的差异是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "拥有独立内核"
+        },
+        {
+          "label": "B",
+          "text": "启动速度为分钟级"
+        },
+        {
+          "label": "C",
+          "text": "磁盘占用为 GB 级"
+        },
+        {
+          "label": "D",
+          "text": "共享宿主机内核"
+        }
+      ],
+      "multiple": false,
+      "answer": "D"
+    },
+    {
+      "id": "q-005",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "multipleChoice",
+      "title": "关于 Hadoop 三种部署模式，下列说法正确的有（）",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "单机模式 jps 中没有 NameNode、DataNode 守护进程"
+        },
+        {
+          "label": "B",
+          "text": "伪分布式模式 jps 中有 NameNode、DataNode、SecondaryNameNode"
+        },
+        {
+          "label": "C",
+          "text": "集群模式中 master1 只作 NameNode，需在 slaves 文件中删除 localhost 并写入各从节点主机名"
+        },
+        {
+          "label": "D",
+          "text": "三种模式都必须先格式化 HDFS 才能启动"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C"
+    },
+    {
+      "id": "q-006",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "quick",
+      "title": "数据仓库与数据挖掘是同一概念，数据仓库就是为数据挖掘而生的。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-007",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "在 CentOS 中查看本机 IP 地址使用的命令是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "ip addr"
+        },
+        {
+          "label": "B",
+          "text": "yum list"
+        },
+        {
+          "label": "C",
+          "text": "netstat -a"
+        },
+        {
+          "label": "D",
+          "text": "ping localhost"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-008",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "short",
+      "title": "数据仓库是一个面向主题的、集成的、相对稳定的、反映历史变化的______，通常用于辅助决策支持。",
+      "prompt": "请填写正确答案。",
+      "keywords": [
+        "数据集合"
+      ],
+      "answer": "数据集合"
+    },
+    {
+      "id": "q-009",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "quick",
+      "title": "大数据并不在“大”，而在于“有用”，价值含量、挖掘成本比数量更重要。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-010",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "quick",
+      "title": "操作型数据可以修改，而分析型数据不可修改、只能定时添加。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-011",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "因 1993 年出版专著《建立数据仓库》而被誉为“数据仓库之父”的是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Ralph Kimball"
+        },
+        {
+          "label": "B",
+          "text": "William H. Inmon"
+        },
+        {
+          "label": "C",
+          "text": "E. F. Codd"
+        },
+        {
+          "label": "D",
+          "text": "Bill Gates"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-012",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "multipleChoice",
+      "title": "数据仓库通常具有的特点包括（）",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "面向主题的"
+        },
+        {
+          "label": "B",
+          "text": "集成的"
+        },
+        {
+          "label": "C",
+          "text": "相对稳定的"
+        },
+        {
+          "label": "D",
+          "text": "反映历史变化的"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D"
+    },
+    {
+      "id": "q-013",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "quick",
+      "title": "Hadoop 单机模式下执行 jps 可以看到 NameNode 与 DataNode 进程。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-014",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "安装 CentOS 7 时，swap 分区一般设置为内存的（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "1~2 倍"
+        },
+        {
+          "label": "B",
+          "text": "0.5 倍"
+        },
+        {
+          "label": "C",
+          "text": "3 倍"
+        },
+        {
+          "label": "D",
+          "text": "4 倍"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-015",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "使用 docker pull 拉取镜像时若不指定 TAG，默认拉取的标签是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "latest"
+        },
+        {
+          "label": "B",
+          "text": "stable"
+        },
+        {
+          "label": "C",
+          "text": "release"
+        },
+        {
+          "label": "D",
+          "text": "current"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-016",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "一个典型的数据仓库系统通常包含的四部分是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "数据源、数据存储与管理、OLAP 服务器、前端工具与应用"
+        },
+        {
+          "label": "B",
+          "text": "数据源、数据集市、数据挖掘、报表工具"
+        },
+        {
+          "label": "C",
+          "text": "数据库、ETL 工具、元数据、数据集市"
+        },
+        {
+          "label": "D",
+          "text": "HDFS、YARN、Hive、HBase"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-017",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "1993 年提出联机分析处理（OLAP）概念及 12 条准则的是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "William H. Inmon"
+        },
+        {
+          "label": "B",
+          "text": "Ralph Kimball"
+        },
+        {
+          "label": "C",
+          "text": "E. F. Codd 团队"
+        },
+        {
+          "label": "D",
+          "text": "第 11 届 IJCAI 大会"
+        }
+      ],
+      "multiple": false,
+      "answer": "C"
+    },
+    {
+      "id": "q-018",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "quick",
+      "title": "CentOS 中 ll 命令列出的内容包含隐藏文件，而 ls 命令不能直接列出。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-019",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "multipleChoice",
+      "title": "关于数据仓库与数据挖掘，下列说法正确的有（）",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "数据仓库概念由 Inmon 于 1991 年提出"
+        },
+        {
+          "label": "B",
+          "text": "数据挖掘主要使用数据库及其相关技术"
+        },
+        {
+          "label": "C",
+          "text": "数据挖掘概念于 1989 年第 11 届 IJCAI 提出"
+        },
+        {
+          "label": "D",
+          "text": "数据仓库与数据挖掘都是为决策支持而提出的"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,C,D"
+    },
+    {
+      "id": "q-020",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "安装 CentOS 7 时，boot 分区一般设置为（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "128MB"
+        },
+        {
+          "label": "B",
+          "text": "512MB~1024MB"
+        },
+        {
+          "label": "C",
+          "text": "2GB~4GB"
+        },
+        {
+          "label": "D",
+          "text": "剩余全部空间"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-021",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "与分析型数据相比，操作型数据的特点是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "数据粒度为综合集成"
+        },
+        {
+          "label": "B",
+          "text": "不可修改，定时添加"
+        },
+        {
+          "label": "C",
+          "text": "面向主题分析"
+        },
+        {
+          "label": "D",
+          "text": "可以修改，面向事务应用"
+        }
+      ],
+      "multiple": false,
+      "answer": "D"
+    },
+    {
+      "id": "q-022",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "数据集市（Data Marts）通常被称为（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "企业级数据仓库"
+        },
+        {
+          "label": "B",
+          "text": "部门级数据仓库"
+        },
+        {
+          "label": "C",
+          "text": "操作型数据存储"
+        },
+        {
+          "label": "D",
+          "text": "实时数据仓库"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-023",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "ETL 三个字母依次代表（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "抽取、转换、加载"
+        },
+        {
+          "label": "B",
+          "text": "抽取、传输、装载"
+        },
+        {
+          "label": "C",
+          "text": "导出、转换、连接"
+        },
+        {
+          "label": "D",
+          "text": "提取、清洗、汇总"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-024",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "short",
+      "title": "多维分析中，______针对 2 维数据，切块针对 3 维数据，此外还有旋转与钻取。",
+      "prompt": "请填写正确答案。",
+      "keywords": [
+        "切片"
+      ],
+      "answer": "切片"
+    },
+    {
+      "id": "q-025",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "multipleChoice",
+      "title": "下列属于数据仓库组成部分的有（）",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "数据抽取工具"
+        },
+        {
+          "label": "B",
+          "text": "元数据"
+        },
+        {
+          "label": "C",
+          "text": "数据集市"
+        },
+        {
+          "label": "D",
+          "text": "ZooKeeper 协调服务"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C"
+    },
+    {
+      "id": "q-026",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "以多维数据组织方式为核心的 OLAP 实现是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "ROLAP"
+        },
+        {
+          "label": "B",
+          "text": "HOLAP"
+        },
+        {
+          "label": "C",
+          "text": "MOLAP"
+        },
+        {
+          "label": "D",
+          "text": "OLTP"
+        }
+      ],
+      "multiple": false,
+      "answer": "C"
+    },
+    {
+      "id": "q-027",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "quick",
+      "title": "数据仓库中的数据主要用于决策分析，因而几乎不做修改和删除操作。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-028",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "Xshell 远程登录 CentOS 时，默认使用的连接端口是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "21"
+        },
+        {
+          "label": "B",
+          "text": "23"
+        },
+        {
+          "label": "C",
+          "text": "22"
+        },
+        {
+          "label": "D",
+          "text": "3306"
+        }
+      ],
+      "multiple": false,
+      "answer": "C"
+    },
+    {
+      "id": "q-029",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "quick",
+      "title": "安装 CentOS 7 时，一般把 swap 设置为内存的 1~2 倍，boot 设置为 512MB~1024MB。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-030",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "quick",
+      "title": "OLAP 中的 ROLAP 以多维数据组织方式为核心来表示和存储数据。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-031",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "描述数据仓库内数据的结构和建立方法、“关于数据的数据”指的是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "元数据"
+        },
+        {
+          "label": "B",
+          "text": "数据集市"
+        },
+        {
+          "label": "C",
+          "text": "数据粒度"
+        },
+        {
+          "label": "D",
+          "text": "信息发布系统"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-032",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "整个数据仓库的核心、负责数据信息存放并支持存取与检索的是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "元数据"
+        },
+        {
+          "label": "B",
+          "text": "数据抽取工具"
+        },
+        {
+          "label": "C",
+          "text": "数据仓库数据库"
+        },
+        {
+          "label": "D",
+          "text": "信息发布系统"
+        }
+      ],
+      "multiple": false,
+      "answer": "C"
+    },
+    {
+      "id": "q-033",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "short",
+      "title": "1993 年，数据库之父 E. F. Codd 团队为 OLAP 系统提出了______条准则。",
+      "prompt": "请填写正确答案。",
+      "keywords": [
+        "12"
+      ],
+      "answer": "12"
+    },
+    {
+      "id": "q-034",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "short",
+      "title": "Hadoop 伪分布式模式中，core-site.xml 的 fs.defaultFS 参数配置为 hdfs://localhost:______。",
+      "prompt": "请填写正确答案。",
+      "keywords": [
+        "9000"
+      ],
+      "answer": "9000"
+    },
+    {
+      "id": "q-035",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "quick",
+      "title": "数据仓库的元数据只包括技术元数据，不包括业务元数据。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-036",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "OLAP 多维分析中，针对 2 维数据的操作是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "钻取"
+        },
+        {
+          "label": "B",
+          "text": "切片"
+        },
+        {
+          "label": "C",
+          "text": "旋转"
+        },
+        {
+          "label": "D",
+          "text": "上卷"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-037",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "数据仓库的四个特征不包括（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "面向主题"
+        },
+        {
+          "label": "B",
+          "text": "集成的"
+        },
+        {
+          "label": "C",
+          "text": "实时更新"
+        },
+        {
+          "label": "D",
+          "text": "反映历史变化"
+        }
+      ],
+      "multiple": false,
+      "answer": "C"
+    },
+    {
+      "id": "q-038",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "singleChoice",
+      "title": "数据库中的知识发现（KDD）概念最早是在（）提出的",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "1989 年第 11 届 IJCAI"
+        },
+        {
+          "label": "B",
+          "text": "1993 年 Inmon 的专著"
+        },
+        {
+          "label": "C",
+          "text": "2008 年《自然》杂志封面专栏"
+        },
+        {
+          "label": "D",
+          "text": "1991 年 Codd 的论文"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-039",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "multipleChoice",
+      "title": "关于 Docker 容器与虚拟机的比较，说法正确的有（）",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Docker 共享宿主机内核，虚拟机使用独立内核"
+        },
+        {
+          "label": "B",
+          "text": "Docker 启动为秒级，虚拟机为分钟级"
+        },
+        {
+          "label": "C",
+          "text": "Docker 提供硬件级强隔离"
+        },
+        {
+          "label": "D",
+          "text": "Docker 磁盘占用为 MB 级，虚拟机为 GB 级"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,D"
+    },
+    {
+      "id": "q-040",
+      "chapter": "数据仓库与存储技术-测试一",
+      "category": "short",
+      "title": "把宿主机上的文件或目录复制到 Docker 容器中，使用的命令是 docker ______。",
+      "prompt": "请填写正确答案。",
+      "keywords": [
+        "cp"
+      ],
+      "answer": "cp"
+    }
+  ]
+}

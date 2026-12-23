@@ -1,0 +1,663 @@
+{
+  "version": 1,
+  "id": "bank-data-warehouse-test-4",
+  "title": "数据仓库与存储技术-测试四",
+  "description": "数据仓库与存储技术-测试四，数据仓库与存储技术自测题库。",
+  "group": "数据仓库与存储技术",
+  "schema": {
+    "required": [
+      "title",
+      "answer"
+    ],
+    "optional": [
+      "id",
+      "chapter",
+      "category",
+      "prompt",
+      "keywords",
+      "minRequired",
+      "options",
+      "multiple",
+      "media",
+      "material",
+      "groupId"
+    ]
+  },
+  "chapters": [
+    "数据仓库与存储技术-测试四"
+  ],
+  "categories": [
+    "quick",
+    "singleChoice",
+    "multipleChoice",
+    "short"
+  ],
+  "questions": [
+    {
+      "id": "q-001",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "quick",
+      "title": "HA 集群中每个 DataNode 同时向两个 NameNode 发送心跳与块位置报告，因此主备切换可以缩短到秒级。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-002",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "singleChoice",
+      "title": "本课把 Ambari 的元数据库由默认的 PostgreSQL 改为（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "MySQL"
+        },
+        {
+          "label": "B",
+          "text": "Oracle"
+        },
+        {
+          "label": "C",
+          "text": "PostgreSQL"
+        },
+        {
+          "label": "D",
+          "text": "SQLite"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-003",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "singleChoice",
+      "title": "本课 HA 集群部署 3 台 JournalNode，可容忍的故障台数是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "0 台"
+        },
+        {
+          "label": "B",
+          "text": "1 台"
+        },
+        {
+          "label": "C",
+          "text": "2 台"
+        },
+        {
+          "label": "D",
+          "text": "3 台"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-004",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "singleChoice",
+      "title": "删除 Hive 外部表后，HDFS 上该目录中的原始数据文件（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "仍然保留"
+        },
+        {
+          "label": "B",
+          "text": "被一并删除"
+        },
+        {
+          "label": "C",
+          "text": "被移动到回收站"
+        },
+        {
+          "label": "D",
+          "text": "自动转为内部表"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-005",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "singleChoice",
+      "title": "HA 集群中，ZooKeeper 上保存 HA 状态信息的路径是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "/hadoop-ha/mycluster"
+        },
+        {
+          "label": "B",
+          "text": "/hbase"
+        },
+        {
+          "label": "C",
+          "text": "/yarn-ha"
+        },
+        {
+          "label": "D",
+          "text": "/zk-ha/mycluster"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-006",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "quick",
+      "title": "SecondaryNameNode 是 NameNode 的热备份，NameNode 宕机后可以直接接管对外服务。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-007",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "singleChoice",
+      "title": "Ambari Web UI 与 REST API 默认监听的端口是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "8088"
+        },
+        {
+          "label": "B",
+          "text": "50070"
+        },
+        {
+          "label": "C",
+          "text": "16010"
+        },
+        {
+          "label": "D",
+          "text": "8080"
+        }
+      ],
+      "multiple": false,
+      "answer": "D"
+    },
+    {
+      "id": "q-008",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "singleChoice",
+      "title": "Ambari 中部署在每台受管节点、接收指令执行安装启停并定时上报心跳与指标的组件是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Ambari Server"
+        },
+        {
+          "label": "B",
+          "text": "Ambari Agent"
+        },
+        {
+          "label": "C",
+          "text": "Ambari Metrics"
+        },
+        {
+          "label": "D",
+          "text": "MySQL"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-009",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "singleChoice",
+      "title": "fencing（隔离）机制的主要作用是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "加快主备切换的速度"
+        },
+        {
+          "label": "B",
+          "text": "确保新主接管前旧主彻底退出服务，防止脑裂"
+        },
+        {
+          "label": "C",
+          "text": "压缩 edits 日志"
+        },
+        {
+          "label": "D",
+          "text": "备份 DataNode 上的数据块"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-010",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "multipleChoice",
+      "title": "Hadoop HA 集群中，ZooKeeper 承担的作用有（）",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "故障检测：会话超时后自动删除失效节点的临时锁节点"
+        },
+        {
+          "label": "B",
+          "text": "主备选举：保证同一时刻只有一个 Active"
+        },
+        {
+          "label": "C",
+          "text": "直接存储 HDFS 的数据块"
+        },
+        {
+          "label": "D",
+          "text": "保存 HA 状态信息，如 /hadoop-ha/mycluster"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,D"
+    },
+    {
+      "id": "q-011",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "singleChoice",
+      "title": "本课 HA 集群的启动顺序是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "JournalNode → ZooKeeper → NameNode"
+        },
+        {
+          "label": "B",
+          "text": "NameNode → JournalNode → ZooKeeper"
+        },
+        {
+          "label": "C",
+          "text": "ZooKeeper → JournalNode → NameNode"
+        },
+        {
+          "label": "D",
+          "text": "DataNode → ZooKeeper → JournalNode"
+        }
+      ],
+      "multiple": false,
+      "answer": "C"
+    },
+    {
+      "id": "q-012",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "singleChoice",
+      "title": "创建 Hive 外部表时，location 应指向（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "某个具体的单个文件"
+        },
+        {
+          "label": "B",
+          "text": "本地磁盘目录"
+        },
+        {
+          "label": "C",
+          "text": "MySQL 数据库"
+        },
+        {
+          "label": "D",
+          "text": "HDFS 上的目录"
+        }
+      ],
+      "multiple": false,
+      "answer": "D"
+    },
+    {
+      "id": "q-013",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "singleChoice",
+      "title": "把 MySQL 的 user_action 表导入 HBase 时，用于指定 HBase 行键的参数是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "--hbase-table"
+        },
+        {
+          "label": "B",
+          "text": "--column-family"
+        },
+        {
+          "label": "C",
+          "text": "--hbase-row-key"
+        },
+        {
+          "label": "D",
+          "text": "-m"
+        }
+      ],
+      "multiple": false,
+      "answer": "C"
+    },
+    {
+      "id": "q-014",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "multipleChoice",
+      "title": "用 Ambari 部署集群前必须完成的基础环境准备包括（）",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "配置 NTP，保证各节点时间同步"
+        },
+        {
+          "label": "B",
+          "text": "配置 SSH 免密登录"
+        },
+        {
+          "label": "C",
+          "text": "禁用 Transparent Huge Pages 并统一 JDK 路径"
+        },
+        {
+          "label": "D",
+          "text": "在所有节点预先安装 Hive 与 HBase"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C"
+    },
+    {
+      "id": "q-015",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "quick",
+      "title": "Hive 外部表的 location 指向 HDFS 目录，删除该外部表不会删除目录中的原始数据文件。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-016",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "singleChoice",
+      "title": "Ambari 向导注册主机（Register and Confirm）时，需要粘贴的内容是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "各节点 root 密码的明文"
+        },
+        {
+          "label": "B",
+          "text": "MySQL 数据库连接串"
+        },
+        {
+          "label": "C",
+          "text": "master 节点的 id_rsa 私钥内容"
+        },
+        {
+          "label": "D",
+          "text": "HBase 表的列族名"
+        }
+      ],
+      "multiple": false,
+      "answer": "C"
+    },
+    {
+      "id": "q-017",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "multipleChoice",
+      "title": "项目8 的 Hive→MySQL→HBase 数据互导，下列说法正确的有（）",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Hive 侧先用 insert overwrite 把源表数据写入临时表 user_action"
+        },
+        {
+          "label": "B",
+          "text": "Hive 到 MySQL 用 sqoop export，--export-dir 指向 Hive 表在 HDFS 的目录"
+        },
+        {
+          "label": "C",
+          "text": "MySQL 到 HBase 用 sqoop import，以 --hbase-row-key 指定行键"
+        },
+        {
+          "label": "D",
+          "text": "导出到 MySQL 前无需预先建表，Sqoop 会自动建表"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C"
+    },
+    {
+      "id": "q-018",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "singleChoice",
+      "title": "项目8 中创建 Kafka 主题 wordcount 时指定的分区数是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "1 个"
+        },
+        {
+          "label": "B",
+          "text": "2 个"
+        },
+        {
+          "label": "C",
+          "text": "4 个"
+        },
+        {
+          "label": "D",
+          "text": "3 个"
+        }
+      ],
+      "multiple": false,
+      "answer": "C"
+    },
+    {
+      "id": "q-019",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "singleChoice",
+      "title": "把 core-site.xml 中的 fs.defaultFS 配置为 hdfs://mycluster 的目的是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "指向 HA 组的逻辑名称，客户端无需写死某一台 NameNode"
+        },
+        {
+          "label": "B",
+          "text": "提高数据块副本数"
+        },
+        {
+          "label": "C",
+          "text": "指定 JournalNode 的端口"
+        },
+        {
+          "label": "D",
+          "text": "开启 WebHDFS 接口"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-020",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "singleChoice",
+      "title": "Hadoop HA 集群中，负责存放共享 edits 日志、由 Active 写入而 Standby 读取重放的组件是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "SecondaryNameNode"
+        },
+        {
+          "label": "B",
+          "text": "ZKFC"
+        },
+        {
+          "label": "C",
+          "text": "JournalNode"
+        },
+        {
+          "label": "D",
+          "text": "ResourceManager"
+        }
+      ],
+      "multiple": false,
+      "answer": "C"
+    },
+    {
+      "id": "q-021",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "quick",
+      "title": "执行 ambari-server stop 后，已经部署好的 Hadoop 服务也会随之全部停止。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-022",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "quick",
+      "title": "Ambari Server 只需部署一份，而 Agent 需要部署在每一台受管节点上。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-023",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "short",
+      "title": "本地仓库把安装包解压到 /var/www/html/ 后，需执行______命令生成 repodata 元数据，yum 才能识别该仓库。",
+      "prompt": "请填写正确答案。",
+      "keywords": [
+        "createrepo"
+      ],
+      "answer": "createrepo"
+    },
+    {
+      "id": "q-024",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "short",
+      "title": "Hadoop HA 中负责监控本机 NameNode、维持 ZooKeeper 会话并发起主备切换的进程，在 jps 中显示为______。",
+      "prompt": "请填写正确答案。",
+      "keywords": [
+        "DFSZKFailoverController"
+      ],
+      "answer": "DFSZKFailoverController"
+    },
+    {
+      "id": "q-025",
+      "chapter": "数据仓库与存储技术-测试四",
+      "category": "singleChoice",
+      "title": "安装 Ambari 前禁用 Transparent Huge Pages（THP）的目的是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "加快网络传输"
+        },
+        {
+          "label": "B",
+          "text": "关闭防火墙"
+        },
+        {
+          "label": "C",
+          "text": "节省磁盘空间"
+        },
+        {
+          "label": "D",
+          "text": "避免内存碎片与延迟抖动，保障 Hadoop 性能"
+        }
+      ],
+      "multiple": false,
+      "answer": "D"
+    }
+  ]
+}

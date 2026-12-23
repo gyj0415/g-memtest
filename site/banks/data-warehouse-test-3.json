@@ -1,0 +1,663 @@
+{
+  "version": 1,
+  "id": "bank-data-warehouse-test-3",
+  "title": "数据仓库与存储技术-测试三",
+  "description": "数据仓库与存储技术-测试三，数据仓库与存储技术自测题库。",
+  "group": "数据仓库与存储技术",
+  "schema": {
+    "required": [
+      "title",
+      "answer"
+    ],
+    "optional": [
+      "id",
+      "chapter",
+      "category",
+      "prompt",
+      "keywords",
+      "minRequired",
+      "options",
+      "multiple",
+      "media",
+      "material",
+      "groupId"
+    ]
+  },
+  "chapters": [
+    "数据仓库与存储技术-测试三"
+  ],
+  "categories": [
+    "singleChoice",
+    "multipleChoice",
+    "short",
+    "quick"
+  ],
+  "questions": [
+    {
+      "id": "q-001",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "singleChoice",
+      "title": "Pig 中使用 STORE 把结果输出到目录时，对该输出目录的要求是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "必须事先不存在"
+        },
+        {
+          "label": "B",
+          "text": "必须事先已存在"
+        },
+        {
+          "label": "C",
+          "text": "必须是空目录"
+        },
+        {
+          "label": "D",
+          "text": "没有任何要求"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-002",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "singleChoice",
+      "title": "Sqoop 的 import 与 export 方向是以（）为中心来定义的",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "关系型数据库"
+        },
+        {
+          "label": "B",
+          "text": "Hadoop"
+        },
+        {
+          "label": "C",
+          "text": "ZooKeeper"
+        },
+        {
+          "label": "D",
+          "text": "Hive 元数据库"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-003",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "singleChoice",
+      "title": "关于 HBase 的存储模式，下列说法正确的是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "基于行存储，所有列保存在同一个文件中"
+        },
+        {
+          "label": "B",
+          "text": "基于列存储，不同列族的文件相互分离"
+        },
+        {
+          "label": "C",
+          "text": "基于文档存储"
+        },
+        {
+          "label": "D",
+          "text": "基于对象存储"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-004",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "singleChoice",
+      "title": "用户向 HBase 写入数据时，数据首先被写入（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "直接写入磁盘的 StoreFile"
+        },
+        {
+          "label": "B",
+          "text": "MemStore 和 HLog"
+        },
+        {
+          "label": "C",
+          "text": "只写入 HLog"
+        },
+        {
+          "label": "D",
+          "text": "直接写入 HDFS 的 HFile"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-005",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "singleChoice",
+      "title": "HBase 是下列哪项技术的开源实现（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "HDFS"
+        },
+        {
+          "label": "B",
+          "text": "MapReduce"
+        },
+        {
+          "label": "C",
+          "text": "Google BigTable"
+        },
+        {
+          "label": "D",
+          "text": "DynamoDB"
+        }
+      ],
+      "multiple": false,
+      "answer": "C"
+    },
+    {
+      "id": "q-006",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "singleChoice",
+      "title": "HBase 中唯一的索引是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "行键"
+        },
+        {
+          "label": "B",
+          "text": "列族"
+        },
+        {
+          "label": "C",
+          "text": "列限定符"
+        },
+        {
+          "label": "D",
+          "text": "时间戳"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-007",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "singleChoice",
+      "title": "Pig 脚本经解析和优化后，最终被编译成的执行作业是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "SQL 查询"
+        },
+        {
+          "label": "B",
+          "text": "HiveQL 语句"
+        },
+        {
+          "label": "C",
+          "text": "MapReduce（或 Tez、Spark）作业"
+        },
+        {
+          "label": "D",
+          "text": "Storm 拓扑"
+        }
+      ],
+      "multiple": false,
+      "answer": "C"
+    },
+    {
+      "id": "q-008",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "multipleChoice",
+      "title": "HBase 与传统关系数据库的区别主要表现在（）",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "HBase 把数据存储为未经解释的字符串，数据模型更简单"
+        },
+        {
+          "label": "B",
+          "text": "HBase 只有一个索引——行键"
+        },
+        {
+          "label": "C",
+          "text": "HBase 更新数据时会用新值覆盖旧值，旧值不再保留"
+        },
+        {
+          "label": "D",
+          "text": "HBase 基于列存储，不同列族的文件相互分离"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,D"
+    },
+    {
+      "id": "q-009",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "singleChoice",
+      "title": "Sqoop 执行 import 时生成的 MapReduce 作业的特点是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "只有 Map 任务，没有 Reduce 任务"
+        },
+        {
+          "label": "B",
+          "text": "只有 Reduce 任务"
+        },
+        {
+          "label": "C",
+          "text": "Map 与 Reduce 任务都有"
+        },
+        {
+          "label": "D",
+          "text": "不生成 MapReduce 作业"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-010",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "singleChoice",
+      "title": "Flume 的核心抽象 Agent 内部由哪三段组成（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Sink → Channel → Source"
+        },
+        {
+          "label": "B",
+          "text": "Channel → Source → Sink"
+        },
+        {
+          "label": "C",
+          "text": "Source → Sink → Channel"
+        },
+        {
+          "label": "D",
+          "text": "Source → Channel → Sink"
+        }
+      ],
+      "multiple": false,
+      "answer": "D"
+    },
+    {
+      "id": "q-011",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "singleChoice",
+      "title": "Kafka 中用于标识分区内消息序号、并决定消费者“读到哪里”的是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Topic"
+        },
+        {
+          "label": "B",
+          "text": "Partition"
+        },
+        {
+          "label": "C",
+          "text": "Broker"
+        },
+        {
+          "label": "D",
+          "text": "Offset"
+        }
+      ],
+      "multiple": false,
+      "answer": "D"
+    },
+    {
+      "id": "q-012",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "short",
+      "title": "HBase 采用______（Write Ahead Log）保证系统恢复，系统为每个 Region 服务器配置一个该文件。",
+      "prompt": "请填写正确答案。",
+      "keywords": [
+        "HLog"
+      ],
+      "answer": "HLog"
+    },
+    {
+      "id": "q-013",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "quick",
+      "title": "HBase 的 Region 服务器读取数据时，会先访问磁盘上的 StoreFile，找不到再去 MemStore 缓存中查找。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-014",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "multipleChoice",
+      "title": "项目5 的五个组件构成一条数据链路，下列关于组件定位的说法正确的有（）",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "Sqoop 位于数据接入层，主打结构化数据的批量迁移"
+        },
+        {
+          "label": "B",
+          "text": "Flume 位于日志采集层，核心抽象是 Agent"
+        },
+        {
+          "label": "C",
+          "text": "Kafka 位于消息总线层，消息按 Topic 分类、按 Partition 分区存储"
+        },
+        {
+          "label": "D",
+          "text": "Pig 是面向无界数据流的实时计算引擎"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C"
+    },
+    {
+      "id": "q-015",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "quick",
+      "title": "Kafka 中同一分区内的消息是有序的，但跨分区不保证全局有序。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-016",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "multipleChoice",
+      "title": "关于 HBase Shell 的常用命令，下列说法正确的有（）",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "create 用于创建表"
+        },
+        {
+          "label": "B",
+          "text": "get 用于查看某张表的全部数据"
+        },
+        {
+          "label": "C",
+          "text": "put 一次只能为一个表的一行数据的一个列添加一个数据"
+        },
+        {
+          "label": "D",
+          "text": "删除表前需要先执行 disable 使表不可用"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,C,D"
+    },
+    {
+      "id": "q-017",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "singleChoice",
+      "title": "用户读取 HBase 数据时，Region 服务器首先访问的是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "MemStore 缓存"
+        },
+        {
+          "label": "B",
+          "text": "磁盘上的 StoreFile"
+        },
+        {
+          "label": "C",
+          "text": "HLog 日志文件"
+        },
+        {
+          "label": "D",
+          "text": "Zookeeper"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-018",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "singleChoice",
+      "title": "Flink 运行时负责作业调度与检查点、而 TaskManager 以 Slot 执行算子的组件是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "JobManager"
+        },
+        {
+          "label": "B",
+          "text": "TaskManager"
+        },
+        {
+          "label": "C",
+          "text": "ResourceManager"
+        },
+        {
+          "label": "D",
+          "text": "NameNode"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-019",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "quick",
+      "title": "HBase 执行更新操作时不会删除数据的旧版本，而是生成一个新版本，旧版本仍然保留。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-020",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "singleChoice",
+      "title": "在 HBase 系统架构中，负责管理用户对表的增删改查、并实现 Region 服务器之间负载均衡的是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "客户端"
+        },
+        {
+          "label": "B",
+          "text": "Zookeeper"
+        },
+        {
+          "label": "C",
+          "text": "Master"
+        },
+        {
+          "label": "D",
+          "text": "Region 服务器"
+        }
+      ],
+      "multiple": false,
+      "answer": "C"
+    },
+    {
+      "id": "q-021",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "quick",
+      "title": "Flume 的 Exec Source 会记录文件读取的位置，因此重启后既不会丢数据也不会重复。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "B"
+    },
+    {
+      "id": "q-022",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "quick",
+      "title": "单个 StoreFile 过大时会触发分裂操作，一个父 Region 被分裂成两个子 Region。",
+      "prompt": "请判断对错。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "正确"
+        },
+        {
+          "label": "B",
+          "text": "错误"
+        }
+      ],
+      "multiple": false,
+      "answer": "A"
+    },
+    {
+      "id": "q-023",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "short",
+      "title": "Flume 的核心抽象是 Agent，一个 Agent 内部由 Source、______、Sink 三段组成。",
+      "prompt": "请填写正确答案。",
+      "keywords": [
+        "Channel"
+      ],
+      "answer": "Channel"
+    },
+    {
+      "id": "q-024",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "singleChoice",
+      "title": "在 HBase Shell 中删除一张表之前，必须先执行的操作是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "drop"
+        },
+        {
+          "label": "B",
+          "text": "truncate"
+        },
+        {
+          "label": "C",
+          "text": "disable"
+        },
+        {
+          "label": "D",
+          "text": "delete"
+        }
+      ],
+      "multiple": false,
+      "answer": "C"
+    },
+    {
+      "id": "q-025",
+      "chapter": "数据仓库与存储技术-测试三",
+      "category": "singleChoice",
+      "title": "在 Hadoop 生态中，Sqoop 的核心定位是（）",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "海量日志的采集与传输"
+        },
+        {
+          "label": "B",
+          "text": "分布式消息总线"
+        },
+        {
+          "label": "C",
+          "text": "流批一体的实时计算引擎"
+        },
+        {
+          "label": "D",
+          "text": "关系型数据库与 Hadoop 之间的批量数据迁移工具"
+        }
+      ],
+      "multiple": false,
+      "answer": "D"
+    }
+  ]
+}
