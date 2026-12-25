@@ -1280,11 +1280,7 @@
       }
 
       #chapterFilterRow {
-        display: none;
-      }
-
-      .chapter-picker {
-        display: block;
+        display: flex;
       }
 
       .question-mini-list {
@@ -1324,7 +1320,13 @@
       }
     }
 
-    @media (max-width: 1180px) {
+    @media (min-width: 801px) and (max-width: 900px) {
+      .layout {
+        grid-template-columns: 210px minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 800px) {
       .hero,
       .layout {
         grid-template-columns: 1fr;
@@ -1473,25 +1475,75 @@
     }
 
     .app-shell[data-view="practice"] .practice-tools {
+      --compact: 0;
+      --compact-search: 0;
+      --compact-chips: 0;
+      --compact-picker: 0;
       position: sticky;
       top: 0;
       z-index: 6;
+      gap: calc(14px - 6px * var(--compact));
+      padding: calc(14px - 4px * var(--compact)) calc(14px - 2px * var(--compact));
+      margin-bottom: calc(18px - 6px * var(--compact));
     }
 
-    .practice-tools.is-compact {
-      gap: 8px;
-      padding: 10px 12px;
-      margin-bottom: 12px;
+    .app-shell[data-view="practice"] .practice-tools .search-row,
+    .app-shell[data-view="practice"] .practice-tools .progress-track {
+      overflow: hidden;
+      max-height: calc(120px * (1 - var(--compact-search)));
+      opacity: calc(1 - var(--compact-search));
+      transform: translateY(calc(-8px * var(--compact-search)));
+      pointer-events: auto;
     }
 
-    .practice-tools.is-compact .search-row,
-    .practice-tools.is-compact .progress-track,
-    .practice-tools.is-compact #chapterFilterRow {
+    .app-shell[data-view="practice"] .practice-tools.is-compact .search-row,
+    .app-shell[data-view="practice"] .practice-tools.is-compact .progress-track {
+      pointer-events: none;
+    }
+
+    @media (min-width: 1181px) {
+      .app-shell[data-view="practice"] .practice-tools .filter-group > span {
+        grid-column: 1;
+      }
+
+      .app-shell[data-view="practice"] .practice-tools #chapterFilterRow,
+      .app-shell[data-view="practice"] .practice-tools .chapter-picker {
+        grid-column: 2;
+      }
+    }
+
+    .app-shell[data-view="practice"] .practice-tools.is-compact .filter-group > span {
+      grid-column: 1;
+    }
+
+    .app-shell[data-view="practice"] .practice-tools.is-compact .chapter-picker {
+      grid-column: 2;
+    }
+
+    .app-shell[data-view="practice"] .practice-tools #chapterFilterRow {
+      overflow: hidden;
+      max-height: calc(560px * (1 - var(--compact-chips)));
+      opacity: calc(1 - var(--compact-chips));
+      transform: translateY(calc(-10px * var(--compact-chips)));
+    }
+
+    .app-shell[data-view="practice"] .practice-tools .chapter-picker {
+      display: block;
+      overflow: hidden;
+      max-height: calc(52px * min(1, var(--compact-picker) * 20));
+      opacity: var(--compact-picker);
+      pointer-events: none;
+    }
+
+    .app-shell[data-view="practice"] .practice-tools.is-compact #chapterFilterRow {
       display: none;
     }
 
-    .practice-tools.is-compact .chapter-picker {
-      display: block;
+    .app-shell[data-view="practice"] .practice-tools.is-compact .chapter-picker {
+      max-height: none;
+      overflow: visible;
+      opacity: 1;
+      pointer-events: auto;
     }
 
     .practice-tools.is-compact .filter-group {
@@ -2334,6 +2386,10 @@
       els.pageTitle.textContent = "自测题库中心";
       els.practiceTools.hidden = true;
       els.practiceTools.classList.remove("is-compact");
+      els.practiceTools.style.setProperty("--compact", "0");
+      els.practiceTools.style.setProperty("--compact-search", "0");
+      els.practiceTools.style.setProperty("--compact-chips", "0");
+      els.practiceTools.style.setProperty("--compact-picker", "0");
       els.practiceActions.forEach((item) => item.hidden = true);
       els.list.innerHTML = `
         <article class="question-card home-panel" id="homePanel">
@@ -3415,11 +3471,29 @@
       }
     });
 
+    let compactFrame = 0;
+
     function updatePracticeToolbarCompact() {
-      if (!els.practiceTools) return;
-      const compact = currentView === "practice" && !els.practiceTools.hidden && window.scrollY > 72;
-      els.practiceTools.classList.toggle("is-compact", compact);
-      if (!compact) closeChapterPicker();
+      if (!els.practiceTools || compactFrame) return;
+      compactFrame = window.requestAnimationFrame(() => {
+        compactFrame = 0;
+        const active = currentView === "practice" && !els.practiceTools.hidden;
+        const start = 12;
+        const end = 168;
+        const raw = active ? (window.scrollY - start) / (end - start) : 0;
+        const progress = Math.min(1, Math.max(0, raw));
+        const eased = progress * progress * (3 - 2 * progress);
+        const chips = Math.min(1, Math.max(0, (eased - 0.18) / 0.62));
+        const picker = Math.min(1, Math.max(0, (chips - 0.88) / 0.12));
+        els.practiceTools.style.setProperty("--compact", eased.toFixed(3));
+        els.practiceTools.style.setProperty("--compact-search", eased.toFixed(3));
+        els.practiceTools.style.setProperty("--compact-chips", chips.toFixed(3));
+        els.practiceTools.style.setProperty("--compact-picker", picker.toFixed(3));
+        const compact = eased >= 0.98;
+        els.practiceTools.classList.toggle("is-compact", compact);
+        if (els.chapterPicker) els.chapterPicker.style.pointerEvents = picker > 0.85 ? "auto" : "";
+        if (!compact) closeChapterPicker();
+      });
     }
 
     function closeChapterPicker() {

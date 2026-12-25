@@ -240,11 +240,13 @@ test("mobile practice places the question above the built-in bank list", async (
   assert.match(indexHtml, /\.app-shell\[data-view="practice"\] \.question-list\s*{[\s\S]*order:\s*3/);
   assert.match(indexHtml, /\.app-shell\[data-view="practice"\] \.practice-side-stack\s*{[\s\S]*order:\s*4/);
   assert.match(indexHtml, /\.app-shell\[data-view="practice"\] \.bank-picker\s*{[\s\S]*order:\s*5/);
+  assert.match(indexHtml, /id="chapterFilterRow"/);
   assert.match(indexHtml, /id="chapterPicker"/);
-  assert.match(indexHtml, /#chapterFilterRow\s*{[\s\S]*display:\s*none/);
+  assert.match(indexHtml, /is-compact #chapterFilterRow\s*{[\s\S]*display:\s*none/);
   assert.match(indexHtml, /data-prev \$\{prevDisabled\}>上一题/);
   assert.match(indexHtml, /practice-tools\.is-compact/);
   assert.match(indexHtml, /function updatePracticeToolbarCompact/);
+  assert.match(indexHtml, /--compact/);
   assert.doesNotMatch(indexHtml, /id="mobilePracticeDock"/);
   assert.doesNotMatch(indexHtml, /id="mobileJumpSheet"/);
 });
