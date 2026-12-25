@@ -30,6 +30,20 @@
       "file": "mao-zhongte-homework-2.json"
     },
     {
+      "id": "bank-xigai-2026",
+      "title": "习概单多选简答",
+      "description": "习近平新时代中国特色社会主义思想概论，按十七讲整理的单选、多选和简答练习。",
+      "group": "习概",
+      "file": "xigai-2026.json"
+    },
+    {
+      "id": "bank-xigai-90",
+      "title": "习概按章节题库",
+      "description": "习近平新时代中国特色社会主义思想概论按章节配套习题，已去掉与习概单多选简答重复的题目。",
+      "group": "习概",
+      "file": "xigai-90.json"
+    },
+    {
       "id": "bank-hcia-bigdata-trend",
       "title": "HCIA-大数据发展趋势与鲲鹏大数据",
       "description": "HCIA-大数据发展趋势与鲲鹏大数据，技能训练（职业技能鉴定）自测题库。",

@@ -1,0 +1,7600 @@
+{
+  "version": 1,
+  "id": "bank-xigai-2026",
+  "title": "习概单多选简答",
+  "description": "习近平新时代中国特色社会主义思想概论，按十七讲整理的单选、多选和简答练习。",
+  "group": "习概",
+  "schema": {
+    "required": [
+      "title",
+      "answer"
+    ],
+    "optional": [
+      "id",
+      "chapter",
+      "category",
+      "prompt",
+      "keywords",
+      "minRequired",
+      "options",
+      "multiple",
+      "media",
+      "material",
+      "groupId"
+    ]
+  },
+  "chapters": [
+    "第一讲 马克思主义中国化的新飞跃",
+    "第二讲 坚持和发展中国特色社会主义的总任务",
+    "第三讲 坚持党的全面领导",
+    "第四讲 坚持以人民为中心",
+    "第五讲 以新发展理念引领高质量发展",
+    "第六讲 全面深化改革",
+    "第七讲 发展全过程人民民主",
+    "第八讲 全面依法治国",
+    "第九讲 建设社会主义文化强国",
+    "第十讲 加强以民生为重点的社会建设",
+    "第十一讲 建设社会主义生态文明",
+    "第十二讲 建设巩固国防和强大人民军队",
+    "第十三讲 全面贯彻落实总体国家安全观",
+    "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+    "第十五讲 推动构建人类命运共同体",
+    "第十六讲 全面从严治党",
+    "第十七讲 在新征程中勇当开路先锋、争当事业闯将"
+  ],
+  "categories": [
+    "singleChoice",
+    "multipleChoice",
+    "short"
+  ],
+  "questions": [
+    {
+      "chapter": "第一讲 马克思主义中国化的新飞跃",
+      "category": "singleChoice",
+      "title": "中华民族迎来了从( )的伟大飞跃，实现中华民族伟大复兴进入了不可逆转的历史进程。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "站起来，到富起来、强起来"
+        },
+        {
+          "label": "B",
+          "text": "站起来、富起来，到强起来"
+        },
+        {
+          "label": "C",
+          "text": "站起来，到富起来"
+        },
+        {
+          "label": "D",
+          "text": "站起来，到强起来"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-001"
+    },
+    {
+      "chapter": "第一讲 马克思主义中国化的新飞跃",
+      "category": "singleChoice",
+      "title": "新时代，我国社会主要矛盾已经转化为( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "人民日益增长的物质文化需要同落实的社会生产之间的矛盾"
+        },
+        {
+          "label": "B",
+          "text": "先进工业国发展需要同落后农业国发展现实之间的矛盾"
+        },
+        {
+          "label": "C",
+          "text": "人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾。"
+        },
+        {
+          "label": "D",
+          "text": "人民对于经济文化快速发展的需要同不能满足这种需要之间的矛盾"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-002"
+    },
+    {
+      "chapter": "第一讲 马克思主义中国化的新飞跃",
+      "category": "singleChoice",
+      "title": "改革开放以来我们党全部理论和实践的鲜明主题是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持和发展中国特色社会主义"
+        },
+        {
+          "label": "B",
+          "text": "坚持和发展科学社会主义"
+        },
+        {
+          "label": "C",
+          "text": "坚持党的领导"
+        },
+        {
+          "label": "D",
+          "text": "全面深化改革"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-003"
+    },
+    {
+      "chapter": "第一讲 马克思主义中国化的新飞跃",
+      "category": "singleChoice",
+      "title": "提出人与自然是和谐共生的生命共同体，绿水青山就是金山银山，是对( )的新发展",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "马克思主义矛盾学说"
+        },
+        {
+          "label": "B",
+          "text": "马克思主义文化思想"
+        },
+        {
+          "label": "C",
+          "text": "马克思主义方法论"
+        },
+        {
+          "label": "D",
+          "text": "马克思主义自然观"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-004"
+    },
+    {
+      "chapter": "第一讲 马克思主义中国化的新飞跃",
+      "category": "singleChoice",
+      "title": "我们立党立国、兴党强国的根本指导思想是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "改革开放"
+        },
+        {
+          "label": "B",
+          "text": "全面深化改革"
+        },
+        {
+          "label": "C",
+          "text": "马克思主义"
+        },
+        {
+          "label": "D",
+          "text": "四个现代化"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-005"
+    },
+    {
+      "chapter": "第一讲 马克思主义中国化的新飞跃",
+      "category": "singleChoice",
+      "title": "汲取了“民惟邦本，本固邦宁”“以百姓心为心”的民本理念的是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持以人民为中心"
+        },
+        {
+          "label": "B",
+          "text": "全面深化改革"
+        },
+        {
+          "label": "C",
+          "text": "人与自然和谐共生"
+        },
+        {
+          "label": "D",
+          "text": "推动构建人类命运共同体"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-006"
+    },
+    {
+      "chapter": "第一讲 马克思主义中国化的新飞跃",
+      "category": "singleChoice",
+      "title": "中共十九届六中全会通过的《中共中央关于党的百年奋斗重大成就和历史经验的决议》中提出，中国特色社会主义的战略布局是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "全面建设社会主义现代化国家、全面深化改革、全面依法治国、全面从严治党"
+        },
+        {
+          "label": "B",
+          "text": "全面建设小康社会、全面深化改革、全面依法治国、全面从严治党"
+        },
+        {
+          "label": "C",
+          "text": "全面建成小康社会、全面深化改革、全面依法治国、全面从严治党"
+        },
+        {
+          "label": "D",
+          "text": "全面建成社会主义现代化强国、全面深化改革、全面依法治国、全面从严治党"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-007"
+    },
+    {
+      "chapter": "第一讲 马克思主义中国化的新飞跃",
+      "category": "singleChoice",
+      "title": "习近平总书记在党的二十大报告中指出，实践告诉我们，中国共产党为什么能，中国特色社会主义为什么好，归根到底是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "中国特色社会主义理论体系行"
+        },
+        {
+          "label": "B",
+          "text": "马克思主义行，是中国化时代化的马克思主义行"
+        },
+        {
+          "label": "C",
+          "text": "马克思主义理论行"
+        },
+        {
+          "label": "D",
+          "text": "马克思主义中国化时代化大众化行"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-008"
+    },
+    {
+      "chapter": "第一讲 马克思主义中国化的新飞跃",
+      "category": "singleChoice",
+      "title": "习近平总书记在党的二十大报告中指出，从现在起，中国共产党的中心任务就是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "团结带领全国各族人民全面建成社会主义现代化强国、实现第二个百年奋斗目标，以中国式现代化全面推进中华民族伟大复兴。"
+        },
+        {
+          "label": "B",
+          "text": "统揽“四个伟大”"
+        },
+        {
+          "label": "C",
+          "text": "坚持和发展中国特色社会主义"
+        },
+        {
+          "label": "D",
+          "text": "全面建成小康社会"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-009"
+    },
+    {
+      "chapter": "第一讲 马克思主义中国化的新飞跃",
+      "category": "multipleChoice",
+      "title": "当前，我国处于近代以来最好的发展时期，“两个大局”两者同步交织、相互激荡。这两个大局是指( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "中华民族伟大复兴的战略全局"
+        },
+        {
+          "label": "B",
+          "text": "世界百年未有之大变局"
+        },
+        {
+          "label": "C",
+          "text": "“四个全面”战略布局"
+        },
+        {
+          "label": "D",
+          "text": "“五位一体”总体布局"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B",
+      "id": "q-010"
+    },
+    {
+      "chapter": "第一讲 马克思主义中国化的新飞跃",
+      "category": "multipleChoice",
+      "title": "习近平新时代中国特色社会主义思想就( )等重大时代课题，提出一系列原创性的治国理政新理念新思想新战略。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "新时代坚持和发展什么样的中国特色社会主义、怎样坚持和发展中国特色社会主义"
+        },
+        {
+          "label": "B",
+          "text": "建设什么样的社会主义现代化强国、怎样建设社会主义现代化强国"
+        },
+        {
+          "label": "C",
+          "text": "建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党"
+        },
+        {
+          "label": "D",
+          "text": "实现什么样的发展，怎样发展"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-011"
+    },
+    {
+      "chapter": "第一讲 马克思主义中国化的新飞跃",
+      "category": "multipleChoice",
+      "title": "“两个确立”是指( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "确立习近平同志党中央的核心、全党的核心地位"
+        },
+        {
+          "label": "B",
+          "text": "确立习近平新时代中国特色社会主义思想的指导地位"
+        },
+        {
+          "label": "C",
+          "text": "确立五大发展理念"
+        },
+        {
+          "label": "D",
+          "text": "确立中国共产党的领导地位"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B",
+      "id": "q-012"
+    },
+    {
+      "chapter": "第一讲 马克思主义中国化的新飞跃",
+      "category": "multipleChoice",
+      "title": "习近平新时代中国特色社会主义思想的历史地位是( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "当代中国马克思主义"
+        },
+        {
+          "label": "B",
+          "text": "二十一世纪马克思主义"
+        },
+        {
+          "label": "C",
+          "text": "是中华文化和中国精神的时代精华"
+        },
+        {
+          "label": "D",
+          "text": "实现了马克思主义中国化新的飞跃"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-013"
+    },
+    {
+      "chapter": "第一讲 马克思主义中国化的新飞跃",
+      "category": "multipleChoice",
+      "title": "马克思主义中国化思想的“两个结合”是( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "把马克思主义基本原理同中国具体实际相结合"
+        },
+        {
+          "label": "B",
+          "text": "改革开放和四项基本原则的结合"
+        },
+        {
+          "label": "C",
+          "text": "把马克思主义基本原理同中华优秀传统文化相结合"
+        },
+        {
+          "label": "D",
+          "text": "把马克思主义和中国国情结合"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,C",
+      "id": "q-014"
+    },
+    {
+      "chapter": "第一讲 马克思主义中国化的新飞跃",
+      "category": "short",
+      "title": "为什么说习近平新时代中国特色社会主义思想是当代中国马克思主义、二十一世纪马克思主义？",
+      "prompt": "请作答。",
+      "keywords": [
+        "在推进马克思主义基本原理同中国具体实际、中华优秀传统文化的“两个结合”的",
+        "习近平新时代中国特色社会主义思想，坚持科学社会主义基本原则，坚守党和人民",
+        "习近平新时代中国特色社会主义思想明确了中国现代化的目标、战略步骤、主要特",
+        "习近平新时代中国特色社会主义思想，坚持马克思主义建党学说，继承和发扬我们"
+      ],
+      "options": [],
+      "answer": "1.在推进马克思主义基本原理同中国具体实际、中华优秀传统文化的“两个结合”的过程中，习近平新时代中国特色社会主义思想既坚持了老祖宗、又讲了许多新话，对马克思主义哲学、政治经济学、科学社会主义各个领域，都提出了许多标志性引领性的新思想新观点新论断，以全新视野深化了对三大规律的认识，为丰富发展马克思主义作出了原创性贡献，实现了马克思主义中国化新的飞跃、新的升华。\n2.习近平新时代中国特色社会主义思想，坚持科学社会主义基本原则，坚守党和人民在艰辛探索中走出的中国特色社会主义道路，深刻揭示了中国特色社会主义发展的理论逻辑、历史逻辑、实践逻辑，深刻回答了新时代坚持和发展什么样的中国特色社会主义、怎样坚持和发展中国特色社会主义的重大时代课题，深化了对中国特色社会主义建设规律的认识，为科学社会主义新发展作出了重大贡献。\n3.习近平新时代中国特色社会主义思想明确了中国现代化的目标、战略步骤、主要特征，并围绕全面建成社会主义现代化强国这一总目标，提出了一系列新思想新理念新战略，深刻回答了建设什么样的社会主义现代化强国、怎样建设社会主义现代化强国的重大时代课题，是引领我们实现第二个百年奋斗目标的科学指南和行动纲领。\n4.习近平新时代中国特色社会主义思想，坚持马克思主义建党学说，继承和发扬我们党加强党的建设的宝贵经验，深入分析新时代党面临的重大风险考验和党内存在的突出问题，明确全面从严治党战略方针，提出新时代党的建设总要求，探索出一条长期执政条件下解决自身问题、跳出历史周期率的成功道路，构建起体现马克思主义政党本质、符合时代发展和长期执政要求系统完备的党建理论体系。",
+      "id": "q-015"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "singleChoice",
+      "title": "中国梦归根到底是( )，必须紧紧依靠人民来实现，必须不断为人民造福。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "国家的梦"
+        },
+        {
+          "label": "B",
+          "text": "人民的梦"
+        },
+        {
+          "label": "C",
+          "text": "民族的梦"
+        },
+        {
+          "label": "D",
+          "text": "世界的梦"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-016"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "singleChoice",
+      "title": "中华民族伟大复兴的中国梦是( )相统一的梦。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "国家情怀、民族情怀、人民情怀"
+        },
+        {
+          "label": "B",
+          "text": "国家情怀、民族情怀、社会情怀"
+        },
+        {
+          "label": "C",
+          "text": "民族情怀、世界情怀、人民情怀"
+        },
+        {
+          "label": "D",
+          "text": "国家情怀、家庭情怀、人民情怀"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-017"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "singleChoice",
+      "title": "实现中国梦必须走中国道路，这就是( )。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "中华民族大团结之路"
+        },
+        {
+          "label": "B",
+          "text": "社会发展之路"
+        },
+        {
+          "label": "C",
+          "text": "人民民主专政之路"
+        },
+        {
+          "label": "D",
+          "text": "中国特色社会主义道路"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-018"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "singleChoice",
+      "title": "实现中国梦必须凝聚中国力量，这就是( )。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "各族人民大团结的力量"
+        },
+        {
+          "label": "B",
+          "text": "中国共产党的领导力量"
+        },
+        {
+          "label": "C",
+          "text": "中高速增长的经济力量。"
+        },
+        {
+          "label": "D",
+          "text": "保障有力的军事力量"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-019"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "singleChoice",
+      "title": "“两个一百年”的奋斗目标中第一个百年目标是( )。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "建立一个独立的完整的工业体系和国民经济体系"
+        },
+        {
+          "label": "B",
+          "text": "基本实现社会主义现代化"
+        },
+        {
+          "label": "C",
+          "text": "建成更高水平的小康社会"
+        },
+        {
+          "label": "D",
+          "text": "建成社会主义现代化国家"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-020"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "singleChoice",
+      "title": "综合分析国际国内形势和我国发展条件，党的十九大提出我们要全面建成小康社会，实现第一个百年奋斗目标，然后再乘势而上开启( )新征程。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "全面建成小康社会"
+        },
+        {
+          "label": "B",
+          "text": "全面建设社会主义现代化国家"
+        },
+        {
+          "label": "C",
+          "text": "基本实现社会主义现代化"
+        },
+        {
+          "label": "D",
+          "text": "中国特色 社会主义事业"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-021"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "singleChoice",
+      "title": "全面建设社会主义现代化国家进程中的第一个阶段，从2020年到2035年，( )。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "把我国建设成富强民主文明和谐美丽的社会主义现代化强国"
+        },
+        {
+          "label": "B",
+          "text": "实现中华民族伟大复兴的中国梦"
+        },
+        {
+          "label": "C",
+          "text": "全面建成小康社会"
+        },
+        {
+          "label": "D",
+          "text": "基本实现社会主义现代化。"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-022"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "singleChoice",
+      "title": "改革开放之后，我们党提出的“三步走”战略的第三步，即基本实现现代化，将提前( )年完成。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "12年"
+        },
+        {
+          "label": "B",
+          "text": "15年"
+        },
+        {
+          "label": "C",
+          "text": "18年"
+        },
+        {
+          "label": "D",
+          "text": "30年"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-023"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "singleChoice",
+      "title": "从全面建设社会主义现代化国家进程的阶段安排看来，到2035年，我国将( )。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "全面建成小康社会"
+        },
+        {
+          "label": "B",
+          "text": "实现中华民族伟大复兴的中国梦"
+        },
+        {
+          "label": "C",
+          "text": "把我国建设成为富强美丽文明和谐的社会现代化强国。"
+        },
+        {
+          "label": "D",
+          "text": "基本实现社会主义现代化"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-024"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "singleChoice",
+      "title": "把握历史新方位，顺应时代新特点，党的十九大提出分( )实现全面建成社会主义现代化强国的战略安排。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "两个阶段"
+        },
+        {
+          "label": "B",
+          "text": "三个阶段"
+        },
+        {
+          "label": "C",
+          "text": "四个阶段"
+        },
+        {
+          "label": "D",
+          "text": "五个阶段"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-025"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "multipleChoice",
+      "title": "中国特色社会主义的总任务包括( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "实现社会主义现代化"
+        },
+        {
+          "label": "B",
+          "text": "最终达到共同富裕"
+        },
+        {
+          "label": "C",
+          "text": "解放和发展生产力"
+        },
+        {
+          "label": "D",
+          "text": "实现中华民族伟大复兴"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,D",
+      "id": "q-026"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "multipleChoice",
+      "title": "中国梦的科学内涵是：( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "国家富强"
+        },
+        {
+          "label": "B",
+          "text": "社会和谐"
+        },
+        {
+          "label": "C",
+          "text": "民族振兴"
+        },
+        {
+          "label": "D",
+          "text": "人民幸福"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,C,D",
+      "id": "q-027"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "multipleChoice",
+      "title": "中国梦的实现途径是：( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持中国道路"
+        },
+        {
+          "label": "B",
+          "text": "维护世界和平"
+        },
+        {
+          "label": "C",
+          "text": "弘扬中国精神"
+        },
+        {
+          "label": "D",
+          "text": "凝聚中国力量"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,C,D",
+      "id": "q-028"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "multipleChoice",
+      "title": "党的十九大报告中提出全面建设社会主义现代化国家的进程分两个阶段来安排( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "第一阶段，从2017年到2037年在全面建成小康社会的基础上，再奋斗15年，基本实现社会主义现代化"
+        },
+        {
+          "label": "B",
+          "text": "第二个阶段，从2037年到本世纪中叶在基本实现现代化的基础上，再奋斗15年，把我国建成富强民主文明和谐美丽的社会主义现代化强国"
+        },
+        {
+          "label": "C",
+          "text": "第一个阶段，从2020年到2035年，在全面建成小康社会的基础上，再奋斗15年，基本实现社会主义现代化"
+        },
+        {
+          "label": "D",
+          "text": "第二个阶段，从2035年到本世纪中叶，在基本实现现代化的基础上，再奋斗15年，把我国建成富强民主文明和谐美丽的社会主义现代化强国"
+        }
+      ],
+      "multiple": true,
+      "answer": "C,D",
+      "id": "q-029"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "multipleChoice",
+      "title": "中国梦是( )的梦，与世界各国人民的美好梦想相通。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "和平"
+        },
+        {
+          "label": "B",
+          "text": "发展"
+        },
+        {
+          "label": "C",
+          "text": "合作"
+        },
+        {
+          "label": "D",
+          "text": "共赢"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-030"
+    },
+    {
+      "chapter": "第二讲 坚持和发展中国特色社会主义的总任务",
+      "category": "short",
+      "title": "结合实际谈一谈中国梦的本质内涵和实现途径。",
+      "prompt": "请作答。",
+      "keywords": [
+        "中国梦的本质内涵是国家富强，民族振兴，人民幸福。中国梦的实现途径包括坚持"
+      ],
+      "options": [],
+      "answer": "中国梦的本质内涵是国家富强，民族振兴，人民幸福。中国梦的实现途径包括坚持中国道路，即中国特色社会主义道路；弘扬中国精神，即以爱国主义为核心的民族精神和以改革创新为核心的时代精神；凝聚中国力量，即全国各族人民大团结的力量。",
+      "id": "q-031"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "singleChoice",
+      "title": "( )是中国特色社会主义最本质的特征，是中国特色社会主义制度的最大优势。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "中国共产党领导"
+        },
+        {
+          "label": "B",
+          "text": "生产资料公有制"
+        },
+        {
+          "label": "C",
+          "text": "依法执政"
+        },
+        {
+          "label": "D",
+          "text": "共同富裕"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-032"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "singleChoice",
+      "title": "坚持党( )的领导核心地位，是党作为最高政治力量在治国理政中的必然要求。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "管理国家"
+        },
+        {
+          "label": "B",
+          "text": "总揽全局、协调各方"
+        },
+        {
+          "label": "C",
+          "text": "以人民为核心"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-033"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "singleChoice",
+      "title": "( )确认了党的领导在中国特色社会主义中的地位，也就确定了党在国家治理中的核心领导地位。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "法律"
+        },
+        {
+          "label": "B",
+          "text": "行政条例"
+        },
+        {
+          "label": "C",
+          "text": "《中国共产党章程(修正案)》和宪法"
+        },
+        {
+          "label": "D",
+          "text": "人民"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-034"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "singleChoice",
+      "title": "党的根本组织制度和领导制度是( )，这项制度把充分发扬党内民主和正确实行集中有机结合起来，既可以最大限度激发全党创造活力，又可以统一全党思想和行动，有效防止和克服议而不决、决而不行的分散主义，是科学合理而又有效率的制度。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "民主集中制"
+        },
+        {
+          "label": "B",
+          "text": "人民代表大会制度"
+        },
+        {
+          "label": "C",
+          "text": "请示报告制度"
+        },
+        {
+          "label": "D",
+          "text": "基层群众自治制度"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-035"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "singleChoice",
+      "title": "在国家治理体系的大棋局中，党中央是坐镇中军帐的( )，车马炮各展其长，一盘棋大局分明。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "中心"
+        },
+        {
+          "label": "B",
+          "text": "兵"
+        },
+        {
+          "label": "C",
+          "text": "帅"
+        },
+        {
+          "label": "D",
+          "text": "中轴"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-036"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "singleChoice",
+      "title": "( )必须是全面的、系统的、整体的，必须体现到经济建设、政治建设、文化建设、社会建设、生态文明建设和国防军队、祖国统一、外交工作、党的建设等各方面。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "人民代表大会制度"
+        },
+        {
+          "label": "B",
+          "text": "政治协商制度"
+        },
+        {
+          "label": "C",
+          "text": "党的领导"
+        },
+        {
+          "label": "D",
+          "text": "党指挥枪"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-037"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "singleChoice",
+      "title": "毛泽东同志曾作过一个生动的比喻：“一个桃子剖开来有几个核心吗？只有一个核心。”党的十九大把习近平总书记党中央的核心、全党的核心地位写入党章，旨在强调( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "要坚持党对一切工作的领导"
+        },
+        {
+          "label": "B",
+          "text": "党坚持以人民为中心的理念"
+        },
+        {
+          "label": "C",
+          "text": "把党的思想建设作为统领贯穿其中"
+        },
+        {
+          "label": "D",
+          "text": "以党的政治建设为主线，巩固党的执政地位"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-038"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "singleChoice",
+      "title": "坚持党的领导就要增强“四个意识”，四个意识是( )、核心意识、大局意识和看齐意识。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "为人民服务"
+        },
+        {
+          "label": "B",
+          "text": "政治意识"
+        },
+        {
+          "label": "C",
+          "text": "法治意识"
+        },
+        {
+          "label": "D",
+          "text": "领导意识"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-039"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "singleChoice",
+      "title": "习近平总书记强调：要教育引导全党从党的非凡历程中领会马克思主义是如何深刻改变中国、改变世界的，感悟马克思主义的真理力量和实践力量。这彰显了党重视( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "政治领导"
+        },
+        {
+          "label": "B",
+          "text": "思想领导"
+        },
+        {
+          "label": "C",
+          "text": "从严治党"
+        },
+        {
+          "label": "D",
+          "text": "看齐意识"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-040"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "singleChoice",
+      "title": "党的领导第一位的就是举旗定向。把方向就是要高举中国特色社会主义伟大旗帜，坚持以( )为指导，以高度自觉推进社会革命和自我革命。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "习近平新时代中国特色社会主义思想"
+        },
+        {
+          "label": "B",
+          "text": "经济建设"
+        },
+        {
+          "label": "C",
+          "text": "社会主义实践"
+        },
+        {
+          "label": "D",
+          "text": "改革开放"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-041"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "multipleChoice",
+      "title": "党的十九届六中全会以“十个坚持”系统总结百年伟大奋斗所积累的宝贵历史经验，并把“坚持党的领导”放在首位。这是基于( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "中国共产党是中国社会唯一的政治力量"
+        },
+        {
+          "label": "B",
+          "text": "中国共产党是领导我们事业的核心力量"
+        },
+        {
+          "label": "C",
+          "text": "中国共产党是中国人民最可靠的主心骨"
+        },
+        {
+          "label": "D",
+          "text": "国际形势是百年未有之大变局"
+        }
+      ],
+      "multiple": true,
+      "answer": "B,C",
+      "id": "q-042"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "multipleChoice",
+      "title": "自觉在思想上政治上行动上同党中央保持高度一致，我们就要做到( )和( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "增强“四个意识”"
+        },
+        {
+          "label": "B",
+          "text": "做到“两个维护”"
+        },
+        {
+          "label": "C",
+          "text": "坚持四项基本原则"
+        },
+        {
+          "label": "D",
+          "text": "坚持改革开放"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B",
+      "id": "q-043"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "multipleChoice",
+      "title": "党是最高政治领导力量，这是由我国国家性质和国体政体所决定的，是由国家宪法所确立的，是经过中国革命、建设、改革伟大实践所检验的，具有无可置疑的历史合理性、实践合理性和价值合理性。党是最高政治领导力量，主要体现在( )、( )、( )、( )等方面",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "引领政治方向"
+        },
+        {
+          "label": "B",
+          "text": "统领政治体系"
+        },
+        {
+          "label": "C",
+          "text": "决断重大事项"
+        },
+        {
+          "label": "D",
+          "text": "领导社会治理"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-044"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "multipleChoice",
+      "title": "中国共产党是中国特色社会主义事业的( )( )( )，团结带领人民开辟了中国特色社会主义道路，创立了中国特色社会主义理论，创建了中国特色社会主义制度，发展了中国特色社会主义文化。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "开创者"
+        },
+        {
+          "label": "B",
+          "text": "推动者"
+        },
+        {
+          "label": "C",
+          "text": "引领者"
+        },
+        {
+          "label": "D",
+          "text": "参与者"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-045"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "multipleChoice",
+      "title": "坚持党的全面领导，既要政治过硬，也要本领高强。要着力提高党( )( )( )( )的能力和定力，善于处理各种复杂矛盾，勇于战胜各种艰难险阻，牢牢把握工作主动权，把党总揽全局、协调各方落到实处。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "把方向"
+        },
+        {
+          "label": "B",
+          "text": "谋大局"
+        },
+        {
+          "label": "C",
+          "text": "定政策"
+        },
+        {
+          "label": "D",
+          "text": "促改革"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-046"
+    },
+    {
+      "chapter": "第三讲 坚持党的全面领导",
+      "category": "short",
+      "title": "根据所学知识，结合你自己的学习生活成长经历，谈谈对坚持党的全面领导的认识和理解。",
+      "prompt": "请作答。",
+      "keywords": [
+        "坚持党的领导是党和国家的根本所在、命脉所在，是全国各族人民的利益所系、幸"
+      ],
+      "options": [],
+      "answer": "一、坚持党的领导是党和国家的根本所在、命脉所在，是全国各族人民的利益所系、幸福所系，是中华民族的命运所系。党是最高政治领导力量 ，中国共产党领导是中国特色社会主义最本质的特征，中国共产党领导是中国特色社会主义制度的最大优势。二、党的领导是全面的、系统的、整体的。提高党把方向、谋大局、定政策、促改革的能力。三、做到自觉在思想上政治上行动上同党中央保持高度一致。增强“四个意识”，做到“两个维护”",
+      "id": "q-047"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "singleChoice",
+      "title": "( )是历史的创造者，是决定党和国家前途命运的根本力量。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "英雄"
+        },
+        {
+          "label": "B",
+          "text": "人民"
+        },
+        {
+          "label": "C",
+          "text": "领袖"
+        },
+        {
+          "label": "D",
+          "text": "制度"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-048"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "singleChoice",
+      "title": "我们党来自人民、植根人民、服务人民，一旦脱离群众，就会失去( )。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "生命力"
+        },
+        {
+          "label": "B",
+          "text": "战斗力"
+        },
+        {
+          "label": "C",
+          "text": "领导力"
+        },
+        {
+          "label": "D",
+          "text": "统治力"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-049"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "singleChoice",
+      "title": "面对突如其来的新冠肺炎疫情，我们坚持( )至上、( )至上，坚持动态清零不动摇，开展抗击疫情人民战争、总体战、阻击战，最大限度保护了人民生命安全和身体健康，统筹疫情防控和经济社会发展取得重大积极成果。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "生命 健康"
+        },
+        {
+          "label": "B",
+          "text": "经济 发展"
+        },
+        {
+          "label": "C",
+          "text": "人民 生命"
+        },
+        {
+          "label": "D",
+          "text": "人民 安全"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-050"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "singleChoice",
+      "title": "江山就是人民，人民就是江山。中国共产党领导人民打江山、守江山，守的是( )。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "国家政权"
+        },
+        {
+          "label": "B",
+          "text": "社会发展"
+        },
+        {
+          "label": "C",
+          "text": "人民的利益"
+        },
+        {
+          "label": "D",
+          "text": "人民的心"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-051"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "singleChoice",
+      "title": "( )是立党为公、执政为民的本质要求。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "为民造福"
+        },
+        {
+          "label": "B",
+          "text": "推动发展"
+        },
+        {
+          "label": "C",
+          "text": "维护稳定"
+        },
+        {
+          "label": "D",
+          "text": "改革开放"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-052"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "singleChoice",
+      "title": "我们要实现好、维护好、发展好( )，紧紧抓住人民最关心 最直接最现实的利益问题，",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "经济发展过程中的重大问题"
+        },
+        {
+          "label": "B",
+          "text": "政治建设过程中的敏感问题"
+        },
+        {
+          "label": "C",
+          "text": "最广大人民根本利益"
+        },
+        {
+          "label": "D",
+          "text": "社会主义法治公平"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-053"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "singleChoice",
+      "title": "我们党发展壮大的一条重要经验，就是始终把( )作为智慧和力量的源泉，始终把政治智慧的增长、执政本领的增强深深扎根于人民的创造性实践中。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "人民群众"
+        },
+        {
+          "label": "B",
+          "text": "理论创新"
+        },
+        {
+          "label": "C",
+          "text": "实践创新"
+        },
+        {
+          "label": "D",
+          "text": "科技发展"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-054"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "singleChoice",
+      "title": "( )立场是中国共产党的根本政治立场，是马克思主义政党区别于其他政党的显著标志。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "实践"
+        },
+        {
+          "label": "B",
+          "text": "人民"
+        },
+        {
+          "label": "C",
+          "text": "科学"
+        },
+        {
+          "label": "D",
+          "text": "人民代表大会制度"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-055"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "singleChoice",
+      "title": "( )立场是马克思主义政党区别于资产阶级政党的显著标志",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "人民"
+        },
+        {
+          "label": "B",
+          "text": "经济"
+        },
+        {
+          "label": "C",
+          "text": "资本"
+        },
+        {
+          "label": "D",
+          "text": "实践"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-056"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "singleChoice",
+      "title": "党性和人民性是( )的",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "高度一致"
+        },
+        {
+          "label": "B",
+          "text": "相互影响"
+        },
+        {
+          "label": "C",
+          "text": "互不相关"
+        },
+        {
+          "label": "D",
+          "text": "相互包含"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-057"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "multipleChoice",
+      "title": "以下哪些是进入新时代近十年来我们深入贯彻以人民为中心发展思想的具体表现( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "在幼有所育、学 有所教、劳有所得、病有所医、老有所养、住有所居、弱有所扶上持续用力"
+        },
+        {
+          "label": "B",
+          "text": "建成世界上规模最大的教育体系、社会保障体系、医疗卫生体系"
+        },
+        {
+          "label": "C",
+          "text": "人民群众获得感、 幸福感、安全感更加充实、更有保障、更可持续"
+        },
+        {
+          "label": "D",
+          "text": "共同富裕取得新成效"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-058"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "multipleChoice",
+      "title": "中国式现代化是人口规模巨大的现代化是( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "全体人民共同富裕的现代化"
+        },
+        {
+          "label": "B",
+          "text": "物质文明和精神文明相协调的现代化"
+        },
+        {
+          "label": "C",
+          "text": "人与 自然和谐共生的现代化"
+        },
+        {
+          "label": "D",
+          "text": "是走和平发展道路的现代化"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-059"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "multipleChoice",
+      "title": "党战胜一切困难和风险的根本保证是( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "党与人民风雨同舟、生死与共"
+        },
+        {
+          "label": "B",
+          "text": "党始终保持与人民血肉联系"
+        },
+        {
+          "label": "C",
+          "text": "一切从实际出发"
+        },
+        {
+          "label": "D",
+          "text": "进行改革开放"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B",
+      "id": "q-060"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "multipleChoice",
+      "title": "党性与人民性的关系是( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "党性寓于人民性之中"
+        },
+        {
+          "label": "B",
+          "text": "没有脱离人民性的党性"
+        },
+        {
+          "label": "C",
+          "text": "也没有脱离党性的人民性"
+        },
+        {
+          "label": "D",
+          "text": "二者互不相关"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-061"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "multipleChoice",
+      "title": "中国共产党是人民利益的忠实代表，表现在( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "中国共产党从来不代表任何利益集团的利益"
+        },
+        {
+          "label": "B",
+          "text": "中国共产党从来不代表任何利益集团的利益"
+        },
+        {
+          "label": "C",
+          "text": "中国共产党从来不代表任何特权阶层的利益"
+        },
+        {
+          "label": "D",
+          "text": "中国共产党始终立于不败之地"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-062"
+    },
+    {
+      "chapter": "第四讲 坚持以人民为中心",
+      "category": "short",
+      "title": "为什么说人民对美好生活的向往是党的奋斗目标？",
+      "prompt": "请作答。",
+      "keywords": [
+        "人民立场是中国共产党的根本政治立场。人民立场是马克思主义政党区别于资产阶",
+        "为中国人民某幸福是中国共产党人多的初心。中国共产党是人民利益的忠实代表；",
+        "中国共产党为人民的美好生活而不懈奋斗。党准确把握人民对美好生活的新期待；"
+      ],
+      "options": [],
+      "answer": "(一)人民立场是中国共产党的根本政治立场。人民立场是马克思主义政党区别于资产阶级政党的显著标志；全心全意为人民服务是党的根本宗旨；党性和人民性是高度一致的。\n(二)为中国人民某幸福是中国共产党人多的初心。中国共产党是人民利益的忠实代表；党始终把人民放在心中最高位置。\n(三)中国共产党为人民的美好生活而不懈奋斗。党准确把握人民对美好生活的新期待；党把所有精力都用在让老百姓过好日子上；党带领人民继续创造美好生活。",
+      "id": "q-063"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "singleChoice",
+      "title": "当前国内生产总值稳居世界第二位的国家是()。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "德国"
+        },
+        {
+          "label": "B",
+          "text": "中国"
+        },
+        {
+          "label": "C",
+          "text": "日本"
+        },
+        {
+          "label": "D",
+          "text": "法国"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-064"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "singleChoice",
+      "title": "()是引领发展的第一动力。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "生产"
+        },
+        {
+          "label": "B",
+          "text": "改革"
+        },
+        {
+          "label": "C",
+          "text": "创新"
+        },
+        {
+          "label": "D",
+          "text": "优化"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-065"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "singleChoice",
+      "title": "“在经济发展水平落后的情况下，一段时间的主要任务是要跑得快，但跑过一定路程后，就要注意调整关系，注重发展的整体效能，否则‘木桶效应’就会愈加显现，一系列社会矛盾会不断加深。”这强调的是新发展理念中的()。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "创新"
+        },
+        {
+          "label": "B",
+          "text": "协调"
+        },
+        {
+          "label": "C",
+          "text": "开放"
+        },
+        {
+          "label": "D",
+          "text": "共享"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-066"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "singleChoice",
+      "title": "新发展格局的基本内涵是()。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "国际大循环为主体、国内国际双循环相互独立"
+        },
+        {
+          "label": "B",
+          "text": "国内大循环为主体、国内国际双循环相互独立"
+        },
+        {
+          "label": "C",
+          "text": "国际大循环为主体、国内国际双循环相互促进"
+        },
+        {
+          "label": "D",
+          "text": "国内大循环为主体、国内国际双循环相互促进"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-067"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "singleChoice",
+      "title": "构建新发展格局最本质的特征是()。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "关起门来搞国内循环"
+        },
+        {
+          "label": "B",
+          "text": "以外循环为主体"
+        },
+        {
+          "label": "C",
+          "text": "实现高水平的自立自强"
+        },
+        {
+          "label": "D",
+          "text": "全面扩大开放"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-068"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "singleChoice",
+      "title": "新时代我国经济发展的基本特征，是由高速增长阶段转向()发展阶段。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "低速"
+        },
+        {
+          "label": "B",
+          "text": "高质量"
+        },
+        {
+          "label": "C",
+          "text": "缓慢"
+        },
+        {
+          "label": "D",
+          "text": "中高质量"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-069"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "singleChoice",
+      "title": "在新常态下，我国经济发展的动力要从主要依靠资源和低成本劳动力等要素投入转向()。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "创新驱动"
+        },
+        {
+          "label": "B",
+          "text": "人才驱动"
+        },
+        {
+          "label": "C",
+          "text": "资金驱动"
+        },
+        {
+          "label": "D",
+          "text": "政策驱动"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-070"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "singleChoice",
+      "title": "脱贫攻坚取得胜利后，要全面推进()，这是“三农”工作重心的历史性转移。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "乡村振兴"
+        },
+        {
+          "label": "B",
+          "text": "农民增收"
+        },
+        {
+          "label": "C",
+          "text": "农村基础设施建设"
+        },
+        {
+          "label": "D",
+          "text": "耕地保护"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-071"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "singleChoice",
+      "title": "()是中国特色社会主义的重要物质基础和政治基础，关系公有制主体地位的巩固，关系我们党的执政地位和执政能力，关系我国社会主义制度。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "国有企业"
+        },
+        {
+          "label": "B",
+          "text": "集体企业"
+        },
+        {
+          "label": "C",
+          "text": "民营企业"
+        },
+        {
+          "label": "D",
+          "text": "外资企业"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-072"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "singleChoice",
+      "title": "党的十八届三中全会提出,要坚持使市场在资源配置中起()作用。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "基础性"
+        },
+        {
+          "label": "B",
+          "text": "中心化"
+        },
+        {
+          "label": "C",
+          "text": "关键性"
+        },
+        {
+          "label": "D",
+          "text": "决定性"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-073"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "multipleChoice",
+      "title": "新发展阶段就是()的阶段",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "全面建设社会主义现代化国家"
+        },
+        {
+          "label": "B",
+          "text": "全面建成小康社会"
+        },
+        {
+          "label": "C",
+          "text": "向第二个百年奋斗目标进军"
+        },
+        {
+          "label": "D",
+          "text": "向第一个百年奋斗目标进军"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,C",
+      "id": "q-074"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "multipleChoice",
+      "title": "共享发展理念的内涵主要包括()。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "全民共享"
+        },
+        {
+          "label": "B",
+          "text": "全面共享"
+        },
+        {
+          "label": "C",
+          "text": "共建共享"
+        },
+        {
+          "label": "D",
+          "text": "渐进共享"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-075"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "multipleChoice",
+      "title": "加快建设全国统一大市场的目标包括()。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "持续推动国内市场高效畅通和规模拓展"
+        },
+        {
+          "label": "B",
+          "text": "加快营造稳定公平透明可预期的营商环境"
+        },
+        {
+          "label": "C",
+          "text": "进一步降低市场交易成本"
+        },
+        {
+          "label": "D",
+          "text": "促进科技创新和产业升级"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-076"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "multipleChoice",
+      "title": "推进供给侧结构性改革“三去一降一补”中的“三去”是指()。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "去产能"
+        },
+        {
+          "label": "B",
+          "text": "去库存"
+        },
+        {
+          "label": "C",
+          "text": "去杠杆"
+        },
+        {
+          "label": "D",
+          "text": "去产量"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-077"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "multipleChoice",
+      "title": "基于新的实践和发展需要，党的十九届四中全会将()并列作为社会主义基本经济制度。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "公有制为主体、多种所有制经济共同发展"
+        },
+        {
+          "label": "B",
+          "text": "按劳分配为主体、多种分配方式并存"
+        },
+        {
+          "label": "C",
+          "text": "社会主义市场经济体制"
+        },
+        {
+          "label": "D",
+          "text": "规范和引导资本健康发展"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-078"
+    },
+    {
+      "chapter": "第五讲 以新发展理念引领高质量发展",
+      "category": "short",
+      "title": "如何理解我国进入新发展阶段的基本依据？",
+      "prompt": "请作答。",
+      "keywords": [
+        "党的十九届五中全会提出，全面建成小康社会、实现第一个百年奋斗目标之后， ",
+        "就理论依据而言，马克思主义是远大理想和现实目标相结合、历史必然性和发展阶",
+        "从历史依据来看，新发展阶段是我们党带领人民迎来从站起来、富起来到强起来历",
+        "就现实依据来讲，我们已经拥有开启新征程、实现新的更高目标的雄厚物质基础。"
+      ],
+      "options": [],
+      "answer": "党的十九届五中全会提出，全面建成小康社会、实现第一个百年奋斗目标之后， 我们要乘势而上开启全面建设社会主义现代化国家新征程、向第二个百年奋斗目标进军，这标志着我国进入了一个新发展阶段。作出这样的战略判断，有着深刻的依据。\n就理论依据而言，马克思主义是远大理想和现实目标相结合、历史必然性和发展阶段性相统一的统一论者，坚信人类社会必然走向共产主义，但实现这一崇高目标必然经历若干历史阶段。社会主义本身是共产主义的初级阶段，而我们中国又处在社会主义的初级阶段。今天我们所处的新发展阶段，就是社会主义初级阶段中的一个阶段，同时是其中经过几十年积累、站到了新的起点上的一个阶段。\n从历史依据来看，新发展阶段是我们党带领人民迎来从站起来、富起来到强起来历史性跨越的新阶段。党成立后，团结带领人民经过二十八年浴血奋战和顽强奋斗，建立了中华人民共和国，实现了从新民主主义革命到社会主义革命的历史性跨越。新中国成立后，我们党团结带领人民创造性完成社会主义改造，确立社会主义基本制度，大规模开展社会主义经济文化建设，实现了从社会主义革命到社会主义建设的历史性跨越。进入历史新时期，我们党带领人民进行改革开放新的伟大革命，成功开辟了中国特色社会主义道路，实现了社会主义现代化进程中新的历史性跨越，迎来了中华民族伟大复兴的光明前景。今天，我们正在此前发展的基础上续写全面建设社会主义现代化国家新的历史。\n就现实依据来讲，我们已经拥有开启新征程、实现新的更高目标的雄厚物质基础。经过新中国成立以来的不懈奋斗，我国经济实力、科技实力、综合国力和人民生活水平跃上了新的大台阶，成为世界第二大经济体、第一大工业国、第一大货物贸易国、第一大外汇储备国，国内生产总值超过一百万亿元，人均国内生产总值超过一万美元，城镇化率超过百分之六十，中等收入群体超过四亿人。特别是全面建成小康社会取得伟大历史成果，解决困扰中华民族几千年的绝对贫困问题取得历史性成就。这在我国社会主义现代化建设进程中具有里程碑意义，为我国进入新发展阶段、朝着第二个百年奋斗目标进军奠定了坚实基础。",
+      "id": "q-079"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "singleChoice",
+      "title": "( )是当代中国发展进步的活力之源，是坚持和发展中国特色社会主义的关键一招。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "创新发展"
+        },
+        {
+          "label": "B",
+          "text": "社会主义市场经济体制"
+        },
+        {
+          "label": "C",
+          "text": "改革开放"
+        },
+        {
+          "label": "D",
+          "text": "以人民为中心"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-080"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "singleChoice",
+      "title": "党的十八届三中全会做出了全面深化改革的决定，把( )确定为全面深化改革的总目标。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "全面脱贫攻坚"
+        },
+        {
+          "label": "B",
+          "text": "改革开放和全面建设社会主义现代化"
+        },
+        {
+          "label": "C",
+          "text": "完善和发展中国特色社会主义制度、推进国家治理体系和治理能力现代化"
+        },
+        {
+          "label": "D",
+          "text": "社会主义市场经济体制改革"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-081"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "singleChoice",
+      "title": "下面说法不正确的一项是( )。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "“全面深化改革”中，经济体制改革始终是改革重点，经济体制改革对其他的改革起着一个牵引的作用"
+        },
+        {
+          "label": "B",
+          "text": "“四个全面”每个要素之间是完全处在等同和并列地位的"
+        },
+        {
+          "label": "C",
+          "text": "“四个全面”有机联系、缺一不可，相互之间谁也离不开谁"
+        },
+        {
+          "label": "D",
+          "text": "“全面深化改革”“全面依法治国”“全面从严治党”支撑着“全面建成小康社会”目标实现"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-082"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "singleChoice",
+      "title": "( )是决定当代中国命运的关键一招，也是决定实现“两个一百年”奋斗目标、实现中华民族伟大复兴的关键一招。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "加强党的建设"
+        },
+        {
+          "label": "B",
+          "text": "改革开放"
+        },
+        {
+          "label": "C",
+          "text": "全面贯彻新发展理念"
+        },
+        {
+          "label": "D",
+          "text": "发展社会主义民主政治"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-083"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "singleChoice",
+      "title": "改革开放的实践证明,( )是关系党和国家事业发展的根本性、全局性、稳定性、长期性问题。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "发展"
+        },
+        {
+          "label": "B",
+          "text": "改革"
+        },
+        {
+          "label": "C",
+          "text": "制度"
+        },
+        {
+          "label": "D",
+          "text": "理论"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-084"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "singleChoice",
+      "title": "( )提出“改革是中国的第二次革命。”",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "毛泽东"
+        },
+        {
+          "label": "B",
+          "text": "周恩来"
+        },
+        {
+          "label": "C",
+          "text": "邓小平"
+        },
+        {
+          "label": "D",
+          "text": "江泽民"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-085"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "singleChoice",
+      "title": "全面深化改革是有( )、有立场、有原则的。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "方向"
+        },
+        {
+          "label": "B",
+          "text": "思想"
+        },
+        {
+          "label": "C",
+          "text": "理论"
+        },
+        {
+          "label": "D",
+          "text": "指导"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-086"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "singleChoice",
+      "title": "坚持把改革的力度、发展的速度和社会可承受的程度统一起来,把( )作为正确处理改革发展稳定关系的结合点,在保持社会稳定中推进改革发展,通过改革发展促进社会稳定。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "改善人民生活"
+        },
+        {
+          "label": "B",
+          "text": "发展社会主义民主政治"
+        },
+        {
+          "label": "C",
+          "text": "培育和弘扬社会主义核心价值观"
+        },
+        {
+          "label": "D",
+          "text": "深化生态文明体制改革"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-087"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "singleChoice",
+      "title": "完善和发展中国特色社会主义制度,推进国家治理体系和治理能力现代化,这两句话是一个整体,前一句规定了根本方向,后一句规定了实现路径,我们是在( )这个方向上推进国家治理体系和治理能力现代化。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "发展社会主义民主政治"
+        },
+        {
+          "label": "B",
+          "text": "加强和完善国家治理"
+        },
+        {
+          "label": "C",
+          "text": "中国特色社会主义道路"
+        },
+        {
+          "label": "D",
+          "text": "中国特色社会主义文化"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-088"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "singleChoice",
+      "title": "提出建立( )的改革目标,是我们党在建设中国特色社会主义进程中的重大理论和实践创新,解决了世界上其他社会主义国家长期没有解决的一个重大问题。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "人民当家作主制度体系"
+        },
+        {
+          "label": "B",
+          "text": "党的领导制度体系"
+        },
+        {
+          "label": "C",
+          "text": "生态文明制度体系"
+        },
+        {
+          "label": "D",
+          "text": "社会主义市场经济体制"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-089"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "multipleChoice",
+      "title": "全面深化改革的总目标是( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "完善和发展中国特色社会主义制度"
+        },
+        {
+          "label": "B",
+          "text": "建设中国特色社会主义法治体系"
+        },
+        {
+          "label": "C",
+          "text": "坚持新时代党的建设总要求"
+        },
+        {
+          "label": "D",
+          "text": "推进国家治理体系和治理能力现代化"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,D",
+      "id": "q-090"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "multipleChoice",
+      "title": "全面深化改革必须始终( )。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持和完善中国特色社会主义制度"
+        },
+        {
+          "label": "B",
+          "text": "坚持以人民为中心的改革价值取向"
+        },
+        {
+          "label": "C",
+          "text": "坚持党对改革的集中统一领导"
+        },
+        {
+          "label": "D",
+          "text": "坚持独立自主和对外开放相统一"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-091"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "multipleChoice",
+      "title": "国家治理体系是在党领导下管理国家的制度体系，是—整套紧密相连、相互协调的国家制度；国家治理能力则是运用国家制度管理社会各方面事务的能力。二者的关系主要表现为( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "提高国家治理能力可以充分发挥国家治理体系的效能"
+        },
+        {
+          "label": "B",
+          "text": "好的国家治理体系可以提高国家治理能力"
+        },
+        {
+          "label": "C",
+          "text": "国家治理体系和治理能力是相辅相成的有机整体"
+        },
+        {
+          "label": "D",
+          "text": "国家治理体系越完备，国家治理能力就一定越强"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-092"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "multipleChoice",
+      "title": "党的十八届三中全会提出“创新社会治理体制”,是社会治理理念的重大转变。本次全会提出的“治理”与过去所熟悉的“管理”虽然只有一字之差，但其中却蕴含着重要的理念转变，治理更为强调主体的多元参与。改进社会治理的方式有( )。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持系统治理"
+        },
+        {
+          "label": "B",
+          "text": "坚持行政治理"
+        },
+        {
+          "label": "C",
+          "text": "坚持综合治理"
+        },
+        {
+          "label": "D",
+          "text": "坚持源头治理"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-093"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "multipleChoice",
+      "title": "坚持和完善中国特色社会主义制度、推进国家治理体系和治理能力现代化是一个有机统一体，不可分割，以下对于制度和治理之间关系的表述正确的是( )。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "制度是治理的依据，制度的性质决定治理的方式"
+        },
+        {
+          "label": "B",
+          "text": "治理是制度的实践，制度的实践过程就是治理"
+        },
+        {
+          "label": "C",
+          "text": "制度和治理两者相辅相成、相得益彰"
+        },
+        {
+          "label": "D",
+          "text": "国家治理体系越完善，国家治理能力就越强"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-094"
+    },
+    {
+      "chapter": "第六讲 全面深化改革",
+      "category": "short",
+      "title": "如何理解全面深化改革的总目标？",
+      "prompt": "请作答。",
+      "keywords": [
+        "党的十八届三中全会对全面深化改革作出顶层设计和全面部署提出了全面深化改革",
+        "第一，完善和发展中国特色社会主义制度，推进国家治理体系和治理能力现代化，",
+        "第二，完善和发展中国特色社会主义制度，推进国家治理体系和治理能力现代化，",
+        "第三，完善和发展中国特色社会主义制度，推进国家治理体系和治理能力现代化，"
+      ],
+      "options": [],
+      "answer": "党的十八届三中全会对全面深化改革作出顶层设计和全面部署提出了全面深化改革的总目标：完善和发展中国特色社会主义制度，推进国家治理体系和治理能力现代化。\n第一，完善和发展中国特色社会主义制度，推进国家治理体系和治理能力现代化，是实现社会主义现代化题中应有之义。完善和发展中国特色社会主义制度，目的是为了更好地提高党带领人民管理经济社会事务的能力；推进国家治理体系和治理能力现代化，是为了更好发挥制度优势，把制度优势转化为管理经济社会事务的效能。两者一脉相承、有机统一。\n第二，完善和发展中国特色社会主义制度，推进国家治理体系和治理能力现代化，是新的时代条件下加强党的执政能力建设的必然要求。对一个国家、一个政党来讲，治理体系和治理能力是制度建设和制度执行力的集中体现。我们党已经在全国执政64年，无论是在制度建设还是在管理经济社会事务方面都取得了巨大成就，积累了许多经验。\n第三，完善和发展中国特色社会主义制度，推进国家治理体系和治理能力现代化，要求我们在加强制度建设的同时，把治理能力建设摆在更加突出的位置。长期以来，我们十分重视制度建设，通过不懈努力不断完善各方面的制度和体制机制，但在如何发挥好制度效能方面重视不够。很多制度都已建立起来，很多体制机制看起来也很完善，很多法律法规和政策措施就摆在那里，但就是落不到实处，不能很好地发挥作用。",
+      "id": "q-095"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "singleChoice",
+      "title": "社会主义民主政治的本质属性是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "全过程人民民主"
+        },
+        {
+          "label": "B",
+          "text": "人民民主专政"
+        },
+        {
+          "label": "C",
+          "text": "无产阶级专政"
+        },
+        {
+          "label": "D",
+          "text": "人民民主"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-096"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "singleChoice",
+      "title": "我国的根本政治制度是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "党的领导"
+        },
+        {
+          "label": "B",
+          "text": "人民代表大会制度"
+        },
+        {
+          "label": "C",
+          "text": "中国共产党领导的多党合作和政治协商制度"
+        },
+        {
+          "label": "D",
+          "text": "民族区域自治制度"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-097"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "singleChoice",
+      "title": "下列哪个是专门协商机构( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "人民代表大会"
+        },
+        {
+          "label": "B",
+          "text": "人民政府"
+        },
+        {
+          "label": "C",
+          "text": "人民政协"
+        },
+        {
+          "label": "D",
+          "text": "人民法院"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-098"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "singleChoice",
+      "title": "企事业单位民主管理制度的基本形式是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "职工议事会"
+        },
+        {
+          "label": "B",
+          "text": "基层党委会"
+        },
+        {
+          "label": "C",
+          "text": "基层工会"
+        },
+        {
+          "label": "D",
+          "text": "职工代表大会"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-099"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "singleChoice",
+      "title": "人类历史上第一次实现多数人对少数人的统治的民主是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "资本主义民主"
+        },
+        {
+          "label": "B",
+          "text": "社会主义民主"
+        },
+        {
+          "label": "C",
+          "text": "无产阶级民主"
+        },
+        {
+          "label": "D",
+          "text": "资产阶级民主"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-100"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "singleChoice",
+      "title": "社会主义民主政治的本质和核心( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "人民当家做主"
+        },
+        {
+          "label": "B",
+          "text": "党的领导"
+        },
+        {
+          "label": "C",
+          "text": "依法治国"
+        },
+        {
+          "label": "D",
+          "text": "人民民主协商"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-101"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "singleChoice",
+      "title": "实现社会主义现代化的政治前提( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "党的领导"
+        },
+        {
+          "label": "B",
+          "text": "人民民主"
+        },
+        {
+          "label": "C",
+          "text": "依法治国"
+        },
+        {
+          "label": "D",
+          "text": "实现中国梦"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-102"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "singleChoice",
+      "title": "2021年11月11日，《中共中央关于党的百年奋斗重大成就和历史经验的决议》将( )习近平新时代中国特色社会主义思想的“十个明确”之中。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "发展全过程人民民主"
+        },
+        {
+          "label": "B",
+          "text": "人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾"
+        },
+        {
+          "label": "C",
+          "text": "坚持以人民为中心的发展思想"
+        },
+        {
+          "label": "D",
+          "text": "建设社会主义法治国家"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-103"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "singleChoice",
+      "title": "社会主义民主政治的本质特征是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "党的领导"
+        },
+        {
+          "label": "B",
+          "text": "人民当家作主"
+        },
+        {
+          "label": "C",
+          "text": "依法治国"
+        },
+        {
+          "label": "D",
+          "text": "民主协商"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-104"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "singleChoice",
+      "title": "人民当家作主和依法治国的根本保证( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "全过程人民民主"
+        },
+        {
+          "label": "B",
+          "text": "民主协商"
+        },
+        {
+          "label": "C",
+          "text": "党的领导"
+        },
+        {
+          "label": "D",
+          "text": "统一战线"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-105"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "singleChoice",
+      "title": "党领导人民治理国家的基本方式( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "依法治国"
+        },
+        {
+          "label": "B",
+          "text": "建设法制国家"
+        },
+        {
+          "label": "C",
+          "text": "完善法制建设"
+        },
+        {
+          "label": "D",
+          "text": "以德治国"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-106"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "multipleChoice",
+      "title": "全过程人民民主包括( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "民主选举"
+        },
+        {
+          "label": "B",
+          "text": "民主协商"
+        },
+        {
+          "label": "C",
+          "text": "民主决策"
+        },
+        {
+          "label": "D",
+          "text": "民主管理"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-107"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "multipleChoice",
+      "title": "全过程人民民主在实际效果上体现为( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "过程民主和成果民主"
+        },
+        {
+          "label": "B",
+          "text": "程序民主和实质民主"
+        },
+        {
+          "label": "C",
+          "text": "直接民主和间接民主"
+        },
+        {
+          "label": "D",
+          "text": "人民民主和国家意志"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-108"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "multipleChoice",
+      "title": "中国共产党与各民主党派关系是( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "长期共存"
+        },
+        {
+          "label": "B",
+          "text": "互相监督"
+        },
+        {
+          "label": "C",
+          "text": "肝胆相照"
+        },
+        {
+          "label": "D",
+          "text": "荣辱与共"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-109"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "multipleChoice",
+      "title": "全国人民代表大会及其常委会具有下述哪项权力( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "立法权"
+        },
+        {
+          "label": "B",
+          "text": "监督权"
+        },
+        {
+          "label": "C",
+          "text": "决定权"
+        },
+        {
+          "label": "D",
+          "text": "任免权"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-110"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "multipleChoice",
+      "title": "社会主义协商民主包括( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "政党协商"
+        },
+        {
+          "label": "B",
+          "text": "人大协商"
+        },
+        {
+          "label": "C",
+          "text": "政府协商"
+        },
+        {
+          "label": "D",
+          "text": "政协协商"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-111"
+    },
+    {
+      "chapter": "第七讲 发展全过程人民民主",
+      "category": "short",
+      "title": "如何正确理解党的领导、人民当家作主、依法治国三者协有机统一的关系？",
+      "prompt": "请作答。",
+      "keywords": [
+        "走中国特色社会主义政治发展道路，必须坚持党的领导、人民当家作主、依法治国",
+        "第一，党的领导是人民当家作主和依法治国的根本保证。中国共产党是中国特色社",
+        "第二，人民当家作主是中国特色社会主义民主政治的本质特征。发展社会主义民主",
+        "第三，坚持依法治国是党领导人民治理国家的基本方式。实行依法治国，就是广大",
+        "党的领导、人民当家作主和依法治国三者统一于我国社会主义民主政治伟大实践。"
+      ],
+      "options": [],
+      "answer": "走中国特色社会主义政治发展道路，必须坚持党的领导、人民当家作主、依法治国有机统一。\n第一，党的领导是人民当家作主和依法治国的根本保证。中国共产党是中国特色社会主义事业的领导核心。发展社会主义民主政治，建设社会主义法治国家，核心在于坚持党的领导。共产党执政就是领导和支持人民当家作主，最广泛地动员和组织人民群众依法管理国家和社会事务，管理经济和文化事业，维护和实现人民群众的根本利益。\n第二，人民当家作主是中国特色社会主义民主政治的本质特征。发展社会主义民主政治，建设社会主义政治文明，要始终把人民当家作主作为出发点和归宿，立足于一切为了人民，一切依靠人民，一切工作从根本上说都要致力于为广大人民谋利益。\n第三，坚持依法治国是党领导人民治理国家的基本方式。实行依法治国，就是广大人民群众在党的领导下，依照宪法和法律规定，通过各种途径和形式，管理国家事务，管理经济和文化事业，管理社会事务，保证国家各项工作都依法进行，逐步实现社会主义民主的制度化、法律化。\n党的领导、人民当家作主和依法治国三者统一于我国社会主义民主政治伟大实践。在我国政治生活中，党是居于领导地位的，加强党的集中统一领导，支持人大、政府、政协和法院、检察院依法依章程履行职能、开展工作、发挥作用，这两个方面是统一的。要改进党的领导方式和执政方式，保证党领导人民有效治理国家；扩大人民有序政治参与，保证人民依法实行民主选举、民主协商、民主决策、民主管理、民主监督；维护国家法治统一、尊严、权威，加强人权法治保障，保证人民依法享有广泛权利和自由。巩固基层政权，完善基层民主制度，保障人民知情权、参与权、表达权、监督权。健全依法决策机制，构建决策科学、执行坚决、监督有力的权力运行机制。各级领导干部要增强民主意识，发扬民主作风，接受人民监督，当好人民公仆。\n26.\n27.\n28.",
+      "id": "q-112"
+    },
+    {
+      "chapter": "第八讲 全面依法治国",
+      "category": "singleChoice",
+      "title": "社会主义民主政治的本质特征是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "人民当家作主"
+        },
+        {
+          "label": "B",
+          "text": "以资本为本"
+        },
+        {
+          "label": "C",
+          "text": "公民当家作主"
+        },
+        {
+          "label": "D",
+          "text": "中国共产党的领导"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-113"
+    },
+    {
+      "chapter": "第八讲 全面依法治国",
+      "category": "singleChoice",
+      "title": "要坚持完善以( )为核心的中国特色社会主义法律体系",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "民法典"
+        },
+        {
+          "label": "B",
+          "text": "宪法"
+        },
+        {
+          "label": "C",
+          "text": "党规党纪"
+        },
+        {
+          "label": "D",
+          "text": "部门规章"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-114"
+    },
+    {
+      "chapter": "第八讲 全面依法治国",
+      "category": "singleChoice",
+      "title": "中国特色社会主义最本质的特征，也是社会主义法治最根本的保证是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "人民当家作主"
+        },
+        {
+          "label": "B",
+          "text": "依宪执政"
+        },
+        {
+          "label": "C",
+          "text": "中国共产党的领导"
+        },
+        {
+          "label": "D",
+          "text": "完善的法律体系"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-115"
+    },
+    {
+      "chapter": "第八讲 全面依法治国",
+      "category": "singleChoice",
+      "title": "( )是制度之治最基本最稳定最可靠的保障。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "圣贤之治"
+        },
+        {
+          "label": "B",
+          "text": "守法公民"
+        },
+        {
+          "label": "C",
+          "text": "法治"
+        },
+        {
+          "label": "D",
+          "text": "清官好官"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-116"
+    },
+    {
+      "chapter": "第八讲 全面依法治国",
+      "category": "singleChoice",
+      "title": "要坚持全过程贯彻落实全面依法治国，以下说法不准确的是()",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "科学立法"
+        },
+        {
+          "label": "B",
+          "text": "严格执法"
+        },
+        {
+          "label": "C",
+          "text": "公正司法"
+        },
+        {
+          "label": "D",
+          "text": "群众守法"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-117"
+    },
+    {
+      "chapter": "第八讲 全面依法治国",
+      "category": "singleChoice",
+      "title": "全面推进依法治国涉及很多方面，在实际工作中必须有一个总揽全局、牵引各方的总抓手，这个总抓手就是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "建设中国特色社会主义法律体系"
+        },
+        {
+          "label": "B",
+          "text": "建设中国特色社会主义法制体系"
+        },
+        {
+          "label": "C",
+          "text": "建设中国特色社会主义法治体系"
+        },
+        {
+          "label": "D",
+          "text": "完善党的领导各项制度体系"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-118"
+    },
+    {
+      "chapter": "第八讲 全面依法治国",
+      "category": "singleChoice",
+      "title": "坚持依法治国首先要坚持( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "全民普法"
+        },
+        {
+          "label": "B",
+          "text": "依宪治国"
+        },
+        {
+          "label": "C",
+          "text": "建设德才兼备的高素质法治工作队伍"
+        },
+        {
+          "label": "D",
+          "text": "抓住领导干部这个“关键少数”"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-119"
+    },
+    {
+      "chapter": "第八讲 全面依法治国",
+      "category": "singleChoice",
+      "title": "法治建设必须要牢牢抓住“关键少数”，在我国，履行推进法治建设第一责任人职责的是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "党政主要负责人"
+        },
+        {
+          "label": "B",
+          "text": "分管政法相关工作的副职"
+        },
+        {
+          "label": "C",
+          "text": "各级法院院长"
+        },
+        {
+          "label": "D",
+          "text": "各级检察院检察长"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-120"
+    },
+    {
+      "chapter": "第八讲 全面依法治国",
+      "category": "multipleChoice",
+      "title": "用明确的法律规范来调节社会生活、维护社会秩序，是古今中外的通用手段，应有效发挥法治的( )保障作用。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "固根本"
+        },
+        {
+          "label": "B",
+          "text": "稳预期"
+        },
+        {
+          "label": "C",
+          "text": "利长远"
+        },
+        {
+          "label": "D",
+          "text": "高效率"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-121"
+    },
+    {
+      "chapter": "第八讲 全面依法治国",
+      "category": "multipleChoice",
+      "title": "党的十八届四中全会通过的《中共中央关于全面推进依法治国若干重大问题的决定》，提出全面依法治国的总目标是( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "建设中国特色社会主义法治体系"
+        },
+        {
+          "label": "B",
+          "text": "建设中国特色社会主义法制体系"
+        },
+        {
+          "label": "C",
+          "text": "建设社会主义法治国家"
+        },
+        {
+          "label": "D",
+          "text": "建设社会主义法制国家"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,C",
+      "id": "q-122"
+    },
+    {
+      "chapter": "第八讲 全面依法治国",
+      "category": "multipleChoice",
+      "title": "中国特色社会主义法治体系包括( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "完备的法律规范体系"
+        },
+        {
+          "label": "B",
+          "text": "高效的法治实施体系"
+        },
+        {
+          "label": "C",
+          "text": "严密的法治监督体系"
+        },
+        {
+          "label": "D",
+          "text": "完善的党内法规体系"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-123"
+    },
+    {
+      "chapter": "第八讲 全面依法治国",
+      "category": "multipleChoice",
+      "title": "坚持( )，提高社会治理法治化水平",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "碎片化治理"
+        },
+        {
+          "label": "B",
+          "text": "依法治理"
+        },
+        {
+          "label": "C",
+          "text": "综合治理"
+        },
+        {
+          "label": "D",
+          "text": "源头治理"
+        }
+      ],
+      "multiple": true,
+      "answer": "B,C,D",
+      "id": "q-124"
+    },
+    {
+      "chapter": "第八讲 全面依法治国",
+      "category": "multipleChoice",
+      "title": "要坚持依法治国、依法执政、依法行政共同推进，( )一体建设",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "法治国家"
+        },
+        {
+          "label": "B",
+          "text": "法治政府"
+        },
+        {
+          "label": "C",
+          "text": "法治社会"
+        },
+        {
+          "label": "D",
+          "text": "法治团体"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-125"
+    },
+    {
+      "chapter": "第八讲 全面依法治国",
+      "category": "short",
+      "title": "结合个人理解，请简要论述为什么说在中国“党大还是法大”是一个伪命题，该如何正确认识把握党和法的关系？",
+      "prompt": "请作答。",
+      "keywords": [
+        "党和法、党的领导和依法治国是高度统一的",
+        "党和法的关系是政治和法治关系的集中反映",
+        "权大还是法大是个真命题",
+        "结合个人理解进行论述"
+      ],
+      "options": [],
+      "answer": "1、党和法、党的领导和依法治国是高度统一的。法是党的主张和人民意愿的统一体现，党既领导人民制定宪法法律，也领导人民实施宪法法律，党自身必须在宪法法律范围内活动。\n2、党和法的关系是政治和法治关系的集中反映。法治当中有政治，没有脱离政治的法治。全面依法治国，是为了进一步巩固党的执政地位、改善党的执政方式、提高党的执政能力，保证党和国家长治久安。\n3、“权大还是法大”是个真命题。每个党政组织、每个领导干部必须服从和遵守宪法法律，不能把党的领导作为个人以言代法、以权压法、徇私枉法的挡箭牌。各级领导干部在全面推进依法治国的进程中，在行使人民所赋予的各项权力时，必须牢牢树立“权不能大于法”基本行为准则，牢记法律红线不可逾越、法律底线不可触碰。\n4、结合个人理解进行论述。",
+      "id": "q-126"
+    },
+    {
+      "chapter": "第八讲 全面依法治国",
+      "category": "short",
+      "title": "结合个人理解，谈谈中国特色社会主义法治体系包含哪些内容？",
+      "prompt": "请作答。",
+      "keywords": [
+        "完备的法律规范体系",
+        "高效的法治实施体系",
+        "严密的法治监督体系",
+        "有力的法治保障体系",
+        "完善的党内法规体系"
+      ],
+      "options": [],
+      "answer": "1、中国特色社会主义法治体系包含完备的法律规范体系，高效的法治实施体系，严密的法治监督体系，有力的法治保障体系，完善的党内法规体系。\n2、结合个人理解进行论述。",
+      "id": "q-127"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "singleChoice",
+      "title": "( )是更基础、更广泛、更深厚的自信。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "道路自信"
+        },
+        {
+          "label": "B",
+          "text": "理论自信"
+        },
+        {
+          "label": "C",
+          "text": "制度自信"
+        },
+        {
+          "label": "D",
+          "text": "文化自信"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-128"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "singleChoice",
+      "title": "( )是党的一项极端重要的工作。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "经济建设工作"
+        },
+        {
+          "label": "B",
+          "text": "意识形态工作"
+        },
+        {
+          "label": "C",
+          "text": "政治建设工作"
+        },
+        {
+          "label": "D",
+          "text": "社会建设工作"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-129"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "singleChoice",
+      "title": "( )是意识形态斗争的主阵地、主战场、最前沿。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "互联网"
+        },
+        {
+          "label": "B",
+          "text": "电视机"
+        },
+        {
+          "label": "C",
+          "text": "报纸"
+        },
+        {
+          "label": "D",
+          "text": "广播"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-130"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "singleChoice",
+      "title": "文化的影响力首先是( )的影响力。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "经济实力"
+        },
+        {
+          "label": "B",
+          "text": "政治实力"
+        },
+        {
+          "label": "C",
+          "text": "价值观念"
+        },
+        {
+          "label": "D",
+          "text": "军事力量"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-131"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "singleChoice",
+      "title": "( )是中国共产党、中华人民共和国最鲜亮的底色。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "金色"
+        },
+        {
+          "label": "B",
+          "text": "红色"
+        },
+        {
+          "label": "C",
+          "text": "蓝色"
+        },
+        {
+          "label": "D",
+          "text": "紫色"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-132"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "singleChoice",
+      "title": "争取国际话语权就是要解决( )的问题。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "挨打"
+        },
+        {
+          "label": "B",
+          "text": "挨饿"
+        },
+        {
+          "label": "C",
+          "text": "挨骂"
+        },
+        {
+          "label": "D",
+          "text": "挨整"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-133"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "singleChoice",
+      "title": "政权的瓦解往往是从( )开始的。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "思想领域"
+        },
+        {
+          "label": "B",
+          "text": "经济领域"
+        },
+        {
+          "label": "C",
+          "text": "政治领域"
+        },
+        {
+          "label": "D",
+          "text": "社会领域"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-134"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "singleChoice",
+      "title": "( )是当代中国文化发展的灵魂。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "中华优秀传统文化"
+        },
+        {
+          "label": "B",
+          "text": "革命文化"
+        },
+        {
+          "label": "C",
+          "text": "社会主义先进文化"
+        },
+        {
+          "label": "D",
+          "text": "马克思主义"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-135"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "singleChoice",
+      "title": "在核心价值体系和核心价值观中，( )具有十分重要的作用。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "风俗价值"
+        },
+        {
+          "label": "B",
+          "text": "道德价值"
+        },
+        {
+          "label": "C",
+          "text": "法律价值"
+        },
+        {
+          "label": "D",
+          "text": "知识价值"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-136"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "singleChoice",
+      "title": "提升国家文化软实力和中华文化影响力要用( )培根铸魂。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "中华优秀传统文化"
+        },
+        {
+          "label": "B",
+          "text": "革命文化"
+        },
+        {
+          "label": "C",
+          "text": "社会主义先进文化"
+        },
+        {
+          "label": "D",
+          "text": "中国特色社会主义文化"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-137"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "multipleChoice",
+      "title": "中国特色社会主义文化主要包括( )三部分。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "中华优秀传统文化"
+        },
+        {
+          "label": "B",
+          "text": "革命文化"
+        },
+        {
+          "label": "C",
+          "text": "社会主义先进文化"
+        },
+        {
+          "label": "D",
+          "text": "民族文化"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-138"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "multipleChoice",
+      "title": "推进文化事业和文化产业全面发展，需要坚持( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "把社会效益放在首位"
+        },
+        {
+          "label": "B",
+          "text": "把经济效益放在首位"
+        },
+        {
+          "label": "C",
+          "text": "社会效益和经济效益相统一"
+        },
+        {
+          "label": "D",
+          "text": "社会效益和经济效益相分离"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,C",
+      "id": "q-139"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "multipleChoice",
+      "title": "做好意识形态工作事关( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "党的前途命运"
+        },
+        {
+          "label": "B",
+          "text": "国家长治久安"
+        },
+        {
+          "label": "C",
+          "text": "民族凝聚力和向心力"
+        },
+        {
+          "label": "D",
+          "text": "人民幸福生活"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-140"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "multipleChoice",
+      "title": "社会主义核心价值观的个人层面包括( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "爱国"
+        },
+        {
+          "label": "B",
+          "text": "敬业"
+        },
+        {
+          "label": "C",
+          "text": "诚信"
+        },
+        {
+          "label": "D",
+          "text": "友善"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-141"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "multipleChoice",
+      "title": "对待传统文化需要警惕的两种错误倾向是( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "文化中心主义"
+        },
+        {
+          "label": "B",
+          "text": "文化复古主义"
+        },
+        {
+          "label": "C",
+          "text": "文化相对主义"
+        },
+        {
+          "label": "D",
+          "text": "文化虚无主义"
+        }
+      ],
+      "multiple": true,
+      "answer": "B,D",
+      "id": "q-142"
+    },
+    {
+      "chapter": "第九讲 建设社会主义文化强国",
+      "category": "short",
+      "title": "如何提升国家文化软实力和中华文化影响力？",
+      "prompt": "请作答。",
+      "keywords": [
+        "推动中华优秀传统文化创造性转化、创新性发展",
+        "用中国特色社会主义文化培根铸魂",
+        "推进文化事业和文化产业全面发展",
+        "讲好中国故事，传播好中国声音"
+      ],
+      "options": [],
+      "answer": "(一)推动中华优秀传统文化创造性转化、创新性发展\n(二)用中国特色社会主义文化培根铸魂\n(三)推进文化事业和文化产业全面发展\n(四)讲好中国故事，传播好中国声音",
+      "id": "q-143"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "singleChoice",
+      "title": "人民美好生活需要日益广泛，不仅对物质文化生活提出了更高要求，而且在民主、法治、公平、正义、安全、( )等方面的要求日益增长。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "教育"
+        },
+        {
+          "label": "B",
+          "text": "就业"
+        },
+        {
+          "label": "C",
+          "text": "社保"
+        },
+        {
+          "label": "D",
+          "text": "环境"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-144"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "singleChoice",
+      "title": "人民对美好生活的向往就是我们的( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "奋斗目标"
+        },
+        {
+          "label": "B",
+          "text": "本质要求"
+        },
+        {
+          "label": "C",
+          "text": "出发点和落脚点"
+        },
+        {
+          "label": "D",
+          "text": "紧迫任务"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-145"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "singleChoice",
+      "title": "增进民生福祉是我们坚持立党为公、执政为民的( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "奋斗目标"
+        },
+        {
+          "label": "B",
+          "text": "本质要求"
+        },
+        {
+          "label": "C",
+          "text": "出发点和落脚点"
+        },
+        {
+          "label": "D",
+          "text": "紧迫任务"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-146"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "singleChoice",
+      "title": "民生是最大的( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "经济"
+        },
+        {
+          "label": "B",
+          "text": "政治"
+        },
+        {
+          "label": "C",
+          "text": "要求"
+        },
+        {
+          "label": "D",
+          "text": "任务"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-147"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "singleChoice",
+      "title": "经济发展是改善民生的( )，增进民生福祉是发展的根本目的",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "前提"
+        },
+        {
+          "label": "B",
+          "text": "基础"
+        },
+        {
+          "label": "C",
+          "text": "条件"
+        },
+        {
+          "label": "D",
+          "text": "任务"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-148"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "singleChoice",
+      "title": "( )是最大的民生工程、民心工程、根基工程，是社会稳定的重要保障。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "教育"
+        },
+        {
+          "label": "B",
+          "text": "就业"
+        },
+        {
+          "label": "C",
+          "text": "收入"
+        },
+        {
+          "label": "D",
+          "text": "社保"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-149"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "singleChoice",
+      "title": "加强和创新社会治理，关键在( )。要完善党委领导、政府负责、民主协商、社会协同、公众参与、法治保障、科技支撑的社会治理体系，充分调动各方面积极性，建设人人有责、人人尽责、人人享有的社会治理共同体。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "制度创新"
+        },
+        {
+          "label": "B",
+          "text": "体制创新"
+        },
+        {
+          "label": "C",
+          "text": "理论创新"
+        },
+        {
+          "label": "D",
+          "text": "治理创新"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-150"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "singleChoice",
+      "title": "( )治理是国家治理的基石，统筹推进乡镇(街道)和城乡社区治理，是实现国家治理体系和治理能力现代化的基础工程。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "基层"
+        },
+        {
+          "label": "B",
+          "text": "社会"
+        },
+        {
+          "label": "C",
+          "text": "乡镇"
+        },
+        {
+          "label": "D",
+          "text": "城乡"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-151"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "singleChoice",
+      "title": "健全党组织领导的自治、( )、德治相结合的城乡基层治理体系",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "民主"
+        },
+        {
+          "label": "B",
+          "text": "法治"
+        },
+        {
+          "label": "C",
+          "text": "正义"
+        },
+        {
+          "label": "D",
+          "text": "公平"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-152"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "singleChoice",
+      "title": "改善民生要按照( )、突出重点、完善制度、引导预期的工作思路，",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "守住底线"
+        },
+        {
+          "label": "B",
+          "text": "覆盖面大"
+        },
+        {
+          "label": "C",
+          "text": "效果明显"
+        },
+        {
+          "label": "D",
+          "text": "针对性强"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-153"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "singleChoice",
+      "title": "改善民生，要采取( )、覆盖面更大、作用更直接、效果更明显的举措，把人民群众的小事当作自己的大事，从人民群众关心的事情做起，从让人民群众满意的事情做起，带领人民不断创造美好生活。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "针对性更强"
+        },
+        {
+          "label": "B",
+          "text": "突出重点"
+        },
+        {
+          "label": "C",
+          "text": "完善制度"
+        },
+        {
+          "label": "D",
+          "text": "引导预期"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-154"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "singleChoice",
+      "title": "( )，为脱贫攻坚提供坚强政治和组织保证",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持精准扶贫方略"
+        },
+        {
+          "label": "B",
+          "text": "坚持调动广大贫困群众积极性"
+        },
+        {
+          "label": "C",
+          "text": "坚持党的领导"
+        },
+        {
+          "label": "D",
+          "text": "坚持弘扬和衷共济、团结互助美德"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-155"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "singleChoice",
+      "title": "伟大抗疫精神包括：( )、举国同心、舍生忘死、尊重科学、命运与共。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "生命至上"
+        },
+        {
+          "label": "B",
+          "text": "上下同心"
+        },
+        {
+          "label": "C",
+          "text": "精准务实"
+        },
+        {
+          "label": "D",
+          "text": "攻坚克难"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-156"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "multipleChoice",
+      "title": "保障和改善民生的重要原则( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "尽力而为"
+        },
+        {
+          "label": "B",
+          "text": "尽量满足"
+        },
+        {
+          "label": "C",
+          "text": "向富国看齐"
+        },
+        {
+          "label": "D",
+          "text": "量力而行"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,D",
+      "id": "q-157"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "multipleChoice",
+      "title": "脱贫攻坚精神：上下同心、( )、不负人民。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "尽锐出战"
+        },
+        {
+          "label": "B",
+          "text": "精准务实"
+        },
+        {
+          "label": "C",
+          "text": "开拓创新"
+        },
+        {
+          "label": "D",
+          "text": "攻坚克难"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-158"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "multipleChoice",
+      "title": "加强和创新社会治理，不断改进社会治理方式，社会治理方式包括：系统治理、( )结合起来，探索一条符合中国社会发展实际、更可持续的中国特色社会主义社会治理之路，打造共建共治共享的社会治理格局。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "专项治理"
+        },
+        {
+          "label": "B",
+          "text": "综合治理"
+        },
+        {
+          "label": "C",
+          "text": "依法治理"
+        },
+        {
+          "label": "D",
+          "text": "源头治理"
+        }
+      ],
+      "multiple": true,
+      "answer": "B,C,D",
+      "id": "q-159"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "multipleChoice",
+      "title": "要完善党委领导、( )、法治保障、科技支撑的社会治理体系，充分调动各方面积极性，建设人人有责、人人尽责、人人享有的社会治理共同体。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "政府负责"
+        },
+        {
+          "label": "B",
+          "text": "民主协商"
+        },
+        {
+          "label": "C",
+          "text": "社会协同"
+        },
+        {
+          "label": "D",
+          "text": "公众参与"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-160"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "multipleChoice",
+      "title": "坚持专群结合、群防群治，提高社会治安( )水平，形成问题联治、工作联动、平安联创的工作机制。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "社会化"
+        },
+        {
+          "label": "B",
+          "text": "法治化"
+        },
+        {
+          "label": "C",
+          "text": "专业化"
+        },
+        {
+          "label": "D",
+          "text": "智能化"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-161"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "multipleChoice",
+      "title": "改善民生要按照( )的工作思路，",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "守住底线"
+        },
+        {
+          "label": "B",
+          "text": "突出重点"
+        },
+        {
+          "label": "C",
+          "text": "完善制度"
+        },
+        {
+          "label": "D",
+          "text": "引导预期"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-162"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "multipleChoice",
+      "title": "改善民生，要采取( )的举措，把人民群众的小事当作自己的大事，从人民群众关心的事情做起，从让人民群众满意的事情做起，带领人民不断创造美好生活。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "针对性更强"
+        },
+        {
+          "label": "B",
+          "text": "覆盖面更大"
+        },
+        {
+          "label": "C",
+          "text": "作用更直接"
+        },
+        {
+          "label": "D",
+          "text": "效果更明显"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-163"
+    },
+    {
+      "chapter": "第十讲 加强以民生为重点的社会建设",
+      "category": "short",
+      "title": "怎样增强人民获得感、幸福感、安全感？",
+      "prompt": "请作答。",
+      "keywords": [
+        "民生是人民幸福之基、社会和谐之本。在发展经济的基础上不断提高人民生活水平"
+      ],
+      "options": [],
+      "answer": "民生是人民幸福之基、社会和谐之本。在发展经济的基础上不断提高人民生活水平，实现人民群众对美好生活的向往，是党和国家一切工作的根本目的。在发展中保障和改善民生，就是要多谋民生之利、多解民生之忧，在发展中补齐民生短板、促进社会公平正义，抓住人民最关心最直接最现实的利益问题，在幼有所育、学有所教、劳有所得、病有所医、老有所养、住有所居、弱有所扶等方面不断取得新进展，不断满足人民日益增长的美好生活需要。加强和创新社会治理，逐步实现社会治理结构的合理化、治理方式的科学化、治理过程的民主化，有力推进国家治理现代化。通过这些措施和路径，不断增强人民获得感、幸福感、安全感。",
+      "id": "q-164"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "singleChoice",
+      "title": "党的( )把生态文明建设纳入中国特色社会主义“五位一体”总体布局。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "十五大"
+        },
+        {
+          "label": "B",
+          "text": "十六大"
+        },
+        {
+          "label": "C",
+          "text": "十七大"
+        },
+        {
+          "label": "D",
+          "text": "十八大"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-165"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "singleChoice",
+      "title": "人与( )是生命共同体。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "自然"
+        },
+        {
+          "label": "B",
+          "text": "社会"
+        },
+        {
+          "label": "C",
+          "text": "团体"
+        },
+        {
+          "label": "D",
+          "text": "政党"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-166"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "singleChoice",
+      "title": "绿水青山就是金山银山，揭示了保护生态环境就是保护( )、改善生态环境就是改善( )的道理。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "意识形态"
+        },
+        {
+          "label": "B",
+          "text": "生产关系"
+        },
+        {
+          "label": "C",
+          "text": "生产力"
+        },
+        {
+          "label": "D",
+          "text": "上层建筑"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-167"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "singleChoice",
+      "title": "发展经济和保护环境并不矛盾，最终目的都是为了实现( )。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "征服自然"
+        },
+        {
+          "label": "B",
+          "text": "民生福祉"
+        },
+        {
+          "label": "C",
+          "text": "开发自然"
+        },
+        {
+          "label": "D",
+          "text": "利用自然"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-168"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "singleChoice",
+      "title": "( )是指我国承诺2030年前二氧化碳的排放不再增长，达到峰值之后逐步降低。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "碳达峰"
+        },
+        {
+          "label": "B",
+          "text": "碳中和"
+        },
+        {
+          "label": "C",
+          "text": "碳排放"
+        },
+        {
+          "label": "D",
+          "text": "碳交易"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-169"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "singleChoice",
+      "title": "( )是指企业、团体或个人测算，在一定时间内直接或间接产生的温室气体排放总量，通过植树造林、节能减排等形式，抵消自身产生的二氧化碳排放量，实现二氧化碳“零排放”。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "碳达峰"
+        },
+        {
+          "label": "B",
+          "text": "碳中和"
+        },
+        {
+          "label": "C",
+          "text": "碳排放"
+        },
+        {
+          "label": "D",
+          "text": "碳交易"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-170"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "singleChoice",
+      "title": "( )报告首次明确提出了建设生态文明。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "十八届四中全会"
+        },
+        {
+          "label": "B",
+          "text": "十八届三中全会"
+        },
+        {
+          "label": "C",
+          "text": "十八大"
+        },
+        {
+          "label": "D",
+          "text": "十七大"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-171"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "singleChoice",
+      "title": "在新发展理念中，( )注重解决的是人与自然和谐共生的问题，必须实现经济社会发展和生态环境保护协同推进。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "创新"
+        },
+        {
+          "label": "B",
+          "text": "协调"
+        },
+        {
+          "label": "C",
+          "text": "绿色"
+        },
+        {
+          "label": "D",
+          "text": "开放"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-172"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "singleChoice",
+      "title": "( ) 应该是人与自然相处时应秉持的首要态度。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "崇拜自然"
+        },
+        {
+          "label": "B",
+          "text": "尊重自然"
+        },
+        {
+          "label": "C",
+          "text": "顺应自然"
+        },
+        {
+          "label": "D",
+          "text": "保护自然"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-173"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "singleChoice",
+      "title": "( ) 应该是人与自然相处时应承担的重要职责。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "崇拜自然"
+        },
+        {
+          "label": "B",
+          "text": "尊重自然"
+        },
+        {
+          "label": "C",
+          "text": "顺应自然"
+        },
+        {
+          "label": "D",
+          "text": "保护自然"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-174"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "multipleChoice",
+      "title": "建设生态文明是一场涉及( )的革命性变革。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "生产方式"
+        },
+        {
+          "label": "B",
+          "text": "生活方式"
+        },
+        {
+          "label": "C",
+          "text": "思维方式"
+        },
+        {
+          "label": "D",
+          "text": "价值方式"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-175"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "multipleChoice",
+      "title": "坚持绿水青山就是金山银山，就要把经济活动、人的行为限制在自然资源和生态环境能够承受的限度内，加快划定并严守( )三条红线。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "生态保护红线"
+        },
+        {
+          "label": "B",
+          "text": "环境质量底线"
+        },
+        {
+          "label": "C",
+          "text": "资源利用上线"
+        },
+        {
+          "label": "D",
+          "text": "经济增长底线"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-176"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "multipleChoice",
+      "title": "我们要坚持( )的方针，要像保护眼睛一样保护生态环境，像对待生命一样对待生态环境。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "经济增长优先"
+        },
+        {
+          "label": "B",
+          "text": "节约优先"
+        },
+        {
+          "label": "C",
+          "text": "保护优先"
+        },
+        {
+          "label": "D",
+          "text": "自然恢复"
+        }
+      ],
+      "multiple": true,
+      "answer": "B,C,D",
+      "id": "q-177"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "multipleChoice",
+      "title": "习近平生态文明思想包括( )。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持人与自然和谐共生；绿水青山就是金山银山"
+        },
+        {
+          "label": "B",
+          "text": "良好生态环境是最普惠的民生福祉"
+        },
+        {
+          "label": "C",
+          "text": "统筹山水林田湖草沙系统治理；用最严格制度最严密法治保护生态环境"
+        },
+        {
+          "label": "D",
+          "text": "共谋全球生态文明建设"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-178"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "multipleChoice",
+      "title": "良好生态环境是最普惠的民生福祉，要坚持( )，重点解决损害群众健康的突出环境问题，加快改善生态环境质量。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "生态惠民"
+        },
+        {
+          "label": "B",
+          "text": "征服自然"
+        },
+        {
+          "label": "C",
+          "text": "生态利民"
+        },
+        {
+          "label": "D",
+          "text": "生态为民"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,C,D",
+      "id": "q-179"
+    },
+    {
+      "chapter": "第十一讲 建设社会主义生态文明",
+      "category": "short",
+      "title": "如何理解绿水青山就是金山银山？",
+      "prompt": "请作答。",
+      "keywords": [
+        "绿水青山和金山银山，是对生态环境保护和经济发展的形象化表达，这两者绝不是",
+        "发展是硬道理，但绝不能不考虑或者很少考虑环境的承载能力，绝不能一味索取资"
+      ],
+      "options": [],
+      "answer": "绿水青山和金山银山，是对生态环境保护和经济发展的形象化表达，这两者绝不是对立的，而是辩证统一的。这深刻揭示了保护生态环境就是保护生产力、改善生态环境就是发展生产力的道理，清晰指明了实现发展和保护协同共生的新路径。经济发展不是对资源和生态环境的竭泽而渔，生态环境保护也不应是舍弃经济发展的缘木求鱼，而是要坚持在发展中保护、在保护中发展。\n发展是硬道理，但绝不能不考虑或者很少考虑环境的承载能力，绝不能一味索取资源。绿水青山本身蕴含无穷的经济价值，还可以源源不断地带来金山银山。马克思主义认为，自然资源作为劳动资料，是构成生产力的基本要素。在社会生产中，人和自然是同时起作用的，没有自然界、没有感性的外部世界，就什么也不能创造。保护生态环境就是保护自然价值和增值自然资本，就是保护经济社会发展的潜力和后劲。时至今日，现代经济社会发展对自然生态的依赖程度越来越高，绿色生态已经成为最大财富、最大优势、最大品牌。",
+      "id": "q-180"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "singleChoice",
+      "title": "把( )作为唯一的根本的标准，是有效履行我军根本职能的内在要求，也是提高军队建设质量效益的客观需要。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "政治建军"
+        },
+        {
+          "label": "B",
+          "text": "军事改革"
+        },
+        {
+          "label": "C",
+          "text": "战斗力"
+        },
+        {
+          "label": "D",
+          "text": "军事创新"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-181"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "singleChoice",
+      "title": "力争到二〇三五年______国防和军队现代化，到本世纪中叶把人民军队______世界一流军队。( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "全面实现；基本建成"
+        },
+        {
+          "label": "B",
+          "text": "全面实现；全面建成"
+        },
+        {
+          "label": "C",
+          "text": "基本实现；基本建成"
+        },
+        {
+          "label": "D",
+          "text": "基本实现；全面建成"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-182"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "singleChoice",
+      "title": "国家安全是安邦定国的重要基石，( )是全国各族人民根本利益所在。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "加快经济发展"
+        },
+        {
+          "label": "B",
+          "text": "维护国家统一"
+        },
+        {
+          "label": "C",
+          "text": "促进国际合作"
+        },
+        {
+          "label": "D",
+          "text": "维护国家安全"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-183"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "singleChoice",
+      "title": "军队是要准备打仗的，一切工作都必须坚持( )标准，向能打仗、打胜仗聚焦。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "战斗力"
+        },
+        {
+          "label": "B",
+          "text": "斗争力"
+        },
+        {
+          "label": "C",
+          "text": "战争力"
+        },
+        {
+          "label": "D",
+          "text": "硬实力"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-184"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "singleChoice",
+      "title": "( )是党指挥枪原则落地生根的坚实基础。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "支部建在排上"
+        },
+        {
+          "label": "B",
+          "text": "支部建在连上"
+        },
+        {
+          "label": "C",
+          "text": "支部建在营上"
+        },
+        {
+          "label": "D",
+          "text": "支部建在团上"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-185"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "singleChoice",
+      "title": "国防和军队改革取得历史性突破，形成军委管总、战区主战、( )新格局，人民军队组织架构和力量体系实现革命性重塑。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "党委领导"
+        },
+        {
+          "label": "B",
+          "text": "战区主建"
+        },
+        {
+          "label": "C",
+          "text": "军种主战"
+        },
+        {
+          "label": "D",
+          "text": "军种主建"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-186"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "singleChoice",
+      "title": "( )是两岸关系的政治基础。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "继续推进两岸“三通”"
+        },
+        {
+          "label": "B",
+          "text": "促进两岸人文交流"
+        },
+        {
+          "label": "C",
+          "text": "协商解决两岸同胞关心的问题"
+        },
+        {
+          "label": "D",
+          "text": "一个中国原则"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-187"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "singleChoice",
+      "title": "( ),是决定军队建设的政治方向。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "军民融合是关键"
+        },
+        {
+          "label": "B",
+          "text": "能打胜仗是核心"
+        },
+        {
+          "label": "C",
+          "text": "听党指挥是灵魂"
+        },
+        {
+          "label": "D",
+          "text": "作风优良是保证"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-188"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "singleChoice",
+      "title": "全党全军全国各族人民要大力弘扬( )的光荣传统，不断发展坚如磐石的军政军民关系。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "军爱民"
+        },
+        {
+          "label": "B",
+          "text": "民拥军"
+        },
+        {
+          "label": "C",
+          "text": "军爱民、民拥军"
+        },
+        {
+          "label": "D",
+          "text": "军民团结"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-189"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "singleChoice",
+      "title": "( )是军队最重要的战略资源。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "武装装备"
+        },
+        {
+          "label": "B",
+          "text": "优良传统"
+        },
+        {
+          "label": "C",
+          "text": "军事人才"
+        },
+        {
+          "label": "D",
+          "text": "战斗精神"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-190"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "multipleChoice",
+      "title": "党在新时代的强军目标是建设一支( )的人民军队。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "听党指挥"
+        },
+        {
+          "label": "B",
+          "text": "能打胜仗"
+        },
+        {
+          "label": "C",
+          "text": "作风优良"
+        },
+        {
+          "label": "D",
+          "text": "敢于创新"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-191"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "multipleChoice",
+      "title": "坚持党对军队绝对领导的主要制度包括( )。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "军队最高领导权和指挥权属于党中央和中央军委，中央军委实行主席负责制"
+        },
+        {
+          "label": "B",
+          "text": "实行党委制、政治委员制、政治机关制"
+        },
+        {
+          "label": "C",
+          "text": "实行党委统一的集体领导下的首长分工负责制"
+        },
+        {
+          "label": "D",
+          "text": "实行支部建在连上"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-192"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "multipleChoice",
+      "title": "要着力培养有灵魂、有本事、有血性、有品德的新时代革命军人，锻造具有( )的过硬部队，确保我军永远立于不败之地。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "铁一般信仰"
+        },
+        {
+          "label": "B",
+          "text": "铁一般信念"
+        },
+        {
+          "label": "C",
+          "text": "铁一般纪律"
+        },
+        {
+          "label": "D",
+          "text": "铁一般担当"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-193"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "multipleChoice",
+      "title": "构建一体化的国家战略体系和能力，是一个系统工程，涉及领域宽、范围广、内容多，必须加强集中统一领导，努力形成( )的组织管理体系。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "统一领导"
+        },
+        {
+          "label": "B",
+          "text": "军地协调"
+        },
+        {
+          "label": "C",
+          "text": "顺畅高效"
+        },
+        {
+          "label": "D",
+          "text": "系统完备"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-194"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "multipleChoice",
+      "title": "党的十八大以来，人民军队重振政治纲纪、( )，在中国特色强军之路上迈出了坚定步伐。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "重塑组织形态"
+        },
+        {
+          "label": "B",
+          "text": "重整斗争格局"
+        },
+        {
+          "label": "C",
+          "text": "重构建设布局"
+        },
+        {
+          "label": "D",
+          "text": "重树作风形象"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,D",
+      "id": "q-195"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "short",
+      "title": "如何理解习近平强军思想的主要内容？",
+      "prompt": "请作答。",
+      "keywords": [
+        "强国必须强军",
+        "听党指挥、能打胜仗、作风优良",
+        "党对军队的绝对领导",
+        "聚焦能打仗、打胜仗",
+        "政治建军、改革强军、科技强军、人才强军、依法治军"
+      ],
+      "options": [],
+      "answer": "一是明确强国必须强军，巩固国防和强大人民军队是新时代坚持和发展中国特色社会主义、实现中华民族伟大复兴的战略支撑。\n二是明确党在新时代的强军目标是建设一支听党指挥、能打胜仗、作风优良的人民军队，必须同国家现代化进程相一致，力争到2035年基本实现国防和军队现代化，到本世纪中叶把人民军队全面建成世界一流军队。\n三是明确党对军队的绝对领导是人民军队建军之本、强军之魂，必须全面贯彻党领导军队的一系列根本原则和制度，确保部队绝对忠诚、绝对纯洁、绝对可靠。\n四是明确军队是要准备打仗的，必须聚焦能打仗、打胜仗，创新发展军事战略指导，构建中国特色现代作战体系，全面提高新时代备战打仗能力，有效塑造态势、管控危机、遏制战争、打赢战争。\n五是明确作风优良是我军鲜明特色和政治优势，必须加强作风建设、纪律建设，坚定不移正风肃纪、反腐惩恶，大力弘扬我党我军光荣传统和优良作风，永葆人民军队性质、宗旨、本色。\n六是明确推进强军事业必须坚持政治建军、改革强军、科技强军、人才强军、依法治军，更加注重聚焦实战、更加注重创新驱动、更加注重体系建设、更加注重集约高效、更加注重军民融合，全面提高革命化现代化正规化水平。\n七是明确改革是强军的必由之路，必须推进军队组织形态现代化，构建中国特色现代军事力量体系，完善中国特色社会主义军事制度。\n八是明确创新是引领发展的第一动力，必须坚持向科技创新要战斗力，统筹推进军事理论、技术、组织、管理、文化等各方面创新，建设创新型人民军队。\n九是明确现代化军队必须构建中国特色军事法治体系，推进治军方式根本性转变，提高国防和军队建设法治化水平。\n十是明确军民融合发展是兴国之举、强军之策，必须坚持发展和安全兼顾、富国和强军统一，形成全要素、多领域、高效益军民融合深度发展格局，构建一体化的国家战略体系和能力。",
+      "id": "q-196"
+    },
+    {
+      "chapter": "第十二讲 建设巩固国防和强大人民军队",
+      "category": "short",
+      "title": "为什么说军民融合是强军兴军的必由之路？",
+      "prompt": "请作答。",
+      "keywords": [
+        "兴国之举",
+        "强军之策",
+        "制胜之基",
+        "富国和强军是实现中华民族伟大复兴的两大基石"
+      ],
+      "options": [],
+      "answer": "统筹经济建设与国防建设的关系，是一个事关国之兴衰、民之福祉的战略问题。党的十八大以来，习主席着眼实现中国梦强军梦，把军民融合发展与推进“四个全面”战略布局、实践“五大发展理念”结合起来，与贯彻总体国家安全观、落实新形势下军事战略方针结合起来，为新形势下打破军民二元分离结构，统筹布局、整体推进经济建设和国防建设，实现协调发展、平衡发展、兼容发展指明了前进方向。\n富国和强军是实现中华民族伟大复兴的两大基石。推动经济建设和国防建设融合发展，将中国梦强军梦融为一体，统一于中国特色社会主义伟大事业，贯穿于中华民族伟大复兴历史进程，是兴国之举、强军之策、制胜之基。\n兴国之举。富国是强军的基本依托，强军是富国的安全保障。做好军民融合发展这篇大文章，就能最大限度发掘融合发展这个潜力点、增长点，培育发展新动力，打开发展新空间。\n强军之策。实施军民融合发展战略，就是要在更广范围、更高层次、更深程度上把国防和军队现代化建设与经济社会发展结合起来，为实现强军兴军提供丰厚的资源和可持续发展的后劲。\n制胜之基。当今世界，信息化战争条件下的体系对抗，已集中表现为以国家整体实力为基础的体系对抗。实施军民融合发展战略，就是要牢牢把握现代战争制胜机理，充分发挥党政军民的整体力量，提高基于信息系统的体系作战能力。\n把军民融合的理念和要求贯穿经济建设和国防建设全过程，推动军民融合深度发展落地生根、开花结果。",
+      "id": "q-197"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "singleChoice",
+      "title": "坚持总体国家安全观，必须坚持( )至上。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "内部安全"
+        },
+        {
+          "label": "B",
+          "text": "国民安全"
+        },
+        {
+          "label": "C",
+          "text": "国家利益"
+        },
+        {
+          "label": "D",
+          "text": "国土安全"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-198"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "singleChoice",
+      "title": "坚持总体国家安全观，必须以( )为宗旨。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "经济安全"
+        },
+        {
+          "label": "B",
+          "text": "文化安全"
+        },
+        {
+          "label": "C",
+          "text": "政治安全"
+        },
+        {
+          "label": "D",
+          "text": "人民安全"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-199"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "singleChoice",
+      "title": "坚持总体国家安全观，必须以( )为根本。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "经济安全"
+        },
+        {
+          "label": "B",
+          "text": "政治安全"
+        },
+        {
+          "label": "C",
+          "text": "文化安全"
+        },
+        {
+          "label": "D",
+          "text": "人民安全"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-200"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "singleChoice",
+      "title": "坚持总体国家安全观，要坚持以( )为依托。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "促进国际安全"
+        },
+        {
+          "label": "B",
+          "text": "维护经济安全"
+        },
+        {
+          "label": "C",
+          "text": "确保政治安全"
+        },
+        {
+          "label": "D",
+          "text": "确保人民安全"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-201"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "singleChoice",
+      "title": "总体国家安全观强调做好国家安全工作的系统思维和方法，做到( )统筹。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "三个"
+        },
+        {
+          "label": "B",
+          "text": "四个"
+        },
+        {
+          "label": "C",
+          "text": "五个"
+        },
+        {
+          "label": "D",
+          "text": "六个"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-202"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "singleChoice",
+      "title": "( )是更高层次更具前瞻性的维护，要发挥负责任大国作用，引导国际社会共同塑造更加公正合理的国际新秩序。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "构建"
+        },
+        {
+          "label": "B",
+          "text": "塑造"
+        },
+        {
+          "label": "C",
+          "text": "开拓"
+        },
+        {
+          "label": "D",
+          "text": "创造"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-203"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "singleChoice",
+      "title": "坚持总体国家安全观，必须以( )为基础。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "经济安全"
+        },
+        {
+          "label": "B",
+          "text": "政治安全"
+        },
+        {
+          "label": "C",
+          "text": "文化安全"
+        },
+        {
+          "label": "D",
+          "text": "人民安全"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-204"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "singleChoice",
+      "title": "走中国特色国家安全道路，努力开创国家安全工作新局面，是对总体国家安全观的贯彻落实，归根到底是为了( )。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "促进经济高速度发展"
+        },
+        {
+          "label": "B",
+          "text": "维护国内安全和稳定"
+        },
+        {
+          "label": "C",
+          "text": "促进世界和平与发展"
+        },
+        {
+          "label": "D",
+          "text": "确保中华民族伟大复兴进程不被迟滞甚至中断"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-205"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "singleChoice",
+      "title": "( )与人民群众切身利益关系最密切，是人民群众安全感的晴雨表，是社会安定的风向标。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "经济安全"
+        },
+        {
+          "label": "B",
+          "text": "社会安全"
+        },
+        {
+          "label": "C",
+          "text": "政治安全"
+        },
+        {
+          "label": "D",
+          "text": "文化安全"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-206"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "singleChoice",
+      "title": "( )已经成为我国面临的最复杂、最现实、最严峻的非传统安全问题之一。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "资源安全"
+        },
+        {
+          "label": "B",
+          "text": "金融安全"
+        },
+        {
+          "label": "C",
+          "text": "网络安全"
+        },
+        {
+          "label": "D",
+          "text": "太空安全"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-207"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "multipleChoice",
+      "title": "坚持总体国家安全观，要坚持以( )为保障。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "军事安全"
+        },
+        {
+          "label": "B",
+          "text": "科技安全"
+        },
+        {
+          "label": "C",
+          "text": "文化安全"
+        },
+        {
+          "label": "D",
+          "text": "社会安全"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-208"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "multipleChoice",
+      "title": "发展和安全是一体之两翼、驱动之双轮，发展是安全的( )。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "基础"
+        },
+        {
+          "label": "B",
+          "text": "目的"
+        },
+        {
+          "label": "C",
+          "text": "条件"
+        },
+        {
+          "label": "D",
+          "text": "保障"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B",
+      "id": "q-209"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "multipleChoice",
+      "title": "发展和安全是一体之两翼、驱动之双轮，安全是发展的( )。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "基础"
+        },
+        {
+          "label": "B",
+          "text": "目的"
+        },
+        {
+          "label": "C",
+          "text": "条件"
+        },
+        {
+          "label": "D",
+          "text": "保障"
+        }
+      ],
+      "multiple": true,
+      "answer": "C,D",
+      "id": "q-210"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "multipleChoice",
+      "title": "坚持党的绝对领导，完善集中统一、高效权威的国家安全工作体制，实现( )相统一。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "人民安全"
+        },
+        {
+          "label": "B",
+          "text": "政治安全"
+        },
+        {
+          "label": "C",
+          "text": "国家利益至上"
+        },
+        {
+          "label": "D",
+          "text": "维护国土安全"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-211"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "multipleChoice",
+      "title": "政治安全的核心是( )。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "政权安全"
+        },
+        {
+          "label": "B",
+          "text": "制度安全"
+        },
+        {
+          "label": "C",
+          "text": "人民安全"
+        },
+        {
+          "label": "D",
+          "text": "社会安全"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B",
+      "id": "q-212"
+    },
+    {
+      "chapter": "第十三讲 全面贯彻落实总体国家安全观",
+      "category": "short",
+      "title": "请结合所学知识并联系实际，谈谈为着力解决国家安全工作不平衡不充分的问题，如何运用系统思维和方法做到“五个统筹”？(10分)",
+      "prompt": "请作答。",
+      "keywords": [
+        "答：着力解决国家安全工作不平衡不充分的问题，要始终把国家安全置于中国特色",
+        "统筹发展和安全。发展和安全是一体之两翼、驱动之双轮。发展是安全的基础和目",
+        "统筹开放和安全。健全开放安全保障体系，是“中国开放的大门越开越大”的重要",
+        "统筹传统安全和非传统安全。面对传统安全威胁和非传统安全威胁相互交织、复杂",
+        "统筹自身安全和共同安全。各国安全相互关联、彼此影响，安全利益你中有我、我",
+        "统筹维护国家安全和塑造国家安全。维护国家安全，要立足国际秩序大变局来把握"
+      ],
+      "options": [],
+      "answer": "答：着力解决国家安全工作不平衡不充分的问题，要始终把国家安全置于中国特色社会主义事业全局中来把握，充分调动各方面的积极性，形成国家安全合力。\n(1)统筹发展和安全。发展和安全是一体之两翼、驱动之双轮。发展是安全的基础和目的，安全是发展的条件和保障，发展和安全要同步推进。推进发展和安全深度融合，既要善于运用发展成果夯实国家安全的实力基础，又要善于塑造有利于经济社会发展的安全环境，实现高质量发展和高水平安全的良性互动，在构建新发展格局过程中牢牢守住安全发展底线，努力建久安之势、成长治之业。(2分)\n(2)统筹开放和安全。健全开放安全保障体系，是“中国开放的大门越开越大”的重要保证。要坚持开放和安全的有机统筹，在保障安全中持续扩大开放，着力增强自身竞争能力、开放监管能力、风险防控能力，创造有利于我国经济社会发展的安全环境，牢固树立开放型经济安全防线。(2分)\n(3)统筹传统安全和非传统安全。面对传统安全威胁和非传统安全威胁相互交织、复杂演变的国际国内安全环境，必须统筹好传统安全和非传统安全，统筹推进政治、国土、军事、经济、文化、社会、科技、网络、生态、资源、海外利益等各领域安全，构筑兼顾传统安全与非传统安全威胁的大安全格局。(2分)\n(4)统筹自身安全和共同安全。各国安全相互关联、彼此影响，安全利益你中有我、我中有你，没有绝对安全的世外桃源，必须摈弃唯我独尊、损人利己、以邻为壑等狭隘思维，把合作作为唯一选择。中国始终坚持对内求发展、求变革、求稳定，建设平安中国；对外求和平、求合作、求共赢，维护世界和平与发展，推动构建人类命运共同体。(2分)\n(5)统筹维护国家安全和塑造国家安全。维护国家安全，要立足国际秩序大变局来把握，立足防范风险的大前提来统筹，立足我国发展重要战略机遇期大背景来谋划，保持战略定力、战略自信、战略耐心，把战略主动权牢牢掌握在自己手中。塑造是更高层次更具前瞻性的维护，要发挥负责任大国作用，引导国际社会共同塑造更加公正合理的国际新秩序，推动各方朝着互利互惠、共同安全的目标相向而行。(2分)",
+      "id": "q-213"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "singleChoice",
+      "title": "关于香港“一国两制”事业，下列说法中错误的是( )。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "“一国两制”是解决历史遗留的香港问题的最佳方案"
+        },
+        {
+          "label": "B",
+          "text": "“一国两制”是香港保持长期繁荣稳定的最佳制度安排"
+        },
+        {
+          "label": "C",
+          "text": "“一国两制”具有强大生命力和制度优越性"
+        },
+        {
+          "label": "D",
+          "text": "“一国两制”的实践过程必然一帆风顺，不会受到任何挑衅"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-214"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "singleChoice",
+      "title": "近年来，以( )为首的西方分裂势力，不断在香港和台湾事务上说三道四，严重干涉中国内政和破坏中国主权。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "美国"
+        },
+        {
+          "label": "B",
+          "text": "英国"
+        },
+        {
+          "label": "C",
+          "text": "法国"
+        },
+        {
+          "label": "D",
+          "text": "德国"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-215"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "singleChoice",
+      "title": "()，中国政府恢复对香港行使主权，香港特别行政区成立，开启了香港历史新纪元。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "1984年12月19日"
+        },
+        {
+          "label": "B",
+          "text": "1987年4月13日"
+        },
+        {
+          "label": "C",
+          "text": "1997年7月1日"
+        },
+        {
+          "label": "D",
+          "text": "1999年12月20日"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-216"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "singleChoice",
+      "title": "()，中国政府恢复对澳门行使主权，澳门特别行政区成立，开启了澳门历史新纪元。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "1984年12月19日"
+        },
+        {
+          "label": "B",
+          "text": "1987年4月13日"
+        },
+        {
+          "label": "C",
+          "text": "1997年7月1日"
+        },
+        {
+          "label": "D",
+          "text": "1999年12月20日"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-217"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "singleChoice",
+      "title": "香港在()中首次被纳入国家整体发展战略规划。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "《长江三角洲区域一体化发展规划纲要》"
+        },
+        {
+          "label": "B",
+          "text": "《京津冀协同发展规划纲要》"
+        },
+        {
+          "label": "C",
+          "text": "《粤港澳大湾区发展规划纲要》"
+        },
+        {
+          "label": "D",
+          "text": "《长江经济带发展规划纲要》"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-218"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "singleChoice",
+      "title": "2021年3月11日，第十三届全国人民代表大会第四次会议通过()明确完善选举制度应当遵循的基本原则和核心要素，授权全国人大常委会修改香港基本法附件一和附件二。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "《中华人民共和国香港特别行政区维护国家安全法》"
+        },
+        {
+          "label": "B",
+          "text": "《粤港澳大湾区发展规划纲要》"
+        },
+        {
+          "label": "C",
+          "text": "《全国人民代表大会关于完善香港特别行政区选举制度的决定》"
+        },
+        {
+          "label": "D",
+          "text": "《中华人民共和国香港特别行政区基本法》"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-219"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "singleChoice",
+      "title": "“一国两制”构想最早是针对哪个地区问题提出来的()",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "台湾"
+        },
+        {
+          "label": "B",
+          "text": "香港"
+        },
+        {
+          "label": "C",
+          "text": "澳门"
+        },
+        {
+          "label": "D",
+          "text": "香港和澳门"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-220"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "singleChoice",
+      "title": "解决台湾问题的基本方针是()",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持“九二共识”"
+        },
+        {
+          "label": "B",
+          "text": "坚决反对“台独”活动"
+        },
+        {
+          "label": "C",
+          "text": "和平统一、一国两制"
+        },
+        {
+          "label": "D",
+          "text": "世界上只有一个中国，台湾是中国不可分割的一部分"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-221"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "singleChoice",
+      "title": "1963年，周恩来将对台湾政策归纳为“一纲四目”。一纲是指()",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "和平统一"
+        },
+        {
+          "label": "B",
+          "text": "台湾必须统一于中国"
+        },
+        {
+          "label": "C",
+          "text": "一国两制"
+        },
+        {
+          "label": "D",
+          "text": "台湾社会改革可以从缓"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-222"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "singleChoice",
+      "title": "“一国两制”的前提是______。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "大陆主体的社会主义制度和港、澳、台地区的资本主义制度并存"
+        },
+        {
+          "label": "B",
+          "text": "港、澳、台享有高度自治权"
+        },
+        {
+          "label": "C",
+          "text": "用和平方式统一祖国"
+        },
+        {
+          "label": "D",
+          "text": "国家主权统一于中华人民共和国"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-223"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "multipleChoice",
+      "title": "香港、澳门回归祖国后，中央政府始终坚持()方针，严格按照宪法和特别行政区基本法办事。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "“一国两制”"
+        },
+        {
+          "label": "B",
+          "text": "“港人治港”"
+        },
+        {
+          "label": "C",
+          "text": "“澳人治澳”"
+        },
+        {
+          "label": "D",
+          "text": "高度自治"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-224"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "multipleChoice",
+      "title": "要确保“一国两制”实践继续沿着正确方向( )，一个重要前提是，治港者必须能够全面准确理解和贯彻“一国两制”方针。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "行得稳"
+        },
+        {
+          "label": "B",
+          "text": "走得远"
+        },
+        {
+          "label": "C",
+          "text": "不变形"
+        },
+        {
+          "label": "D",
+          "text": "不走样"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-225"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "multipleChoice",
+      "title": ".香港特别行政区应自行立法禁止任何()的行为。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "叛国"
+        },
+        {
+          "label": "B",
+          "text": "分裂国家"
+        },
+        {
+          "label": "C",
+          "text": "煽动叛乱"
+        },
+        {
+          "label": "D",
+          "text": "颠覆中央人民政府及窃取国家机密"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-226"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "multipleChoice",
+      "title": ".我国政府恢复对香港、澳门行使主权后，对香港、澳门实行“一国两制”、港人治港、澳人治澳、高度自治的方针。香港、澳门特别行政区在政治和法律方面的自治权包括()",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "独立的外交权"
+        },
+        {
+          "label": "B",
+          "text": "行政管理权"
+        },
+        {
+          "label": "C",
+          "text": "立法权"
+        },
+        {
+          "label": "D",
+          "text": "独立的司法权和终审权"
+        }
+      ],
+      "multiple": true,
+      "answer": "B,C,D",
+      "id": "q-227"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "multipleChoice",
+      "title": "“一国两制”是一个完整的概念。下列关于“一国两制”论述正确的是：()",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "“一国”是实行“两制”的前提和基础，“两制”从属和派生于“一国”，并统一于“一国”之内。"
+        },
+        {
+          "label": "B",
+          "text": "“一国”是根，根深才能叶茂；“一国”是本，本固才能枝荣。"
+        },
+        {
+          "label": "C",
+          "text": "“一国两制”的提出首先是为了实现和维护国家统一。"
+        },
+        {
+          "label": "D",
+          "text": "在“一国”的基础之上，“两制”的关系应该也完全可以做到和谐相处、相互促进。"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-228"
+    },
+    {
+      "chapter": "第十四讲 坚持和完善“一国两制”，推进祖国统一",
+      "category": "short",
+      "title": "为什么说“一国两制”行得通、办得到、得人心？",
+      "prompt": "请作答。",
+      "keywords": [
+        "“一国两制”是中国特色社会主义的伟大创举， 是经过实践反复检验了的，符合",
+        "“一国两制”推动香港局势实现了由乱到治的重大转折，香港正处在由治及兴的关",
+        "支持香港、澳门融入国家发展大局，积极推动港澳地区与内地经济发展互动。支持"
+      ],
+      "options": [],
+      "answer": "1.“一国两制”是中国特色社会主义的伟大创举， 是经过实践反复检验了的，符合国家、民族根本利益，符合香港、澳门根本利益，得到14亿多祖国人民鼎力支持，得到香港、澳门居民一致拥护，也得到国际社会普遍赞同，是香港、澳门回归后保持长期繁荣稳定的最佳制度安排，必须长期坚持。\n2.“一国两制”推动香港局势实现了由乱到治的重大转折，香港正处在由治及兴的关键时期。只要毫不动摇坚持“一国两制”，香港的未来一定会更加美好，香港一定能为中华民族伟大复兴作出新的更大贡献；成功推进具有澳门特色的“一国两制”成功实践。在中央政府和祖国内地的大力支持下，在“爱国爱澳”主流价值的引领下，在澳门各界的努力下，澳门发生了翻天覆地的变化，丰富了“一国两制”内涵，走出一条具有澳门特色的“一国两制”成功实践道路。回归以来，澳门地区在中央大力支持下实现了经济迅速发展，旅游、会展、餐饮、酒店及零售业欣欣向荣，实现跨越式发展，人均收入水平稳居世界前列。\n3. 支持香港、澳门融入国家发展大局，积极推动港澳地区与内地经济发展互动。支持香港、澳门发展经济、改善民生、破解经济社会发展中的深层次矛盾和问题。发挥香港、澳门优势和特点，巩固提升香港、澳门在国际金融、贸易、航运航空、创新科技、文化旅游等领域的地位，深化香港、澳门同各国各地区更加开放、更加密切的交往合作。推进粤港澳大湾区建设、加快横琴粤澳深度合作区建设、开发建设前海深港现代服务业合作区。支持香港、澳门更好融入国家发展大局，为实现中华民族伟大复兴更好发挥作用。",
+      "id": "q-229"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "singleChoice",
+      "title": "习近平总书记明确指出，中国必须有自己特色的大国外交，要坚持以( )为使命推进中国特色大国外交。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "相互尊重、合作共赢"
+        },
+        {
+          "label": "B",
+          "text": "维护世界和平、促进共同发展"
+        },
+        {
+          "label": "C",
+          "text": "实现中华民族伟大复兴"
+        },
+        {
+          "label": "D",
+          "text": "互利共赢"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-230"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "singleChoice",
+      "title": "推动建设相互尊重、公平正义、合作共赢的新型国际关系，是党中央立足时代发展潮流和我国根本利益作出的战略选择，反映了中国人民和世界人民的共同心愿。新型国际关系，“新”在( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "相互尊重"
+        },
+        {
+          "label": "B",
+          "text": "公平正义"
+        },
+        {
+          "label": "C",
+          "text": "合作共赢"
+        },
+        {
+          "label": "D",
+          "text": "开放融通"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-231"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "singleChoice",
+      "title": "习近平在联合国日内瓦总部发表《共同构建人类命运共同体》的主旨演讲，提出世界怎么了、我们怎么办？这是整个世界都在思考的问题。中国方案是：( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "构建人类命运共同体"
+        },
+        {
+          "label": "B",
+          "text": "建设新型国际关系"
+        },
+        {
+          "label": "C",
+          "text": "“一带一路”国际合作机制"
+        },
+        {
+          "label": "D",
+          "text": "维护世界和平、促进共同发展"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-232"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "singleChoice",
+      "title": "构建人类命运共同体思想，是一个科学完整、内涵丰富、意义深远的思想体系，其核心就是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "建设持久和平、普遍安全、合作共赢、开放包容、清洁美丽的世界"
+        },
+        {
+          "label": "B",
+          "text": "建设持久和平、普遍安全、共同繁荣、开放包容、清洁美丽的世界"
+        },
+        {
+          "label": "C",
+          "text": "建设持久和平、相互尊重、共同繁荣、开放包容、清洁美丽的世界"
+        },
+        {
+          "label": "D",
+          "text": "建设持久和平、相互尊重、共同繁荣、开放融通、清洁美丽的世界"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-233"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "singleChoice",
+      "title": "中国特色大国外交具有鲜明的( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "中国特点、中国风格、中国气派"
+        },
+        {
+          "label": "B",
+          "text": "中国特色、中国风格、中国气派"
+        },
+        {
+          "label": "C",
+          "text": "中国特色、中国作风、中国气派"
+        },
+        {
+          "label": "D",
+          "text": "中国特色、中国风格、中国气质"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-234"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "singleChoice",
+      "title": "推进“一带一路”建设是习近平深刻思考人类前途命运及中国和界发展大势所提出的宏伟构想和中国方案。我国推进“一带一路”建设，秉持的理念是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "开放合作、互利共赢"
+        },
+        {
+          "label": "B",
+          "text": "和谐包容、市场运作"
+        },
+        {
+          "label": "C",
+          "text": "共商共建共享"
+        },
+        {
+          "label": "D",
+          "text": "和平合作、开放包容、互学互鉴、互利共赢"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-235"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "singleChoice",
+      "title": "( )是全人类共同价值，是构建人类命运共同体的重要思想基础，凝聚了人类不同文明的价值共识，反映了世界各国人民普遍认同的价值理念的最大公约数。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "和平、发展、公平、正义、民主、自由"
+        },
+        {
+          "label": "B",
+          "text": "公平、正义、民主、自由"
+        },
+        {
+          "label": "C",
+          "text": "民主、自由、人权、正义"
+        },
+        {
+          "label": "D",
+          "text": "和平、发展、公平、正义"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-236"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "singleChoice",
+      "title": "中国外交政策的宗旨是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "维护世界和平、促进共同发展"
+        },
+        {
+          "label": "B",
+          "text": "构建人类命运共同体"
+        },
+        {
+          "label": "C",
+          "text": "建设新型国际关系"
+        },
+        {
+          "label": "D",
+          "text": "促进“一带一路”国际合作"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-237"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "singleChoice",
+      "title": "中国特色大国外交要推动构建新型国际关系，推动构建( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "人类命运共同体"
+        },
+        {
+          "label": "B",
+          "text": "独立自主和平外交政策"
+        },
+        {
+          "label": "C",
+          "text": "“一带一路”国际合作机制"
+        },
+        {
+          "label": "D",
+          "text": "亚洲投资银行"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-238"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "singleChoice",
+      "title": "2022年4月，习近平在博鳌亚洲论坛2022年年会开幕式上发表题为《携手迎接挑战，合作开创未来》的主旨演讲，强调人类是休戚与共的命运共同体，各国要顺应( )的时代潮流，向着构建人类命运共同体的正确方向，携手迎接挑战、合作开创未来。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "和平、发展、交流、合作"
+        },
+        {
+          "label": "B",
+          "text": "对话、交流、合作、互利"
+        },
+        {
+          "label": "C",
+          "text": "和平、发展、合作、共赢"
+        },
+        {
+          "label": "D",
+          "text": "共建、共商、共治、共享"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-239"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "multipleChoice",
+      "title": "习近平外交思想包含是( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持以维护党中央权威为统领加强党对对外工作的集中统一领导"
+        },
+        {
+          "label": "B",
+          "text": "坚持以维护世界和平、促进共同发展为宗旨推动构建人类命运共同体"
+        },
+        {
+          "label": "C",
+          "text": "坚持以相互尊重、合作共赢为基础走和平发展道路"
+        },
+        {
+          "label": "D",
+          "text": "坚持以国家核心利益为底线维护国家主权、安全、发展利益"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-240"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "multipleChoice",
+      "title": "中国将坚定不移的奉行独立自主的和平外交政策，推动建立以( )为核心的新型国际关系。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "相互尊重"
+        },
+        {
+          "label": "B",
+          "text": "公平正义"
+        },
+        {
+          "label": "C",
+          "text": "贸易自由"
+        },
+        {
+          "label": "D",
+          "text": "合作共赢"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,D",
+      "id": "q-241"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "multipleChoice",
+      "title": "2020年11月,习近平总书记在在金砖国家领导人第十二次会晤上的讲话中指出，单边主义、保护主义、霸凌行径愈演愈烈，( )有增无减。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "治理赤字"
+        },
+        {
+          "label": "B",
+          "text": "信任赤字"
+        },
+        {
+          "label": "C",
+          "text": "发展赤字"
+        },
+        {
+          "label": "D",
+          "text": "和平赤字"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-242"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "multipleChoice",
+      "title": "人类命运共同体提出的坚持的“坚持对话协商，建设持久和平的世界”意指( )",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "各国要相互尊重、平等协商，坚决摒弃冷战思维和强权政治"
+        },
+        {
+          "label": "B",
+          "text": "大国要在相互尊重基础上管控矛盾分歧，平等对待小国，不搞唯我独尊、强买强卖的霸道"
+        },
+        {
+          "label": "C",
+          "text": "任何国家都不能随意发动战争，不能破坏国际法治，不能打开潘多拉的盒子，"
+        },
+        {
+          "label": "D",
+          "text": "任何国家要共同维护比金子还珍贵的和平时光"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-243"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "multipleChoice",
+      "title": "当今世界，正经历百年未有之大变局，并不太平。党的十九届六中全会通过的《中共中央关于党的百年奋斗重大成就和历史经验的决议》中指出( )。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "进入新时代，国际力量对比深刻调整"
+        },
+        {
+          "label": "B",
+          "text": "单边主义、保护主义、霸权主义、强权政治对世界和平与发展威胁上升"
+        },
+        {
+          "label": "C",
+          "text": "逆全球化思潮上升"
+        },
+        {
+          "label": "D",
+          "text": "世界进入动荡变革期"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-244"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "short",
+      "title": "结合实际，选择两点谈谈你对习近平外交思想核心要义的理解？",
+      "prompt": "请作答。",
+      "keywords": [
+        "坚持以维护党中央权威为统领加强党对对外工作的集中统一领导",
+        "坚持以维护世界和平、促进共同发展为宗旨推动构建人类命运共同体",
+        "坚持以共商共建共享为原则推动“一带一路”建设",
+        "坚持以深化外交布局为依托打造全球伙伴关系",
+        "坚持以国家核心利益为底线维护国家主权、安全、发展利益",
+        "坚持以实现中华民族伟大复兴为使命推进中国特色大国外交",
+        "坚持以中国特色社会主义为根本增强战略自信",
+        "坚持以相互尊重、合作共赢为基础走和平发展道路"
+      ],
+      "options": [],
+      "answer": "坚持以维护党中央权威为统领加强党对对外工作的集中统一领导\n坚持以维护世界和平、促进共同发展为宗旨推动构建人类命运共同体\n坚持以共商共建共享为原则推动“一带一路”建设\n坚持以深化外交布局为依托打造全球伙伴关系\n坚持以国家核心利益为底线维护国家主权、安全、发展利益\n坚持以实现中华民族伟大复兴为使命推进中国特色大国外交\n坚持以中国特色社会主义为根本增强战略自信\n坚持以相互尊重、合作共赢为基础走和平发展道路\n坚持以公平正义为理念引领全球治理体系改革\n坚持以对外工作优良传统和时代特征相结合为方向塑造中国外交独特风范",
+      "id": "q-245"
+    },
+    {
+      "chapter": "第十五讲 推动构建人类命运共同体",
+      "category": "short",
+      "title": "结合当今世界百年未有之大变局，谈谈你对中国提出构建人类命运共同体思想的认识？",
+      "prompt": "请作答。",
+      "keywords": [
+        "人类生活在同一个地球村，生活在历史和现实交汇的同一个时空，越来越成为你中",
+        "坚持对话协商，建设持久和平的世界。各国要相互尊重、平等协商，坚决摒弃冷战",
+        "坚持共建共享，建设普遍安全的世界。世界上没有绝对安全的世外桃源，一个国家",
+        "坚持合作共赢，建设共同繁荣的世界。发展是第一要务，适用于各国。要抓住新一",
+        "坚持交流互鉴，建设开放包容的世界。不同历史和国情，不同民族和习俗，孕育了",
+        "坚持绿色低碳，建设清洁美丽的世界。生态文明建设关乎人类未来，建设美丽家园"
+      ],
+      "options": [],
+      "answer": "人类生活在同一个地球村，生活在历史和现实交汇的同一个时空，越来越成为你中有我，我中有你的命运共同体。构建人类命运共同体是为解决世界之问、人类之问、时代之问而提出的中国方案，需要国际社会从伙伴关系、安全格局、经济发展、文明交流、生态建设等方面作出努力。\n坚持对话协商，建设持久和平的世界。各国要相互尊重、平等协商，坚决摒弃冷战思维和强权政治。大国要在相互尊重基础上管控矛盾分歧，平等对待小国，不搞唯我独尊、强买强卖的霸道。任何国家都不能随意发动战争，不能破坏国际法治，不能打开潘多拉的盒子，要共同维护比金子还珍贵的和平时光。\n坚持共建共享，建设普遍安全的世界。世界上没有绝对安全的世外桃源，一个国家的安全不能建立在别国的动荡之上，各方应该树立共同、综合、合作、可持续的安全观，统筹应对传统和非传统安全威胁，反对一切形式的恐怖主义。\n坚持合作共赢，建设共同繁荣的世界。发展是第一要务，适用于各国。要抓住新一轮科技革命和产业变革的历史性机遇，转变经济发展方式，坚持创新驱动，进一步发展社会生产力、释放社会创造力。\n坚持交流互鉴，建设开放包容的世界。不同历史和国情，不同民族和习俗，孕育了不同文明，使世界更加丰富多彩。文明没有高下、优劣之分，只有特色、地域之别。文明差异不应该成为世界冲突的根源，而应该成为人类文明进步的动力。\n坚持绿色低碳，建设清洁美丽的世界。生态文明建设关乎人类未来，建设美丽家园是人类的共同梦想。要牢固树立尊重自然、顺应自然、保护自然的意识，解决好工业文明带来的矛盾，以人与自然和谐相处为目标，实现世界的可持续发展和人的全面发展。\n93.",
+      "id": "q-246"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "singleChoice",
+      "title": "党的政治建设是党的()建设",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "基本性"
+        },
+        {
+          "label": "B",
+          "text": "决定性"
+        },
+        {
+          "label": "C",
+          "text": "根本性"
+        },
+        {
+          "label": "D",
+          "text": "关键性"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-247"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "singleChoice",
+      "title": "()是跳出历史周期率的第二个答案",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "民主监督"
+        },
+        {
+          "label": "B",
+          "text": "全面从严治党"
+        },
+        {
+          "label": "C",
+          "text": "加强党的纪律建设"
+        },
+        {
+          "label": "D",
+          "text": "勇于自我革命"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-248"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "singleChoice",
+      "title": "一体推进不敢腐、不能腐、不想腐，必须三者同时发力、同向发力、综合发力。不敢腐、不能腐、不想腐是一个有机整体，其中不敢腐侧重于()",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "惩治和威慑，解决的是腐败成本问题"
+        },
+        {
+          "label": "B",
+          "text": "制约和监督，解决的是腐败机会问题"
+        },
+        {
+          "label": "C",
+          "text": "教育和引导，解决的是腐败动机问题"
+        },
+        {
+          "label": "D",
+          "text": "制约和惩治，解决的是腐败后果问题"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-249"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "singleChoice",
+      "title": "高度重视和不断加强党的自我建设，是中国共产党从小到大、由弱到强，从挫折中奋起，在战胜困难中不断成熟的一大法宝，也是党领导的伟大事业不断取得胜利的根本保证。中国特色社会主义进入新时代，党的建设的根本方针是()",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "全面加强党的执政本领"
+        },
+        {
+          "label": "B",
+          "text": "坚持党要管党、全面从严治党"
+        },
+        {
+          "label": "C",
+          "text": "坚持解放思想、改革创新"
+        },
+        {
+          "label": "D",
+          "text": "全面推进党的政治建设"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-250"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "singleChoice",
+      "title": "党的十九大报告提出了新时代党的建设总要求，提出要全面推进党的建设，其中摆在首位的是()",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "政治建设"
+        },
+        {
+          "label": "B",
+          "text": "思想建设"
+        },
+        {
+          "label": "C",
+          "text": "组织建设"
+        },
+        {
+          "label": "D",
+          "text": "作风建设"
+        }
+      ],
+      "multiple": false,
+      "answer": "A",
+      "id": "q-251"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "singleChoice",
+      "title": "党的十九大报告提出了新时代党的建设总要求。其中，作为新时代党的建设的统领的是()",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "调动全党积极性、主动性、创造性"
+        },
+        {
+          "label": "B",
+          "text": "党的政治建设"
+        },
+        {
+          "label": "C",
+          "text": "长期执政能力建设、先进性和纯洁性建设"
+        },
+        {
+          "label": "D",
+          "text": "坚定理想信念宗旨"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-252"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "singleChoice",
+      "title": "新征程上，我们要增强忧患意识，坚持底线思维，勇敢面对“四大考验”，坚决战胜“四种危险”，有效防范和化解前进道路上的一切风险挑战。以下哪一个不是“四大考验”的内容()",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "长期执政考验"
+        },
+        {
+          "label": "B",
+          "text": "改革开放考验"
+        },
+        {
+          "label": "C",
+          "text": "消极腐败考验"
+        },
+        {
+          "label": "D",
+          "text": "外部环境考验"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-253"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "singleChoice",
+      "title": "党的十九大报告提出了新时代党的建设的总要求。其中，作为新时代党的建设的主线条的是()",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "调动全党的积极性、主动性、创造性"
+        },
+        {
+          "label": "B",
+          "text": "党的政治建设"
+        },
+        {
+          "label": "C",
+          "text": "长期执政能力建设、先进性和纯洁性建设"
+        },
+        {
+          "label": "D",
+          "text": "坚定理想信念宗旨"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-254"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "singleChoice",
+      "title": "党面临的“四大考验”、“四种危险”将长期存在，全面从严治党永远在路上，党的自我革命永远在路上。以下哪一个不是“四种危险”的内容()",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "精神懈怠危险"
+        },
+        {
+          "label": "B",
+          "text": "能力不足危险"
+        },
+        {
+          "label": "C",
+          "text": "脱离群众危险"
+        },
+        {
+          "label": "D",
+          "text": "治党不严危险"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-255"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "singleChoice",
+      "title": "党的十八大以来，我们坚持党要管党、全面从严治党，坚持问题导向，以整治“四风”为突破口，大力弘扬真抓实干作风，交出了新答卷，取得了新成效。以下哪一个不是“四风”的内容()",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "形式主义"
+        },
+        {
+          "label": "B",
+          "text": "官僚主义"
+        },
+        {
+          "label": "C",
+          "text": "享乐主义"
+        },
+        {
+          "label": "D",
+          "text": "教条主义"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-256"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "multipleChoice",
+      "title": "党的十九大提出以党的政治建设为统领，全面推进党的政治建设、思想建设、组织建设、作风建设、纪律建设，把制度建设贯穿其中，并特别强调把党的政治建设摆在首位。之所以要把党的政治建设摆在首位，是因为()",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "坚定政治立场是党的根本宗旨"
+        },
+        {
+          "label": "B",
+          "text": "把政治建设摆在首位，抓住了全面从严治党的根本性问题"
+        },
+        {
+          "label": "C",
+          "text": "决定党的建设方向和效果"
+        },
+        {
+          "label": "D",
+          "text": "旗帜鲜明讲政治是我们党作为马克思主义政党的根本要求"
+        }
+      ],
+      "multiple": true,
+      "answer": "B,C,D",
+      "id": "q-257"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "multipleChoice",
+      "title": "我们党历经千锤百炼而朝气蓬勃，一个很重要的原因就是我们始终坚持党要管党、全面从严治党，不断应对好自身在各个历史时期面临的风险考验，确保我们党在世界形势深刻变化的历史进程中始终走在时代前列。以习近平同志为核心的党中央如此重视全面从严治党，是因为()",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "从严治党是马克思主义政党的政治优势"
+        },
+        {
+          "label": "B",
+          "text": "全面从严治党是实现民族复兴的根本保证"
+        },
+        {
+          "label": "C",
+          "text": "它是决定当代中国前途命运的关键一招"
+        },
+        {
+          "label": "D",
+          "text": "全面从严治党是决定党兴衰成败的关键因素"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,D",
+      "id": "q-258"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "multipleChoice",
+      "title": "办好中国的事情，关键在党，关键在坚持党要管党、全面从严治党。勇于自我革命，是我们党 ()",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "最鲜明的品格"
+        },
+        {
+          "label": "B",
+          "text": "最大的优势"
+        },
+        {
+          "label": "C",
+          "text": "区别于世界上其他政党最显著的标志"
+        },
+        {
+          "label": "D",
+          "text": "对如何跳出治乱兴衰的历史周期率给出的第二个答案"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-259"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "multipleChoice",
+      "title": "党的十九大报告把党的政治建设摆在首位，作为第一项重要任务予以部署，这是因为党的政治建设()",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "是党的根本性建设"
+        },
+        {
+          "label": "B",
+          "text": "决定党的建设方向和效果"
+        },
+        {
+          "label": "C",
+          "text": "是党的基础性建设"
+        },
+        {
+          "label": "D",
+          "text": "是党最鲜明的品格"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B",
+      "id": "q-260"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "multipleChoice",
+      "title": "全面从严治党永远在路上。这是()",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "由全面从严治党在党和国家事业发展中的根本性作用决定的"
+        },
+        {
+          "label": "B",
+          "text": "深入解决党内突出矛盾和问题的需要"
+        },
+        {
+          "label": "C",
+          "text": "有效应对执政危险、改革开放考验、市场经济考验、外部环境考验的必然选择"
+        },
+        {
+          "label": "D",
+          "text": "有效应对精神懈怠危险 、能力不足危险、脱离群众危险、消极腐败危险的必然选择"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-261"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "short",
+      "title": "如何理解“自我革命精神……什么时候都不能丢”？如何理解“全面从严治党永远在路上”？",
+      "prompt": "请作答。",
+      "keywords": [
+        "勇于自我革命是我们党最鲜明的品格",
+        "全面从严治党永远在路上",
+        "四大考验",
+        "四种危险"
+      ],
+      "options": [],
+      "material": {
+        "title": "题目资料",
+        "content": "材料1\n实践证明，只要始终做到坚持真理、修正错误，我们党就能永葆先进性和纯洁性，永远立于不败之地。\n自我革命精神是党的执政能力的强大支撑，什么时候都不能丢。\n——习近平2021年6月25日在中央政治局第三十一次集体学习时的讲话\n\n材料2\n在全党开展党史学习教育，就是要教育引导全党在开启新征程的关键时刻，继续发扬彻底的革命精神，坚持全面从严治党永远在路上，保持“赶考”的清醒，以新时代党的自我革命引领新的伟大社会革命。\n——习近平2021年2月20日在党史学习教育动员大会上的讲话\n\n材料3\n各级领导干部特别是主要负责同志必须切实担负起管党治党政治责任，始终保持“赶考”的清醒，保持对“腐蚀”“围猎”的警觉，把严的主基调长期坚持下去，以系统施治、标本兼治的理念正风肃纪反腐，不断增强党自我净化、自我完善、自我革新、自我提高能力，跳出治乱兴衰的历史周期率，引领和保障中国特色社会主义巍巍巨轮行稳致远。\n——习近平2021年1月22日在十九届中央纪委五次全会上的讲话"
+      },
+      "answer": "勇于自我革命是我们党最鲜明的品格，是我们党最大的优势，也是中国共产党区别于其他政党的显著标志。我们党的百年奋斗史表明，伟大的马克思主义政党不是天生的，而是在长期社会实践中锻造而成的，是在不断自我革命中淬炼而成的。我们党的伟大不在于不犯错误，而在于从不讳疾忌医，敢于直面问题，勇于自我革命。我们党历经百年沧桑依然风华正茂，其奥秘就在于具有自我净化、自我完善、自我革新、自我提高的强大能力。\n“全面从严治党永远在路上”，第一，这是由全面从严治党在党和国家事业发展中的根本性作用决定的。办好中国的事情，关键在党，关键在党要管党、全面从严治党。第二，这是深入解决党内突出矛盾和问题的需要。进入新时代，我们党面临的执政环境是复杂的，影响党的先进性、弱化党的纯洁性的因素依然存在。第三，这是有效应对“四大考验”和“四种危险”的必然选择。第四，中国特色社会主义进入新时代，推进党的建设新的伟大工程要一以贯之。我们党历经千锤百炼而朝气蓬勃，一个很重要的原因就是我们始终坚持党要管党、全面从严治党。",
+      "id": "q-262"
+    },
+    {
+      "chapter": "第十六讲 全面从严治党",
+      "category": "short",
+      "title": "新的征程上，应如何保持“赶考”的清醒，“跳出治乱兴衰的历史周期率，引领和保障中国特色社会主义巍巍巨轮行稳致远”？",
+      "prompt": "请作答。",
+      "keywords": [
+        "打铁必须自身硬",
+        "党的政治建设为统领",
+        "党风廉政建设和反腐败斗争",
+        "赶考的清醒"
+      ],
+      "options": [],
+      "material": {
+        "title": "题目资料",
+        "content": "材料1\n实践证明，只要始终做到坚持真理、修正错误，我们党就能永葆先进性和纯洁性，永远立于不败之地。\n自我革命精神是党的执政能力的强大支撑，什么时候都不能丢。\n——习近平2021年6月25日在中央政治局第三十一次集体学习时的讲话\n\n材料2\n在全党开展党史学习教育，就是要教育引导全党在开启新征程的关键时刻，继续发扬彻底的革命精神，坚持全面从严治党永远在路上，保持“赶考”的清醒，以新时代党的自我革命引领新的伟大社会革命。\n——习近平2021年2月20日在党史学习教育动员大会上的讲话\n\n材料3\n各级领导干部特别是主要负责同志必须切实担负起管党治党政治责任，始终保持“赶考”的清醒，保持对“腐蚀”“围猎”的警觉，把严的主基调长期坚持下去，以系统施治、标本兼治的理念正风肃纪反腐，不断增强党自我净化、自我完善、自我革新、自我提高能力，跳出治乱兴衰的历史周期率，引领和保障中国特色社会主义巍巍巨轮行稳致远。\n——习近平2021年1月22日在十九届中央纪委五次全会上的讲话"
+      },
+      "answer": "新的征程上，我们要牢记打铁必须自身硬的道理，增强全面从严治党永远在路上的政治自觉，以党的政治建设为统领，继续推进新时代党的建设新的伟大工程，不断严密党的组织体系，着力建设德才兼备的高素质干部队伍，坚定不移推进党风廉政建设和反腐败斗争，坚决清除一切损害党的先进性和纯洁性的因素，确保党在新时代坚持和发展中国特色社会主义的历史进程中始终成为坚强领导核心。历史表明，只要党始终保持“赶考”的清醒，不变质、不变色、不变味，社会主义国家就不会发生“颜色革命”，就能跳出治乱兴衰的历史周期率。",
+      "id": "q-263"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "singleChoice",
+      "title": "对新时代中国青年来说，( )是立身之本、成才之基。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "理想远大"
+        },
+        {
+          "label": "B",
+          "text": "热爱祖国"
+        },
+        {
+          "label": "C",
+          "text": "踔厉奋发"
+        },
+        {
+          "label": "D",
+          "text": "品德修为"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-264"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "singleChoice",
+      "title": "立足新时代新征程，中国青年的奋斗目标和前行方向归结到一点，就是( )，努力成为堪当民族复兴重任的时代新人。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "爱国爱民、锤炼品德、勇于创新、实学实干"
+        },
+        {
+          "label": "B",
+          "text": "爱国、励志、求真、力行"
+        },
+        {
+          "label": "C",
+          "text": "坚定不移听党话、跟党走"
+        },
+        {
+          "label": "D",
+          "text": "热爱祖国、热爱社会主义、热爱中国共产党"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-265"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "singleChoice",
+      "title": "新时代的中国青年要以( )为己任，增强做中国人的志气、骨气、底气，不负时代，不负韶华，不负党和人民的殷切期望。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "全面建成小康社会"
+        },
+        {
+          "label": "B",
+          "text": "全面建成社会主义现代化强国"
+        },
+        {
+          "label": "C",
+          "text": "做中国特色社会主义合格建设者和可靠接班人"
+        },
+        {
+          "label": "D",
+          "text": "实现中华民族伟大复兴"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-266"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "singleChoice",
+      "title": "( )，国家就有前途，民族就有希望。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "不忘初心、牢记使命"
+        },
+        {
+          "label": "B",
+          "text": "青年一代有理想、有本领、有担当"
+        },
+        {
+          "label": "C",
+          "text": "全面贯彻新发展理念、着力推动高质量发展"
+        },
+        {
+          "label": "D",
+          "text": "培育和践行社会主义核心价值观"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-267"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "singleChoice",
+      "title": "中国青年运动的时代主题是( )。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "全面贯彻新时代中国特色社会主义思想"
+        },
+        {
+          "label": "B",
+          "text": "为实现中华民族伟大复兴的中国梦而奋斗"
+        },
+        {
+          "label": "C",
+          "text": "全面建成社会主义现代化强国"
+        },
+        {
+          "label": "D",
+          "text": "坚持中国特色社会主义道路，实现中国式现代化"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-268"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "singleChoice",
+      "title": "( )是祖国的未来、民族的希望，也是党的未来和希望。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "改革"
+        },
+        {
+          "label": "B",
+          "text": "创新"
+        },
+        {
+          "label": "C",
+          "text": "青年"
+        },
+        {
+          "label": "D",
+          "text": "奋斗"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-269"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "singleChoice",
+      "title": "青少年扣好人生的第一粒扣子，这第一粒扣子就是( )。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "做好人生规划"
+        },
+        {
+          "label": "B",
+          "text": "早立志向、有正确的价值观"
+        },
+        {
+          "label": "C",
+          "text": "练就过硬本领、创造美好生活"
+        },
+        {
+          "label": "D",
+          "text": "不负韶华、勤奋学习"
+        }
+      ],
+      "multiple": false,
+      "answer": "B",
+      "id": "q-270"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "singleChoice",
+      "title": "中国的青年运动有很好的革命传统,这个传统就是( )。",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "守正创新"
+        },
+        {
+          "label": "B",
+          "text": "自立自强"
+        },
+        {
+          "label": "C",
+          "text": "永久奋斗"
+        },
+        {
+          "label": "D",
+          "text": "为中华崛起而读书"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-271"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "singleChoice",
+      "title": "青年一代健康成长的正确道路是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "心系祖国、志存高远、脚踏实地"
+        },
+        {
+          "label": "B",
+          "text": "珍惜韶华、不负青春、努力学习掌握科学知识"
+        },
+        {
+          "label": "C",
+          "text": "锻炼身体、提高内在素质、锤炼意志品格"
+        },
+        {
+          "label": "D",
+          "text": "弘扬社会主义核心价值观，用一生来践行跟党走的理想追求"
+        }
+      ],
+      "multiple": false,
+      "answer": "D",
+      "id": "q-272"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "singleChoice",
+      "title": "青年工作的职责使命是( )",
+      "prompt": "请选择正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持为党育人、自觉担当尽责、心系广大青年、勇于自我革命"
+        },
+        {
+          "label": "B",
+          "text": "用党的科学理论武装青年，用党的初心使命感召青年"
+        },
+        {
+          "label": "C",
+          "text": "培养社会主义建设者和接班人"
+        },
+        {
+          "label": "D",
+          "text": "做青年朋友的知心人、青年工作的热心人、青年群众的引路人"
+        }
+      ],
+      "multiple": false,
+      "answer": "C",
+      "id": "q-273"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "multipleChoice",
+      "title": "广大青年要坚定不移听党话、跟党走，怀抱梦想又脚踏实地，敢想敢为又善作善成，立志做( )的新时代好青年，让青春在全面建设社会主义现代化国家的火热实践中绽放绚丽之花。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "有理想"
+        },
+        {
+          "label": "B",
+          "text": "敢担当"
+        },
+        {
+          "label": "C",
+          "text": "能吃苦"
+        },
+        {
+          "label": "D",
+          "text": "肯奋斗"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-274"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "multipleChoice",
+      "title": "广大青年树立和培育社会主义核心价值观,要在( )上下功夫。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "勤学"
+        },
+        {
+          "label": "B",
+          "text": "修德"
+        },
+        {
+          "label": "C",
+          "text": "明辨"
+        },
+        {
+          "label": "D",
+          "text": "笃实"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-275"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "multipleChoice",
+      "title": "( )是我们党不断从胜利走向胜利的重要保证。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "代表广大青年"
+        },
+        {
+          "label": "B",
+          "text": "赢得广大青年"
+        },
+        {
+          "label": "C",
+          "text": "依靠广大青年"
+        },
+        {
+          "label": "D",
+          "text": "心系广大青年"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C",
+      "id": "q-276"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "multipleChoice",
+      "title": "培养时代新人，重中之重是要以坚定的理想信念筑牢精神之基。这个理想信念，就是( )。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "培育和践行社会主义核心价值观"
+        },
+        {
+          "label": "B",
+          "text": "对马克思主义的信仰"
+        },
+        {
+          "label": "C",
+          "text": "对社会主义和共产主义的信念"
+        },
+        {
+          "label": "D",
+          "text": "对中国特色社会主义道路、理论、制度、文化的坚定自信"
+        }
+      ],
+      "multiple": true,
+      "answer": "B,C,D",
+      "id": "q-277"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "multipleChoice",
+      "title": "五四运动以全民族的力量高举起爱国主义的伟大旗帜。五四运动，孕育了以( )为主要内容的伟大五四精神。",
+      "prompt": "请选择所有正确答案。",
+      "keywords": [],
+      "options": [
+        {
+          "label": "A",
+          "text": "爱国"
+        },
+        {
+          "label": "B",
+          "text": "进步"
+        },
+        {
+          "label": "C",
+          "text": "民主"
+        },
+        {
+          "label": "D",
+          "text": "科学"
+        }
+      ],
+      "multiple": true,
+      "answer": "A,B,C,D",
+      "id": "q-278"
+    },
+    {
+      "chapter": "第十七讲 在新征程中勇当开路先锋、争当事业闯将",
+      "category": "short",
+      "title": "请结合自身学习、工作、生活实际，谈谈新时代青年怎样才能不辜负党的期待、人民期待、民族重托，不辜负我们这个伟大时代，主动担负起实现中华民族伟大复兴的历史重任。",
+      "prompt": "请作答。",
+      "keywords": [
+        "树立远大理想",
+        "热爱伟大祖国",
+        "担当时代责任",
+        "勇于砥砺奋斗",
+        "练就过硬本领",
+        "锤炼品德修为",
+        "立大志、明大德、成大才、担大任"
+      ],
+      "options": [],
+      "material": {
+        "title": "题目资料",
+        "content": "青年强，则国家强。当代中国青年生逢其时，施展才干的舞台无比广阔，实现梦想的前景无比光明。习近平总书记在党的二十大报告中勉励广大青年要坚定不移听党话、跟党走，怀抱梦想又脚踏实地，敢想敢为又善作善成，立志做有理想、敢担当、能吃苦、肯奋斗的新时代好青年，让青春在全面建设社会主义现代化国家的火热实践中绽放绚丽之花。"
+      },
+      "answer": "角度一\n第一，新时代中国青年要树立远大理想。新时代中国青年要树立对马克思主义的信仰、对中国特色社会主义的信念、对中华民族伟大复兴中国梦的信心，到人民群众中去，到新时代新天地中去，让理想信念在创业奋斗中升华，让青春在创新创造中闪光。\n第二，新时代中国青年要热爱伟大祖国。对新时代中国青年来说，热爱祖国是立身之本、成才之基。当代中国，爱国主义的本质就是坚持爱国和爱党、爱社会主义高度统一。新时代中国青年要听党话、跟党走，胸怀忧国忧民之心、爱国爱民之情，不断奉献祖国、奉献人民，以一生的真情投入、一辈子的顽强奋斗来体现爱国主义情怀，让爱国主义的伟大旗帜始终在心中高高飘扬。\n第三，新时代中国青年要担当时代责任。新时代中国青年要珍惜这个时代、担负时代使命，在担当中历练，在尽责中成长，让青春在新时代改革开放的广阔天地中绽放，让人生在实现中国梦的奋进追逐中展现出勇敢奔跑的英姿，努力成为德智体美劳全面发展的社会主义建设者和接班人。\n第四，新时代中国青年要勇于砥砺奋斗。新时代中国青年要勇做走在时代前列的奋进者、开拓者、奉献者，毫不畏惧面对一切艰难险阻，在劈波斩浪中开拓前进，在披荆斩棘中开辟天地，在攻坚克难中创造业绩，用青春和汗水创造出让世界刮目相看的新奇迹。\n第五，新时代中国青年要练就过硬本领。新时代中国青年要增强学习紧迫感，如饥似渴、孜孜不倦学习，努力学习马克思主义立场观点方法，努力掌握科学文化知识和专业技能，努力提高人文素养，在学习中增长知识、锤炼品格，在工作中增长才干、练就本领，以真才实学服务人民，以创新创造贡献国家。\n第六，新时代中国青年要锤炼品德修为。新时代中国青年要自觉树立和践行社会主义核心价值观，善于从中华民族传统美德中汲取道德滋养，从英雄人物和时代楷模的身上感受道德风范，从自身内省中提升道德修为，明大德、守公德、严私德，自觉抵制拜金主义、享乐主义、极端个人主义、历史虚无主义等错误思想，追求更有高度、更有境界、更有品位的人生，让清风正气、蓬勃朝气遍布全社会。\n角度二\n广大青年要肩负历史使命，坚定前进信心，立大志、明大德、成大才、担大任，努力成为堪当民族复兴重任的时代新人，让青春在为祖国、为民族、为人民、为人类的不懈奋斗中绽放绚丽之花。\n第一，新时代青年要立大志，树立远大理想。青年的理想信念关乎国家未来。青年理想远大、信念坚定，是一个国家、一个民族无坚不摧的前进动力。新时代青年要坚定不移听党话、跟党走，要牢固树立为共产主义奋斗终身的“大志向”，用习近平新时代中国特色社会主义思想武装头脑，从内心深处厚植对党的信赖，坚定对马克思主义的信仰、对中国特色社会主义的信念、对中华民族伟大复兴中国梦的信心，努力成为堪当民族复兴重任的时代新人。\n第二，新时代青年要明大德，铸就青春底色。青年的价值取向决定了未来整个社会的价值取向。青年处在价值观形成和确立的时期，抓好这一时期的价值观养成十分重要。这就像穿衣服扣扣子一样，如果第一粒扣子扣错了，剩余的扣子都会扣错。要把爱国作为最大的德，胸怀忧国忧民之心、爱国爱民之情，不断奉献祖国、奉献人民，以一生的真情投入、一辈子的顽强奋斗来体现爱国主义情怀，让爱国主义的伟大旗帜始终在心中高高飘扬！\n第三，新时代青年要成大才，练就过硬本领。成大才就是要善学、勤思、力行。要学经典、明真理，感受马克思主义的真理力量，掌握马克思主义的基本原理、立场、观点和方法，并用以观察事物、认识规律、改造客观世界。要善实践、练本领，要丰富学识、增长见识，系统掌握专业基础知识，提升专业技能，具备过硬本领。要重全面、求发展，既要有强健的体魄，又要有健康的心理，既要有优良的道德品质，又要有丰富的知识本领，既要树立正确的审美观，又要树立正确的劳动价值观，努力成长为德智体美劳全面发展的社会主义建设者和接班人。新时代中国青年成大才，要勇于创新，深刻理解把握时代潮流和国家需要，敢为人先、敢于突破，以聪明才智贡献国家，以开拓进取服务社会；还要具备开放的视野，能够积极融入世界发展潮流，为构建人类命运共同体积极贡献聪明才智。\n第四，新时代青年要成大才，勇担历史使命。新时代青年必须准确把握我国社会发展所处的新的历史方位，深刻理解新时代、新矛盾、新使命、新方略、新征程的科学内涵和具体要求，从而坚定为建设富强民主文明和谐美丽的社会主义现代化强国而奉献青春的信心和决心。要大力发扬奋斗精神，克服满足现状、坐享其成、不劳而获、好逸恶劳的思想，积极应对具有许多新的历史特点的伟大斗争，以不怕困难、不惧风雨、不言失败的顽强精神，逢山开路、遇水架桥的拼搏精神，排除万难、勇往直前的气魄胸襟，在新时代的征程中砥砺奋进，接续奋斗，弛而不息。要珍惜这个时代、担负时代使命，在担当中历练，在尽责中成长，让青春在实现中国梦的奋进追逐中绽放。",
+      "id": "q-279"
+    }
+  ]
+}
