@@ -357,6 +357,89 @@
       color: var(--ink);
     }
 
+    .chapter-picker {
+      display: none;
+      position: relative;
+    }
+
+    .chapter-picker-btn {
+      width: 100%;
+      min-height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 14px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: #fff;
+      color: var(--ink);
+      text-align: left;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .chapter-picker-btn::after {
+      content: "";
+      width: 8px;
+      height: 8px;
+      flex: 0 0 auto;
+      border-right: 2px solid var(--muted);
+      border-bottom: 2px solid var(--muted);
+      transform: rotate(45deg) translateY(-2px);
+    }
+
+    .chapter-picker.open .chapter-picker-btn {
+      border-color: var(--brand);
+      outline: 3px solid rgba(14, 124, 116, .18);
+    }
+
+    .chapter-picker.open .chapter-picker-btn::after {
+      transform: rotate(225deg) translateY(-1px);
+    }
+
+    .chapter-picker-menu {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: calc(100% + 6px);
+      z-index: 8;
+      display: grid;
+      gap: 4px;
+      max-height: min(320px, 50vh);
+      overflow: auto;
+      padding: 8px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fffdfa;
+      box-shadow: var(--shadow);
+    }
+
+    .chapter-picker-menu[hidden] {
+      display: none;
+    }
+
+    .chapter-picker-item {
+      width: 100%;
+      min-height: 40px;
+      padding: 8px 12px;
+      border-radius: 6px;
+      background: transparent;
+      color: var(--ink);
+      text-align: left;
+      line-height: 1.4;
+    }
+
+    .chapter-picker-item.active,
+    .chapter-picker-item:hover {
+      background: rgba(14, 124, 116, .12);
+      color: var(--brand-dark);
+    }
+
+    .chapter-picker-item.active {
+      font-weight: 800;
+    }
+
     .search-input:focus,
     textarea:focus {
       outline: 3px solid rgba(14, 124, 116, .18);
@@ -1172,7 +1255,76 @@
       line-height: 1.7;
     }
 
-    @media (max-width: 920px) {
+    @media (max-width: 1180px) {
+      .toolbar {
+        position: static;
+      }
+
+      .filter-group {
+        grid-template-columns: 1fr;
+        gap: 6px;
+      }
+
+      .filter-row {
+        flex-wrap: wrap;
+        overflow: visible;
+      }
+
+      .filter-row .ghost-btn {
+        width: auto;
+        flex: 0 1 auto;
+        white-space: normal;
+        text-align: left;
+        line-height: 1.35;
+        padding: 8px 12px;
+      }
+
+      #chapterFilterRow {
+        display: none;
+      }
+
+      .chapter-picker {
+        display: block;
+      }
+
+      .question-mini-list {
+        flex-wrap: wrap;
+        overflow: auto;
+        max-height: 168px;
+      }
+
+      .app-shell[data-view="practice"] .study-board {
+        display: none;
+      }
+
+      .app-shell[data-view="practice"] .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .app-shell[data-view="practice"] .hero-main {
+        min-height: 0;
+        padding: 16px;
+        gap: 12px;
+      }
+
+      .app-shell[data-view="practice"] h1 {
+        font-size: 24px;
+      }
+
+      .app-shell[data-view="practice"] .hero p,
+      .app-shell[data-view="practice"] .import-control,
+      .app-shell[data-view="practice"] .hero-actions a.secondary-btn {
+        display: none;
+      }
+
+      .toolbar {
+        gap: 10px;
+        padding: 12px;
+        margin-bottom: 12px;
+      }
+    }
+
+    @media (max-width: 1180px) {
       .hero,
       .layout {
         grid-template-columns: 1fr;
@@ -1199,6 +1351,7 @@
       .app-shell[data-view="practice"] {
         display: flex;
         flex-direction: column;
+        padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px));
       }
 
       .app-shell[data-view="practice"] .layout,
@@ -1215,18 +1368,18 @@
         order: 2;
       }
 
-      .app-shell[data-view="practice"] .practice-side-stack {
+      .app-shell[data-view="practice"] .question-list {
         order: 3;
+        margin: 14px 0;
+      }
+
+      .app-shell[data-view="practice"] .practice-side-stack {
+        order: 4;
         padding: 16px;
         border: 1px solid var(--line);
         background: rgba(255, 253, 250, .92);
         box-shadow: var(--shadow);
         border-radius: 8px;
-      }
-
-      .app-shell[data-view="practice"] .question-list {
-        order: 4;
-        margin: 18px 0;
       }
 
       .app-shell[data-view="practice"] .bank-picker {
@@ -1240,10 +1393,6 @@
 
       .bank-list {
         margin-bottom: 0;
-      }
-
-      .toolbar {
-        position: static;
       }
     }
 
@@ -1259,26 +1408,44 @@
       }
 
       .search-row {
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr 1fr;
       }
 
-      .filter-group {
-        grid-template-columns: 1fr;
-        gap: 6px;
+      .search-row .search-input {
+        grid-column: 1 / -1;
+      }
+
+      .search-row .secondary-btn {
+        width: 100%;
       }
 
       .hero-actions,
-      .card-actions,
-      .filter-row {
+      .card-actions {
         align-items: stretch;
       }
 
       .primary-btn,
       .secondary-btn,
-      .ghost-btn,
       .import-control,
       .bank-switch {
         width: 100%;
+      }
+
+      .hero-actions .ghost-btn,
+      .filter-row .ghost-btn,
+      .bank-source-tabs .ghost-btn,
+      .app-shell[data-view="practice"] .hero-actions .primary-btn,
+      .app-shell[data-view="practice"] .hero-actions .secondary-btn,
+      .app-shell[data-view="practice"] .card-actions .primary-btn,
+      .app-shell[data-view="practice"] .card-actions .secondary-btn,
+      .app-shell[data-view="practice"] .pager-controls .secondary-btn {
+        width: auto;
+      }
+
+      .app-shell[data-view="practice"] .hero-actions .primary-btn,
+      .app-shell[data-view="practice"] .hero-actions .secondary-btn {
+        min-height: 36px;
+        padding: 0 12px;
       }
 
       .import-control {
@@ -1303,6 +1470,39 @@
       .status-pill {
         width: fit-content;
       }
+    }
+
+    .app-shell[data-view="practice"] .practice-tools {
+      position: sticky;
+      top: 0;
+      z-index: 6;
+    }
+
+    .practice-tools.is-compact {
+      gap: 8px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+    }
+
+    .practice-tools.is-compact .search-row,
+    .practice-tools.is-compact .progress-track,
+    .practice-tools.is-compact #chapterFilterRow {
+      display: none;
+    }
+
+    .practice-tools.is-compact .chapter-picker {
+      display: block;
+    }
+
+    .practice-tools.is-compact .filter-group {
+      grid-template-columns: auto minmax(0, 1fr);
+      align-items: center;
+      gap: 8px;
+    }
+
+    .practice-tools.is-compact .filter-row {
+      flex-wrap: nowrap;
+      overflow-x: auto;
     }
   </style>
 </head>
@@ -1357,6 +1557,12 @@
       <div class="filter-group" aria-label="章节筛选">
         <span>章节</span>
         <div class="filter-row" id="chapterFilterRow"></div>
+        <div class="chapter-picker" id="chapterPicker">
+          <button class="chapter-picker-btn" id="chapterPickerBtn" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span id="chapterPickerLabel">全部章节</span>
+          </button>
+          <div class="chapter-picker-menu" id="chapterPickerMenu" role="listbox" hidden></div>
+        </div>
       </div>
       <div class="filter-group" aria-label="题型筛选">
         <span>题型</span>
@@ -1483,6 +1689,10 @@
     const els = {
       list: document.querySelector("#questionList"),
       chapterFilterRow: document.querySelector("#chapterFilterRow"),
+      chapterPicker: document.querySelector("#chapterPicker"),
+      chapterPickerBtn: document.querySelector("#chapterPickerBtn"),
+      chapterPickerLabel: document.querySelector("#chapterPickerLabel"),
+      chapterPickerMenu: document.querySelector("#chapterPickerMenu"),
       filterRow: document.querySelector("#filterRow"),
       search: document.querySelector("#searchInput"),
       bankList: document.querySelector("#bankList"),
@@ -2123,6 +2333,7 @@
       document.title = "自测题库中心";
       els.pageTitle.textContent = "自测题库中心";
       els.practiceTools.hidden = true;
+      els.practiceTools.classList.remove("is-compact");
       els.practiceActions.forEach((item) => item.hidden = true);
       els.list.innerHTML = `
         <article class="question-card home-panel" id="homePanel">
@@ -2190,6 +2401,7 @@
       document.title = `${bankTitle}闭卷自测`;
       els.practiceTools.hidden = false;
       els.practiceActions.forEach((item) => item.hidden = false);
+      updatePracticeToolbarCompact();
     }
 
     function resetPracticeState() {
@@ -2683,6 +2895,13 @@
       els.chapterFilterRow.innerHTML = chapters.map((chapter) => (
         `<button class="ghost-btn ${state.activeChapter === chapter ? "active" : ""}" type="button" data-chapter="${escapeHtml(chapter)}">${chapter === "all" ? "全部" : escapeHtml(chapter)}</button>`
       )).join("");
+      if (els.chapterPicker) {
+        els.chapterPickerLabel.textContent = state.activeChapter === "all" ? "全部章节" : state.activeChapter;
+        els.chapterPickerMenu.innerHTML = chapters.map((chapter) => (
+          `<button class="chapter-picker-item ${state.activeChapter === chapter ? "active" : ""}" type="button" role="option" data-chapter="${escapeHtml(chapter)}" aria-selected="${state.activeChapter === chapter}">${chapter === "all" ? "全部章节" : escapeHtml(chapter)}</button>`
+        )).join("");
+        closeChapterPicker();
+      }
       const categories = categoryOptions();
       els.filterRow.innerHTML = categories.map((category) => (
         `<button class="ghost-btn ${state.activeCategory === category ? "active" : ""}" type="button" data-category="${escapeHtml(category)}">${escapeHtml(getCategoryLabel(category))}</button>`
@@ -2798,7 +3017,11 @@
         ? renderChoiceInput(question)
         : `<textarea data-answer="${escapeHtml(question.id)}" placeholder="在这里默写答案，写完点判分。">${escapeHtml(answer)}</textarea>`;
       const showNext = options.showNext !== false;
+      const prevDisabled = options.isFirst ? "disabled" : "";
       const nextDisabled = options.isLast ? "disabled" : "";
+      const prevButton = showNext
+        ? `<button class="secondary-btn" type="button" data-prev ${prevDisabled}>上一题</button>`
+        : "";
       const nextButton = showNext
         ? `<button class="primary-btn" type="button" data-check-next="${escapeHtml(question.id)}" ${nextDisabled}>判分并下一题</button>`
         : "";
@@ -2819,6 +3042,7 @@
           <p class="prompt">${escapeHtml(question.prompt)}</p>
           ${answerInput}
           <div class="card-actions">
+            ${prevButton}
             <button class="primary-btn" type="button" data-check="${escapeHtml(question.id)}">判分</button>
             ${nextButton}
             <button class="secondary-btn" type="button" data-answer-toggle="${escapeHtml(question.id)}">${state.visibleAnswers[question.id] ? "收起答案" : "看答案"}</button>
@@ -2840,6 +3064,7 @@
       if (!visible.length) {
         els.list.innerHTML = `<div class="question-card empty">当前筛选下没有题目。换个分类、清空搜索，或者先交卷生成错题。</div>`;
         renderSummary();
+        updatePracticeToolbarCompact();
         return;
       }
 
@@ -2852,6 +3077,7 @@
           ${visible.map((question) => renderQuestionCard(question, { showNext: false })).join("")}
         `;
         renderSummary();
+        updatePracticeToolbarCompact();
         return;
       }
 
@@ -2873,9 +3099,10 @@
             <button class="secondary-btn" type="button" data-next ${isLast ? "disabled" : ""}>下一题</button>
           </div>
         </div>
-        ${renderQuestionCard(question, { isLast })}
+        ${renderQuestionCard(question, { isFirst, isLast })}
       `;
       renderSummary();
+      updatePracticeToolbarCompact();
     }
 
     function renderUnscoredAnswer(question) {
@@ -3158,6 +3385,7 @@
     });
 
     document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeChapterPicker();
       const choiceTarget = event.target.closest("[data-choice-question]");
       if (choiceTarget && event.key === "Enter" && !event.shiftKey && !event.isComposing) {
         event.preventDefault();
@@ -3186,6 +3414,27 @@
         checkOneAndNext(activeQuestion.id);
       }
     });
+
+    function updatePracticeToolbarCompact() {
+      if (!els.practiceTools) return;
+      const compact = currentView === "practice" && !els.practiceTools.hidden && window.scrollY > 72;
+      els.practiceTools.classList.toggle("is-compact", compact);
+      if (!compact) closeChapterPicker();
+    }
+
+    function closeChapterPicker() {
+      if (!els.chapterPicker) return;
+      els.chapterPicker.classList.remove("open");
+      els.chapterPickerBtn.setAttribute("aria-expanded", "false");
+      els.chapterPickerMenu.hidden = true;
+    }
+
+    function toggleChapterPicker() {
+      const open = !els.chapterPicker.classList.contains("open");
+      els.chapterPicker.classList.toggle("open", open);
+      els.chapterPickerBtn.setAttribute("aria-expanded", String(open));
+      els.chapterPickerMenu.hidden = !open;
+    }
 
     document.addEventListener("click", (event) => {
       const checkId = event.target.dataset.check;
@@ -3255,6 +3504,15 @@
         saveState();
         preserveScroll(renderQuestions);
       }
+      if (event.target.closest("#chapterPickerBtn")) {
+        toggleChapterPicker();
+        return;
+      }
+
+      if (!event.target.closest("#chapterPicker")) {
+        closeChapterPicker();
+      }
+
       if (chapter) {
         state.activeChapter = chapter;
         state.currentIndex = 0;
@@ -3368,6 +3626,8 @@
       }
       renderHome();
     }
+
+    window.addEventListener("scroll", updatePracticeToolbarCompact, { passive: true });
 
     initializeApp();
   </script>
