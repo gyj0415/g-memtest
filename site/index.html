@@ -379,6 +379,13 @@
       line-height: 1.4;
     }
 
+    #chapterPickerLabel {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
     .chapter-picker-btn::after {
       content: "";
       width: 8px;
@@ -1555,6 +1562,22 @@
     .practice-tools.is-compact .filter-row {
       flex-wrap: nowrap;
       overflow-x: auto;
+    }
+
+    #filterRow .ghost-btn {
+      flex: 0 0 auto;
+      white-space: nowrap;
+      text-align: center;
+    }
+
+    @media (max-width: 400px) {
+      #filterRow {
+        gap: 6px;
+      }
+
+      #filterRow .ghost-btn {
+        padding: 0 8px;
+      }
     }
   </style>
 </head>
@@ -3076,7 +3099,7 @@
       const prevDisabled = options.isFirst ? "disabled" : "";
       const nextDisabled = options.isLast ? "disabled" : "";
       const prevButton = showNext
-        ? `<button class="secondary-btn" type="button" data-prev ${prevDisabled}>上一题</button>`
+        ? `<button class="secondary-btn" type="button" data-prev ${prevDisabled} title="上一题（← / A）">上一题</button>`
         : "";
       const nextButton = showNext
         ? `<button class="primary-btn" type="button" data-check-next="${escapeHtml(question.id)}" ${nextDisabled}>判分并下一题</button>`
@@ -3099,7 +3122,7 @@
           ${answerInput}
           <div class="card-actions">
             ${prevButton}
-            <button class="primary-btn" type="button" data-check="${escapeHtml(question.id)}">判分</button>
+            <button class="primary-btn" type="button" data-check="${escapeHtml(question.id)}" title="判分（S）">判分</button>
             ${nextButton}
             <button class="secondary-btn" type="button" data-answer-toggle="${escapeHtml(question.id)}">${state.visibleAnswers[question.id] ? "收起答案" : "看答案"}</button>
             <button class="icon-btn" type="button" data-clear="${escapeHtml(question.id)}" title="清空本题">×</button>
@@ -3151,8 +3174,8 @@
             <span>${state.missedOnly ? "错题回看" : `${escapeHtml(chapterLabel)} · ${escapeHtml(typeLabel)}`} · 单题作答</span>
           </div>
           <div class="pager-controls">
-            <button class="secondary-btn" type="button" data-prev ${isFirst ? "disabled" : ""}>上一题</button>
-            <button class="secondary-btn" type="button" data-next ${isLast ? "disabled" : ""}>下一题</button>
+            <button class="secondary-btn" type="button" data-prev ${isFirst ? "disabled" : ""} title="上一题（← / A）">上一题</button>
+            <button class="secondary-btn" type="button" data-next ${isLast ? "disabled" : ""} title="下一题（→ / D）">下一题</button>
           </div>
         </div>
         ${renderQuestionCard(question, { isFirst, isLast })}
@@ -3468,6 +3491,35 @@
       ) {
         event.preventDefault();
         checkOneAndNext(activeQuestion.id);
+        return;
+      }
+
+      if (
+        currentView !== "practice" ||
+        state.expanded ||
+        event.isComposing ||
+        event.ctrlKey ||
+        event.metaKey ||
+        event.altKey ||
+        event.target.closest("input, textarea, select, [contenteditable='true']")
+      ) {
+        return;
+      }
+
+      const key = event.key.length === 1 ? event.key.toLowerCase() : event.key;
+      if (key === "ArrowLeft" || key === "a") {
+        event.preventDefault();
+        moveQuestion(-1);
+        return;
+      }
+      if (key === "ArrowRight" || key === "d") {
+        event.preventDefault();
+        moveQuestion(1);
+        return;
+      }
+      if (key === "s" && activeQuestion) {
+        event.preventDefault();
+        checkOne(activeQuestion.id);
       }
     });
 

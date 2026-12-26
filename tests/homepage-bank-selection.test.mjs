@@ -243,7 +243,12 @@ test("mobile practice places the question above the built-in bank list", async (
   assert.match(indexHtml, /id="chapterFilterRow"/);
   assert.match(indexHtml, /id="chapterPicker"/);
   assert.match(indexHtml, /is-compact #chapterFilterRow\s*{[\s\S]*display:\s*none/);
-  assert.match(indexHtml, /data-prev \$\{prevDisabled\}>上一题/);
+  assert.match(indexHtml, /data-prev \$\{prevDisabled\}[^>]*>上一题/);
+  assert.match(indexHtml, /key === "ArrowLeft" \|\| key === "a"/);
+  assert.match(indexHtml, /key === "ArrowRight" \|\| key === "d"/);
+  assert.doesNotMatch(indexHtml, /key === "ArrowUp"/);
+  assert.doesNotMatch(indexHtml, /key === "ArrowDown"/);
+  assert.match(indexHtml, /key === "s" && activeQuestion/);
   assert.match(indexHtml, /practice-tools\.is-compact/);
   assert.match(indexHtml, /function updatePracticeToolbarCompact/);
   assert.match(indexHtml, /--compact/);
